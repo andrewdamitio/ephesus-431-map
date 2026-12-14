@@ -115,9 +115,9 @@ table.lists{width:100%;border-collapse:collapse;font-size:13px;margin:2px 0 4px}
 <div class="bar" id="bar" aria-hidden="true"></div>
 <ul class="legend" id="legend"></ul>
 <p id="desc"></p>
-<h3 class="sc">Provinces: share of bishops with John</h3>
+<h3 class="sc" id="shT"></h3>
 <ul class="steps" id="steps"></ul>
-<p class="small">Of the province's bishops with a side on the date shown. Unshaded: none recorded. Figures are numbers of provinces.</p>
+<p class="small"><span id="shN"></span> Figures are numbers of provinces.</p>
 <h3 class="sc">Narrative</h3>
 <div id="story"></div>
 <p class="src" id="src"></p>
@@ -197,6 +197,17 @@ const STAGES = {
         lab:{cyril:'With Cyril',switched:'Protested, then with Cyril',john:'With John',none:'Side not recorded',nestorius:'Nestorius'}}
 };
 const ORDER = ['cyril','switched','waver','none','john','nestorius'];
+// province shading for each date: the share of n among d
+const SH = {
+  jun21:{t:'Provinces: share of bishops who protested', n:['john'], d:['john','none'],
+         note:"Of all the province's bishops in the lists. Unshaded: no bishop in the lists."},
+  jun22:{t:'Provinces: share who protested rather than attend', n:['john'], d:['cyril','john'],
+         note:"Of the province's bishops who attended Cyril's session or protested. Unshaded: none recorded."},
+  jun26:{t:"Provinces: share who signed at John's council", n:['john'], d:['cyril','john'],
+         note:"Of the province's bishops who signed with either council. Protesters who signed with neither are left out. Unshaded: none recorded."},
+  final:{t:'Provinces: share of bishops with John', n:['john'], d:['cyril','switched','john'],
+         note:"Of the province's bishops with a side at the end of July. Unshaded: none recorded."}
+};
 const bLab = (b, lab) => { const st=b.st[stage]; return (lab[st]||st) + (stage==='final' && b.away ? ' (letters only)' : ''); };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mix = (a,b,t) => { const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)); const A=p(a),B=p(b); return '#'+A.map((x,i)=>Math.round(x+(B[i]-x)*t).toString(16).padStart(2,'0')).join(''); };
@@ -261,11 +272,13 @@ function shade(){
   const on=document.getElementById('tProv').checked, n=[0,0,0,0,0];
   provShapes.forEach(({p,lyr})=>{
     const c = counts(p,stage);
-    const cy = (c.cyril||0)+(c.switched||0), jo = (c.john||0)+(c.waver||0);
-    const tot = cy+jo, k = tot ? stepOf(jo/tot) : -1;
+    const sum = ks => ks.reduce((a,k)=>a+(c[k]||0),0);
+    const jo = sum(SH[stage].n), tot = sum(SH[stage].d), k = tot ? stepOf(jo/tot) : -1;
     if(k>=0) n[k]++;
     lyr.setStyle(tot && on ? {fillColor:ramp(STEPS[k][1]),fillOpacity:.55} : {fillOpacity:0});
   });
+  document.getElementById('shT').textContent = SH[stage].t;
+  document.getElementById('shN').textContent = SH[stage].note;
   document.getElementById('steps').innerHTML = STEPS.map(([lab,t],k)=>`<li><i><b style="background:${ramp(t)}"></b></i>${lab}<em>${n[k]}</em></li>`).join('');
 }
 
