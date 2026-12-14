@@ -22,6 +22,8 @@ dio['geometry'] = dio.geometry.buffer(0)
 
 sees = list(csv.DictReader(open(OUT + 'ephesus431_sees.csv', encoding='utf-8')))
 bish = list(csv.DictReader(open(OUT + 'ephesus431_bishops.csv', encoding='utf-8')))
+# rows marked counted = no (not at the council, or a duplicate) stay in the CSV but are left off the map
+bish = [b for b in bish if b.get('counted', 'yes') != 'no']
 
 located = [s for s in sees if s['lat'] and s['geo_status'] != 'auto fuzzy - unreviewed']
 east = [s for s in located if EAST.contains(Point(float(s['lon']), float(s['lat'])))

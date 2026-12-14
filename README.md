@@ -18,22 +18,22 @@ An interactive map of the Council of Ephesus (431). It shows each bishop's see, 
   - 26 June: John's rival council.
   - End of July: final sides.
 
-End of July, 286 bishops:
+End of July, 282 bishops (the book lists 286; four are not counted, see `DATA.md`):
 
 | Side | Bishops |
 |---|---|
-| With Cyril (14 of them only in Cyril's letters from outside the sessions, mostly a group lobbying in Constantinople) | 191 |
+| With Cyril (12 of them only in Cyril's letters from outside the sessions, mostly a group lobbying in Constantinople) | 189 |
 | Protested in June, then joined Cyril | 29 |
 | With John | 59 |
-| No final record | 6 |
+| No final record | 4 |
 | Nestorius | 1 |
 
 ## Data
 
 | File | What it is |
 |---|---|
-| `data/ephesus431_bishops.csv` | 286 bishops. Faction, see, province, end-of-July side, and a yes/no column for every surviving attendance and signature list. |
-| `data/ephesus431_sees.csv` | 802 sees (281 that sent a bishop, 521 that didn't). Coordinates, certainty rating and gazetteer IDs. |
+| `data/ephesus431_bishops.csv` | 286 bishops, as the book lists them; the `counted` column marks the 282 the map counts. Faction, see, province, end-of-July side, and a yes/no column for every surviving attendance and signature list. |
+| `data/ephesus431_sees.csv` | 802 sees (279 that sent a bishop, 523 that didn't). Coordinates, certainty rating and gazetteer IDs. |
 | `data/provinces_c400_atlas.geojson` | 87 province outlines traced from a c. 400 AD atlas map, with end-of-July tallies. |
 | `data/DATA.md` | Column definitions, validation against the source's own totals, corrections, location-certainty rules. |
 
@@ -46,7 +46,7 @@ A note on the GeoJSON tallies: Rome's legates (4) and the Constantinople bishops
 
    | Rating | Present sees |
    |---|---|
-   | confirmed | 206 |
+   | confirmed | 204 |
    | located | 42 |
    | approximate | 5 |
    | uncertain | 12 |

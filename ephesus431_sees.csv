@@ -1,6 +1,6 @@
 see,province,diocese,patriarchate,has_bishop_at_ephesus,n_bishops,lat,lon,location_certainty,location_note,location_source,dare_check_km,pleiades_id,pleiades_title,geo_status,match_method
 Cartago,Roma,Occidente,Occidente,no,0,,,unlocated,no confident identification found,,,,,unlocated,alias+none
-Roma,Roma,Occidente,Occidente,yes,4,41.88987,12.49169,confirmed,City site known; drawn at the city centre,Pleiades 423025,0.7,423025,Roma,checked by eye,alias+exact-key
+Roma,Roma,Occidente,Occidente,yes,3,41.88987,12.49169,confirmed,City site known; drawn at the city centre,Pleiades 423025,0.7,423025,Roma,checked by eye,alias+exact-key
 Cartago,África,Occidente,Occidente,yes,1,36.85306,10.32306,confirmed,Pleiades and DARE agree within 1 km,Pleiades 314921,0.0,314921,Carthago,checked by eye,alias+exact-key
 Adramition,Asia,D. Asia,Constantinopla,yes,1,39.49864,26.9361,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550403,0.6,550403,Adramyttium,"auto (exact name, unique in province)",exact-key
 Aega,Asia,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
@@ -359,13 +359,13 @@ Pompeiópolis,Paflagonia,D. Ponto,Constantinopla,yes,1,41.51842,34.21407,confirm
 Sora,Paflagonia,D. Ponto,Constantinopla,no,0,41.13961,32.6224,confirmed,Pleiades and DARE agree within 1 km,Pleiades 845067,0.0,845067,Sora,"auto (exact name, unique in province)",exact-key
 lonópolis,Paflagonia,D. Ponto,Constantinopla,yes,1,41.97403,33.76605,confirmed,Pleiades and DARE agree within 1 km,Pleiades 844847,0.0,844847,Abonouteichos/Ionopolis,checked by eye,pinned
 Cerasus,Ponto Polemoniaco,D. Ponto,Constantinopla,yes,1,41.05814,39.31903,confirmed,Pleiades and DARE agree within 1 km,Pleiades 857183,0.0,857183,Kerasous,checked by eye,exact-key
-Comana,Ponto Polemoniaco,D. Ponto,Constantinopla,yes,1,40.35737,36.63859,confirmed,"Komana Pontike, excavated site at Gümenek near Tokat",Wikidata Q2140586 / Pleiades 857095; METU excavations (B. Erciyas),,,,researched by hand (see location_source),manual-research
+Comana,Ponto Polemoniaco,D. Ponto,Constantinopla,no,0,40.35737,36.63859,confirmed,"Komana Pontike, excavated site at Gümenek near Tokat",Wikidata Q2140586 / Pleiades 857095; METU excavations (B. Erciyas),,,,researched by hand (see location_source),manual-research
 Neocesarea,Ponto Polemoniaco,D. Ponto,Constantinopla,yes,1,40.58921,37.02012,located,Pleiades and DARE agree within 5 km,Pleiades 857177,5.5,857177,Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane,checked by eye,alias+exact-key
 Pitio,Ponto Polemoniaco,D. Ponto,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Polemonion,Ponto Polemoniaco,D. Ponto,Constantinopla,no,0,41.03088,37.50022,located,Pleiades and DARE agree within 3 km,Pleiades 857285,2.8,857285,Polemonion/Side,"auto (exact name, unique in province)",exact-key
 Trapezus,Ponto Polemoniaco,D. Ponto,Constantinopla,no,0,41.00427,39.72331,confirmed,Pleiades and DARE agree within 1 km,Pleiades 857359,0.5,857359,Trapezus,"auto (exact name, unique in province)",exact-key
 Asia,Constantinopla,D. Tracia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
-Constantinopla,Constantinopla,D. Tracia,Constantinopla,yes,2,41.0072,28.96539,confirmed,City site known; drawn at the city centre,Pleiades 520998,1.1,520998,Constantinopolis,checked by eye,alias+exact-key
+Constantinopla,Constantinopla,D. Tracia,Constantinopla,yes,1,41.0072,28.96539,confirmed,City site known; drawn at the city centre,Pleiades 520998,1.1,520998,Constantinopolis,checked by eye,alias+exact-key
 Ponto,Constantinopla,D. Tracia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Tracia,Constantinopla,D. Tracia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Zechia,Constantinopla,D. Tracia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
@@ -651,7 +651,7 @@ Nueva Valencia,Osroena,D. Oriente,Antioquía,no,0,,,unlocated,no confident ident
 Resina,Osroena,D. Oriente,Antioquía,yes,1,36.83299,40.04964,located,Pleiades and DARE agree within 2 km,Pleiades 874662,2.4,874662,Resaina/Theodosiopolis,checked by eye,fuzzy-0.91
 Anasarza,Siria I,D. Oriente,Antioquía,no,0,35.80986,37.51896,confirmed,Pleiades and DARE agree within 1 km,Pleiades 668187,0.0,668187,Anasartha/Theodoroupolis,"auto fuzzy, confirmed by DARE",fuzzy-0.86
 Antioquía,Siria I,D. Oriente,Antioquía,yes,1,36.21589,36.17684,located,Pleiades and DARE agree within 2 km,Pleiades 658381,2.0,658381,Antiochia/Theoupolis,checked by eye,alias+exact-key
-Berea,Siria I,D. Oriente,Antioquía,yes,1,36.19941,37.1629,confirmed,Pleiades and DARE agree within 1 km,Pleiades 658409,0.1,658409,Beroia,checked by eye,alias+exact-key
+Berea,Siria I,D. Oriente,Antioquía,no,0,36.19941,37.1629,confirmed,Pleiades and DARE agree within 1 km,Pleiades 658409,0.1,658409,Beroia,checked by eye,alias+exact-key
 Cabala,Siria I,D. Oriente,Antioquía,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Calcis,Siria I,D. Oriente,Antioquía,yes,1,36.00796,37.00972,located,Pleiades and DARE agree within 2 km,Pleiades 668226,2.1,668226,Chalcis ad Belum,"auto (exact name, unique in province)",exact-key
 Gabbula,Siria I,D. Oriente,Antioquía,no,0,36.08574,37.51613,confirmed,Pleiades and DARE agree within 1 km,Pleiades 658470,0.6,658470,*Gabboula,"auto (exact name, unique in province)",exact-key
