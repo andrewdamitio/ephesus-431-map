@@ -84,6 +84,8 @@ A parsing bug had merged some of the book's index entries, so a few bishops got 
 
 Map shading fix (13 Dec 2026, later): the traced atlas never closes off the Sahara, so the Thebais region ran west under Tripolitania to the edge of the map. It is now cut at 28°E, just west of the Dakhla oasis. That line is an editorial cut, not an ancient boundary. It changes no tallies, only the shaded shape.
 
+Province shapes, gaps closed (13 Dec 2026, later still): the provinces were cut out of the atlas image along 5-pixel border lines, which left a strip of unshaded land about 2 km wide between neighbours. Each province now extends up to 2 km into that strip, land only, so neighbours meet. Islands and coastal slivers that no province covered (Kythera, Gavdos, Zakynthos, Malta, Lampedusa, the Gallipoli peninsula and others) were attached to the nearest province if under 1,000 km² and within 130 km. Land beyond the frontier stays unshaded. These are drawing fixes: they change no tallies. `provinces_c400_atlas.geojson` carries the same shapes.
+
 ## Location certainty (`location_certainty`, `location_note`, `location_source`, `dare_check_km`)
 
 Every located see was cross-checked against a second gazetteer, the Digital Atlas of the Roman Empire (DARE, imperium.ahlfeldt.se). The two aren't fully independent, because both draw partly on the Barrington Atlas.
