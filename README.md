@@ -37,7 +37,7 @@ End of July, 286 bishops:
 | `data/provinces_c400_atlas.geojson` | 87 province outlines traced from a c. 400 AD atlas map, with end-of-July tallies. |
 | `data/DATA.md` | Column definitions, validation against the source's own totals, corrections, location-certainty rules. |
 
-A note on the GeoJSON tallies: Rome's legates (4), the Constantinople bishops (2) and the bishop of Iberia (1) sit in no province shape. The book lists one Macedonia where the atlas has two, so Macedonia's bishops are counted in both shapes.
+A note on the GeoJSON tallies: Rome's legates (4), the Constantinople bishops (2) and the bishop of Iberia (1) sit in no province shape. The book lists one Macedonia where the atlas has two. Each Macedonian bishop and see is counted in the shape it lies in, or the nearest one. The one Macedonian see without a location is counted in Macedonia I, so Macedonia I has 2 bishops and 11 sees, and Macedonia II Salutaris has none and 3.
 
 ## How it was built
 

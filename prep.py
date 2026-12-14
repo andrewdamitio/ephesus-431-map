@@ -152,6 +152,32 @@ for p in A['provinces']:
     # just west of the Dakhla oasis (an editorial cut, not an ancient boundary)
     if nm == 'Thebais': g = g.intersection(box(28.0, 22.0, 48.0, 47.5))
     atlas.append(dict(name=nm, book=p['book'], geom=r3(g), tally=tally_for(p['book'])))
+# a book province drawn as several atlas shapes (only the book's Macedonia, split into
+# Macedonia I and II Salutaris): count each bishop and see in the shape it lies in or the
+# nearest one, so no shape inherits bishops it never had; unlocated sees go to the shape
+# with the most bishops
+from shapely.geometry import Point as _Pt
+_by_book = {}
+for a in atlas:
+    for bk in a['book']:
+        _by_book.setdefault(bk, []).append(a)
+for bk, As in _by_book.items():
+    if len(As) < 2: continue
+    shp = [_shape(a['geom']) for a in As]
+    ts = [{'n_bishops': 0, 'n_sees_known': 0, 'st': {}} for _ in As]
+    near = lambda lat, lon: min(range(len(As)), key=lambda i: shp[i].distance(_Pt(lon, lat)))
+    for s in sees_out:
+        if s['province'] != bk: continue
+        t = ts[near(s['lat'], s['lon'])]; t['n_sees_known'] += 1
+        for b in s['bishops']:
+            t['n_bishops'] += 1
+            for stg, v in b['st'].items():
+                t['st'].setdefault(stg, {}).setdefault(v, 0); t['st'][stg][v] += 1
+    for s in absent:
+        if s['province'] == bk: ts[near(s['lat'], s['lon'])]['n_sees_known'] += 1
+    top = max(range(len(As)), key=lambda i: ts[i]['n_bishops'])
+    ts[top]['n_sees_known'] += tally.get(bk, {}).get('n_sees_known', 0) - sum(t['n_sees_known'] for t in ts)
+    for a, t in zip(As, ts): a['tally'] = t
 land = _shape(A['land']).intersection(BB).simplify(0.015, preserve_topology=True)
 from shapely.geometry import LineString as _LS
 lines = []
