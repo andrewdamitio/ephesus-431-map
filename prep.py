@@ -59,15 +59,20 @@ for b in bish:
     b['_st'], b['_away'] = stages(b)
 
 # ---- see points with bishops ------------------------------------------------
+# short keys; the page's LISTS table gives each document's name, date and ACO volume
 LIST_LABELS = [
- ('ori_protest_to_cyril_jun21', '21 Jun: protest to Cyril'),
- ('cyr_present_jun22', "22 Jun: present at Cyril's session"),
- ('cyr_vote_cyril_letter_jun22', "22 Jun: voted for Cyril's letter"),
- ('cyr_signed_deposition_jun22', '22 Jun: signed the deposition of Nestorius'),
- ('ori_signed_deposition_of_cyril_jun26', "26 Jun: signed John's deposition of Cyril"),
- ('ori_excommunicated_jul17', '17 Jul: excommunicated by Cyrillians'),
- ('cyr_signed_jul22', "22 Jul: signed Cyril's 6th session"),
+ ('ori_protest_to_cyril_jun21', 'con'),            # Contestatio, ACO I.4
+ ('cyr_present_jun22', 'att'),                     # first session, attendance, ACO I.1.2
+ ('cyr_vote_cyril_letter_jun22', 'vot'),           # votes on Cyril's Second Letter, ACO I.1.2
+ ('cyr_signed_deposition_jun22', 'dep'),           # deposition of Nestorius, ACO I.1.2
+ ('ori_signed_deposition_of_cyril_jun26', 'ori'),  # John's council, ACO I.1.5
+ ('ori_excommunicated_jul17', 'exc'),              # sentence of 17 July, ACO I.1.3
+ ('cyr_signed_jul22', 'j22'),                      # session of 22 July, ACO I.1.7
 ]
+# English names for display (the *_en columns); the Spanish forms go along as 'es'
+PROV_EN = {r['province']: r['province_en'] for r in sees + bish if r.get('province_en')}
+def bname(b):
+    return b['bishop_en'].replace(' (presbyter)', '')
 sees_out = []
 by_see = {}
 for b in bish:
@@ -78,16 +83,16 @@ for b in bish:
 for (lat, lon), bs in by_see.items():
     sees_out.append(dict(
         lat=round(float(lat), 4), lon=round(float(lon), 4),
-        see=bs[0]['see'], province=bs[0]['province'], diocese=bs[0]['diocese'],
+        see=bs[0]['see_en'], es=bs[0]['see'], province=bs[0]['province_en'], diocese=bs[0]['diocese_en'],
         cert=bs[0].get('location_certainty',''), lnote=bs[0].get('location_note',''),
-        bishops=[dict(name=b['bishop'], faction=b['faction'], st=b['_st'], away=b['_away'],
+        bishops=[dict(name=bname(b), proxy='the deacon Besula' if b['bishop'].startswith('Capreolo') else None, es=b['bishop'], pp=b['book_pages'], faction=b['faction'], st=b['_st'], away=b['_away'],
                       represented=b['represented_not_present'] == 'yes',
                       lists=[lab for k, lab in LIST_LABELS if b[k] == 'yes'])
                  for b in bs]))
-absent = [dict(lat=round(float(s['lat']), 4), lon=round(float(s['lon']), 4), see=s['see'], province=s['province'], cert=s.get('location_certainty',''))
+absent = [dict(lat=round(float(s['lat']), 4), lon=round(float(s['lon']), 4), see=s['see_en'], es=s['see'], province=s['province_en'], cert=s.get('location_certainty',''))
           for s in located if s['has_bishop_at_ephesus'] == 'no']
 # bishops whose see could not be placed: listed beside the map instead of drawn
-unplaced = [dict(name=b['bishop'], see=b['see'], province=b['province'], diocese=b['diocese'], st=b['_st'], away=b['_away'],
+unplaced = [dict(name=bname(b), es=b['bishop'], pp=b['book_pages'], see=b['see_en'], es_see=b['see'], province=b['province_en'], diocese=b['diocese_en'], st=b['_st'], away=b['_away'],
                  represented=b['represented_not_present'] == 'yes',
                  lists=[lab for k, lab in LIST_LABELS if b[k] == 'yes'],
                  why=b.get('location_note') or b.get('geo_status', ''))
@@ -169,14 +174,14 @@ for bk, As in _by_book.items():
     ts = [{'n_bishops': 0, 'n_sees_known': 0, 'st': {}} for _ in As]
     near = lambda lat, lon: min(range(len(As)), key=lambda i: shp[i].distance(_Pt(lon, lat)))
     for s in sees_out:
-        if s['province'] != bk: continue
+        if s['province'] != PROV_EN.get(bk, bk): continue
         t = ts[near(s['lat'], s['lon'])]; t['n_sees_known'] += 1
         for b in s['bishops']:
             t['n_bishops'] += 1
             for stg, v in b['st'].items():
                 t['st'].setdefault(stg, {}).setdefault(v, 0); t['st'][stg][v] += 1
     for s in absent:
-        if s['province'] == bk: ts[near(s['lat'], s['lon'])]['n_sees_known'] += 1
+        if s['province'] == PROV_EN.get(bk, bk): ts[near(s['lat'], s['lon'])]['n_sees_known'] += 1
     top = max(range(len(As)), key=lambda i: ts[i]['n_bishops'])
     ts[top]['n_sees_known'] += tally.get(bk, {}).get('n_sees_known', 0) - sum(t['n_sees_known'] for t in ts)
     for a, t in zip(As, ts): a['tally'] = t
@@ -188,7 +193,15 @@ for l in A['lines']:
     if g.is_empty: continue
     for part in getattr(g, 'geoms', [g]):
         lines.append(dict(kind=l['kind'], coords=[[round(x, 3), round(y, 3)] for x, y in part.coords]))
+for a in atlas:
+    a['book'] = [PROV_EN.get(x, x) for x in a['book']]
 data['atlas'] = atlas; data['land'] = r3(land); data['lines'] = lines
+# city labels, placed at their sees
+CITIES = [('Constantinople', 'Constantinopla', 'Constantinopla'), ('Ephesus', 'Efeso', 'Asia'), ('Alexandria', 'Alejandría', 'Egipto'),
+          ('Antioch', 'Antioquía', 'Siria I'), ('Jerusalem', 'Jerusalén', 'Palestina I'), ('Rome', 'Roma', 'Roma'),
+          ('Thessalonica', 'Tesalónica', 'Macedonia'), ('Caesarea', 'Cesarea', 'Capadocia I'), ('Edessa', 'Edesa', 'Osroena')]
+data['cities'] = [dict(name=n, lat=round(float(s['lat']), 4), lon=round(float(s['lon']), 4))
+                  for n, see, pr in CITIES for s in sees if s['see'] == see and s['province'] == pr]
 data['georef'] = dict(n=len(json.load(open('/home/claude/svg/georef.json'))['control']),
                       loo_median_km=round(json.load(open('/home/claude/svg/georef.json'))['loo_median_km'], 1),
                       loo_p90_km=round(json.load(open('/home/claude/svg/georef.json'))['loo_p90_km'], 1))

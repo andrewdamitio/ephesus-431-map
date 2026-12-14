@@ -1,69 +1,83 @@
-# Ephesus, 431: how the bishops split
+# The Council of Ephesus, 431: bishops and sees
 
-An interactive map of the Council of Ephesus (431). It shows each bishop's see, which side he took as the council split between Cyril of Alexandria and John of Antioch, and how that changed between 21 June and the end of July. Provinces are shaded by the balance of their bishops, like an election results map.
+A map of the bishops named in the signature lists of the Council of Ephesus (431), by see and by the side each took between 21 June and the end of July, when the council divided between Cyril of Alexandria and John of Antioch.
 
-![The end-of-July alignment](images/ephesus431_end_of_july.jpg)
+Version 1.0, December 2026. Map: https://andrewdamitio.github.io/ephesus-431-map/
 
-**Open the map:** `index.html` (or the GitHub Pages address once Pages is switched on for this repository).
+![The sides at the end of July](ephesus431_end_of_july.png)
 
-## What's on the map
+## The map
 
-- **Dots:** one per see whose bishop appears in the council's lists, coloured by his side on the chosen date. Hover to see the bishop; click to see every list he signed.
-- **Hollow dots:** sees that existed in 431 but sent no one.
-- **Dashed ring:** a see whose location is approximate or uncertain. Hover for the reason.
-- **Province shading:** blue when all of a province's bishops were with Cyril, red when all were with John, purple when split.
-- **Dates:**
-  - 21 June: the protest against opening early.
-  - 22 June: Nestorius deposed.
-  - 26 June: John's rival council.
-  - End of July: final sides.
+Each filled circle is a see whose bishop appears in the lists, coloured by his side at the selected date: teal for Cyril, ochre for John. Open circles are sees known in 431 with no bishop in the lists. A dashed outline marks a location that is approximate or uncertain. Provinces are shaded by the share of their bishops with John, in five classes. Selecting a see shows its bishop, the lists that name him, with their volume in the *Acta Conciliorum Oecumenicorum* (ACO), and the page of the source table.
 
-End of July, 280 bishops. The book lists 286; six are not counted (see `DATA.md`):
+There are four dates: the Contestatio of 21 June (ACO I.4); the first session of Cyril's council, 22 June (ACO I.1.2); John's council, 26 June (ACO I.1.5); and the July sessions (ACO I.1.3, I.1.7).
 
-| Side | Bishops |
+At the end of July 280 bishops are counted. The book lists 286; six are not counted, for reasons given in `DATA.md`.
+
+| Side at the end of July | Bishops |
 |---|---|
-| With Cyril (11 of them only in Cyril's letters from outside the sessions, mostly a group lobbying in Constantinople) | 187 |
-| Protested in June, then joined Cyril | 29 |
+| With Cyril | 187 |
+| Protested in June, then with Cyril | 29 |
 | With John | 59 |
-| No final record | 4 |
+| Side not recorded | 4 |
 | Nestorius | 1 |
+
+Eleven of the 187 with Cyril are known only from letters written outside the sessions, most from a group acting for him in Constantinople.
+
+| List | Date | Edition | Bishops |
+|---|---|---|---|
+| Contestatio of the bishops waiting for John | 21 June | ACO I.4 | 65 |
+| Attendance, first session of Cyril's council | 22 June | ACO I.1.2 | 157 |
+| Votes approving Cyril's Second Letter to Nestorius | 22 June | ACO I.1.2 | 126 |
+| Subscriptions to the deposition of Nestorius | 22 June | ACO I.1.2 | 197 |
+| John's council: subscriptions to the deposition of Cyril and Memnon | 26 June | ACO I.1.5 | 54 |
+| Named in the sentence against John and his bishops | 17 July | ACO I.1.3 | 43 |
+| Subscriptions, session of 22 July | 22 July | ACO I.1.7 | 194 |
+
+The figures count the 280 bishops only.
 
 ## Data
 
-| File | What it is |
+| File | Contents |
 |---|---|
-| `data/ephesus431_bishops.csv` | 286 bishops, as the book lists them; the `counted` column marks the 280 the map counts. Faction, see, province, end-of-July side, and a yes/no column for every surviving attendance and signature list. |
-| `data/ephesus431_sees.csv` | 802 sees (278 that sent a counted bishop, 524 that didn't). Coordinates, certainty rating and gazetteer IDs. |
-| `data/provinces_c400_atlas.geojson` | 87 province outlines traced from a c. 400 AD atlas map, with end-of-July tallies. |
-| `data/DATA.md` | Column definitions, validation against the source's own totals, corrections, location-certainty rules. |
+| `ephesus431_bishops.csv` | 286 bishops, as the book lists them; `counted` marks the 280 on the map. Faction, see, province, side at the end of July, and a column for each attendance and signature list. |
+| `ephesus431_sees.csv` | 775 sees: 278 with a counted bishop, 497 without. Coordinates, certainty rating and gazetteer identifiers. |
+| `provinces_c400_atlas.geojson` | 87 province outlines traced from a map of the empire c. 400, with end-of-July tallies. |
+| `DATA.md` | Column definitions, validation against the source's own totals, corrections and location rules. |
 
-A note on the GeoJSON tallies: Rome's legates (4) and the Constantinople bishops (2) sit in no province shape. The book lists one Macedonia where the atlas has two. Each Macedonian bishop and see is counted in the shape it lies in, or the nearest one. The one Macedonian see without a location is counted in Macedonia I, so Macedonia I has 2 bishops and 11 sees, and Macedonia II Salutaris has none and 3.
+Names are kept in the book's Spanish forms (`bishop`, `see`, `province`, `diocese`). English forms are in the `_en` columns: places after the Barrington Atlas as published in Pleiades, persons in the conventional Latin spelling. The map uses the English forms.
 
-## How it was built
+The GeoJSON tallies leave out Rome's legates and the bishop of Constantinople, who lie in no province shape. The book has one Macedonia where the atlas has two. Each Macedonian bishop and see is counted in the atlas province that contains it, or the nearest one.
 
-1. **Who signed what.** M. G. Guillén Pérez de Ploch's tables mark every bishop against the lists in Eduard Schwartz's *Acta Conciliorum Oecumenicorum* I. Those lists were kept by the council's own secretaries. The book's tables were read from the open-access scans with image processing and OCR. The results were checked against the book's own list totals (see `DATA.md`).
-2. **Where the sees were.** Sees were matched to the Pleiades gazetteer. They were then cross-checked against a second gazetteer, the Digital Atlas of the Roman Empire (DARE). Sees the gazetteers couldn't settle were placed from excavation reports and other gazetteers. Each see carries a certainty rating:
+## Method
 
-   | Rating | Present sees |
-   |---|---|
-   | confirmed | 203 |
-   | located | 42 |
-   | approximate | 5 |
-   | uncertain | 12 |
-   | unlocated | 16 |
-3. **Province outlines.** These were traced from Cplakidas's *The Roman Empire ca. 400 AD* (Wikimedia Commons). The map was fitted to real coordinates through 370 of its city markers. A typical city lands about 6 km off, and 90% land within 14 km. 89% of located sees fall in the province the book assigns them.
+The bishops and lists come from the tables of M. G. Guillén Pérez de Ploch, which mark every bishop against the lists in E. Schwartz's ACO I. The tables were read from the open-access scans by OCR and checked against the book's own list totals (`DATA.md`).
 
-## Caveats
+Sees were matched to the Pleiades gazetteer and checked against the Digital Atlas of the Roman Empire (DARE). Sees that neither settled were placed from excavation reports and other gazetteers. Ratings for the sees with a counted bishop:
 
-- **Not ballots.** Signature lists are not secret ballots. They were copied, corrected and padded after the fact.
-- **Editorial boundary.** One boundary is an editorial cut, not an ancient one: Thebais is cut at 28°E, because the atlas leaves the Sahara open.
-- **Unlocated sees.** 13 sees that sent a bishop couldn't be placed. Their bishops count in the totals and are listed beside the map's legend, but aren't drawn.
+| Rating | Sees |
+|---|---|
+| confirmed | 203 |
+| located | 42 |
+| approximate | 5 |
+| uncertain | 12 |
+| unlocated | 16 |
 
-## Credits and licences
+Province outlines are traced from Cplakidas, *The Roman Empire ca. 400 AD* (Wikimedia Commons), fitted to coordinates through 370 of its city markers; the median error is about 6 km and 90% of markers lie within 14 km. The coastline is modern, from Natural Earth. The southern edge of the Thebaid is an editorial cut at 28°E, as the atlas leaves the desert open.
 
-- **Bishops and lists:** M. G. Guillén Pérez de Ploch, *Hombres de fe, hombres políticos. El Concilio de Éfeso (431) y sus participantes*, Antigüedad y Cristianismo XVIII (Murcia, 2001). Open access at revistas.um.es.
-- **Sees:** [Pleiades](https://pleiades.stoa.org) (CC BY) and the [Digital Atlas of the Roman Empire](https://imperium.ahlfeldt.se). See each site for its terms.
-- **Province outlines and coastline:** after [The Roman Empire ca. 400 AD](https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg) by Cplakidas, CC BY-SA. The derived shapes are share-alike too.
-- **Map library:** [Leaflet](https://leafletjs.com).
+The lists were copied, corrected and supplemented after the sessions, so a name in a list does not prove presence on that day. The 16 bishops whose sees cannot be located are included in the totals and listed beside the map.
 
-See `LICENSE.md`. To rebuild from scratch, see `pipeline/README.md`.
+## How to cite
+
+*The Council of Ephesus, 431: Bishops and Sees*, version 1.0 (December 2026), https://andrewdamitio.github.io/ephesus-431-map/.
+
+## Sources and licences
+
+- Bishops and lists: M. G. Guillén Pérez de Ploch, *Hombres de fe, hombres políticos. El Concilio de Éfeso (431) y sus participantes*, Antigüedad y Cristianismo 18 (Murcia, 2001), open access at revistas.um.es.
+- Acts: E. Schwartz (ed.), *Acta Conciliorum Oecumenicorum* I (Berlin, 1922–30); English translation by R. Price and T. Graumann, *The Council of Ephesus of 431: Documents and Proceedings* (Liverpool, 2020).
+- Sees: [Pleiades](https://pleiades.stoa.org) (CC BY) and the [Digital Atlas of the Roman Empire](https://imperium.ahlfeldt.se).
+- Province outlines: after [The Roman Empire ca. 400 AD](https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg) by Cplakidas, CC BY-SA; the derived shapes are under the same licence.
+- Coastline: [Natural Earth](https://www.naturalearthdata.com), public domain.
+- Map library: [Leaflet](https://leafletjs.com).
+
+Data are under CC BY-SA 4.0 and code under the MIT licence; see `LICENSE.md`.

@@ -5,7 +5,7 @@ Two tables built from M. G. Guillén Pérez de Ploch, *Hombres de fe, hombres po
 ## Files
 
 - **ephesus431_bishops.csv**: 286 bishops, one row each, as the book lists them. The map counts 280: `counted` = no marks six, with the reason in `not_counted_reason` (see the review of 14 Dec 2026).
-- **ephesus431_sees.csv**: 802 sees. 278 had a counted bishop in the lists. 524 are sees the book records in its geography chapter (ch. III) that sent no one.
+- **ephesus431_sees.csv**: 775 sees. 278 had a counted bishop in the lists. 497 are sees the book records in its geography chapter (ch. III) that sent no one.
 
 ## Faction (`faction`)
 
@@ -32,6 +32,8 @@ Each list column is `yes`, `no`, `uncertain` (printed "+?"), or blank (the bisho
 | ori_signed_deposition_of_cyril_jun26 | John's council deposing Cyril and Memnon (S1) | 26 Jun |
 | ori_listed_dissident_jul1 | Orientals named in the Cyrillian report (A1) | 1 Jul |
 | ori_excommunicated_jul17 | Orientals excommunicated by the Cyrillian assembly (A2) | 17 Jul |
+
+On the map each list is given its document name and its volume in the ACO: the Contestatio (`ori_protest_to_cyril_jun21`), ACO I.4; attendance, votes and subscriptions of 22 June, ACO I.1.2; John's council (`ori_signed_deposition_of_cyril_jun26`), ACO I.1.5; the sentence of 17 July (`ori_excommunicated_jul17`), ACO I.1.3; the subscriptions of 22 July (`cyr_signed_jul22`), ACO I.1.7. The book's tables give no page in the ACO for each name, so none is given here. Each bishop's `book_pages` is the page of the book's table on which he appears.
 
 `codes_raw` holds every list code from both tables, including the deputation and post-council lists not broken out as columns.
 
@@ -77,7 +79,9 @@ A spot check of 12 random rows against the page images found every cell correct.
 
 ## Names
 
-Names are in the book's Spanish forms. 248 of the 316 table lines were matched to the book's own index. 68 were read by hand from the page images (`name_source` = manual). A few OCR slips from the index remain in the names. For example, "lonópolis" is Ionópolis, "lasos" is Iasos, "Hier-polis" is Hierápolis and "Asterie" is Asterio. The coordinates for these sees are correct.
+The columns `bishop`, `see`, `province` and `diocese` keep the book's Spanish forms. The English forms are in `bishop_en`, `see_en`, `province_en` and `diocese_en` (added 14 Dec 2026), and the map uses them. Places follow the Barrington Atlas as published in Pleiades, choosing among a place's Pleiades names the one closest to the book's, with conventional English for well-known cities (Antioch, Beroea, Caesarea, Thebes); unlocated sees have the usual Latin form. Persons have the conventional Latin spelling (Juan → John, Cenobio → Zenobius, Salda → Saidas). Provinces follow the Notitia Dignitatum (Libia Marmárica → Libya Inferior, Libia Pentápolis → Libya Superior, Dacia Ripuaria → Dacia Ripensis, Misia → Moesia II, Islas → Insulae). The book's dioceses become Asiana, Egypt, Oriens, Pontica, Thrace, Illyricum, Palestine and The West; "Autocéfalos" becomes "Autocephalous churches".
+
+In the Spanish columns, 248 of the 316 table lines were matched to the book's own index. 68 were read by hand from the page images (`name_source` = manual). A few OCR slips from the index remain in the names. For example, "lonópolis" is Ionópolis, "lasos" is Iasos, "Hier-polis" is Hierápolis and "Asterie" is Asterio. The coordinates for these sees are correct.
 
 ## Corrections (13 Dec 2026)
 
@@ -94,6 +98,12 @@ Frontier line (13 Dec 2026): the atlas marked the frontier only against Persia a
 Straits and lakes (13 Dec 2026): the atlas image closed both straits, joining Thrace to Asia Minor at the Dardanelles and the Bosporus, and drew a coarse Sea of Marmara. Between 26.12°E and 30.15°E, 39.88°N and 41.45°N, the land is now the Natural Earth 1:10m coastline (public domain). Province shapes were cut to it, and land the atlas had shown as sea was given to the neighbouring province on the same shore. One sea line now runs from the Aegean through the Dardanelles, the Marmara and the Bosporus to the Black Sea. It replaces the hand-drawn line and the atlas runs it overlapped. Lake Balaton, which the image had broken into three pieces, is now the single Natural Earth outline. Two Tunisian salt flats that the image showed as lakes, Sebkhet Sidi el-Hani near Sousse and the eastern end of Chott el-Fejej, are now land in Byzacena. Where the image's western crop edge (9°E) cut through Chott el-Fejej, the salt flat showed as an inlet of open sea; it is now land, split between Byzacena and Tripolitania along their border. Off Libya, the atlas drew the coast of the Gulf of Sirte and Cyrenaica as a double line, which left 46 thin offshore strips of land, like reefs. They were removed, together with a 520 km² hollow inland in Cyrenaica, south of Cyrene, where there is no lake. Three diocese lines that duplicated the East/West border there were dropped.
 
 Coastline replaced (13 Dec 2026): the atlas image drew coasts as thick lines, which closed off gulfs, such as the northern Adriatic, and left false strips and holes. The whole map now uses the Natural Earth 1:10m coastline (public domain), simplified to about 500 m, with its natural lakes cut out; modern reservoirs such as Lake Nasser are left out. The coast is modern, so silted-up ancient harbours, such as Ephesus and Miletus, sit inland, and about 50 coastal sees are drawn just offshore, most within 2 km and none more than 5 km. Each province was cut to the new coast. Coastal land the atlas had shown as sea was given to the nearest province, within 20 km, by growing every province, and the land outside the empire, outward in steps. Islands that the atlas had left in no province were attached to the nearest province within 60 km. Inland borders and the frontier are unchanged, and no tally changes. All other lakes and enclosed gulfs in the atlas are real water and were kept. None of this changes any tally.
+
+## Review of the see list (14 Dec 2026)
+
+Twenty-seven rows of `ephesus431_sees.csv` were removed. Twenty-six were not sees: they are the headings of the book's geography chapter, where it lists the provinces of a diocese, and had been read as sees of that diocese. They are, under Asia, Asia, Caria, Frigia, Frigia Pacatiana, Frigia Salutarla, Helesponto, Islas, Licaonia, Licia, Lidia, Pamfilia, Pamfilia I, Pamfilia fl and Pisidia; under Constantinopla, Asia, Ponto, Tracia and Zechia; under Tracia, Escitia, Europa, Haemimontos, Misia, Rodope and Tracia; Arabia under Augustámnica; and Eubea under Acaya. Fifteen of them had been matched to the region, river or mountain of that name and drawn as sees that sent no one. The twenty-seventh, Sela in Augustámnica, repeats Sala (Sele), which has a bishop; it had been matched to Aila on the Red Sea.
+
+Eight sees that sent no one had matched the wrong place. Atenas had been matched to Anthene in the Peloponnese and Elis to Helisson; both are now placed by hand at the cities. Oce had been matched to Phocaea, a different see; Lisias to Lysinoe in Pisidia, not Lysias in Phrygia; and Ariana to Jericho, in another province. In Palestine I, Dioclecianópolis had been matched to Ascalon and Arca to Ptolemais (Acre); Antioquía in Isauria had been matched to Antioch in Pisidia, where it sat on that see's dot. These six are now unlocated. The province tallies of known sees drop by the removed rows: Achaea by 1, Asia by 14, Augustamnica by 2 and Thracia by 6.
 
 ## Location certainty (`location_certainty`, `location_note`, `location_source`, `dare_check_km`)
 
@@ -168,7 +178,7 @@ The other questions stay open, and the book's entries are kept:
 - **researched by hand** and **manual (literature)**: 15 sees placed or moved using other sources (see above).
 - **checked by eye**: present sees whose match was fuzzy, had several candidates, or used a manual alias. All were reviewed, and the wrong ones were corrected, pinned, or dropped. Examples: Magnesia → Magnesia ad Maeandrum, Pafos → Nea Paphos, Apolonia (Bithynia) → Apollonia ad Rhyndacum.
 - **auto (exact name, unique in province)**: one Pleiades match by name inside the province's area. Reliable but not reviewed one by one.
-- **auto fuzzy, confirmed by DARE**: sees that sent no one, with a loose name match that DARE confirms within 6 km (43). Loose matches that DARE doesn't confirm have been dropped.
-- **unlocated**: 16 present sees and 123 absent sees. Pleiades has no confident match for these.
+- **auto fuzzy, confirmed by DARE**: sees that sent no one, with a loose name match that DARE confirms within 6 km (35). Loose matches that DARE doesn't confirm have been dropped.
+- **unlocated**: 16 present sees and 117 absent sees. Pleiades has no confident match for these.
 
 The province boxes in `provinces.py` are rough assumptions. They are used only to separate places that share a name, such as Heraclea, Laodicea or Apamea.

@@ -3,133 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ephesus 431: how the bishops split</title>
-<meta name="claude:search" content="Interactive map of the Council of Ephesus in 431, showing where each bishop's see lay and which side he took as the council split between Cyril of Alexandria and John of Antioch. A date slider steps through the protest, the deposition of Nestorius, the rival council and the final alignment. Provinces are shaded like an election results map, with hollow dots for sees that sent no one.">
+<title>The Council of Ephesus, 431: bishops and sees</title>
+<meta name="description" content="Map of the bishops named in the signature lists of the Council of Ephesus (431), by see and by the side each took between 21 June and the end of July: the Contestatio, the first session of Cyril's council, the council of John of Antioch and the July sessions.">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12100e);--ink:light-dark(#1b1714,#ece6dc);--mute:light-dark(#6b635a,#a89f93);--line:light-dark(#ddd5c8,#332d27);
---cyr:#1f4e8c;--joh:#b8322a;--sw:#5fa3d9;--mid:#7a3e96;--wav:#c98a1b;--non:#9c958c;--sea:light-dark(#cfdce2,#1d2a31);--land:light-dark(#efe7d6,#2b2620)}
+:root{color-scheme:light dark;--bg:light-dark(#fdfcf8,#12100e);--ink:light-dark(#1b1714,#ece6dc);--mute:light-dark(#625a51,#a89f93);--line:light-dark(#cfc6b8,#3a332c);
+--cyr:#1d5c66;--joh:#b0622a;--sw:#86bcc2;--wav:#7a6a9e;--non:#a39b90;--sea:light-dark(#dfe7e8,#1b262b);--land:light-dark(#f1ebde,#2b2620)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.05;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"EB Garamond",Georgia,serif;font-weight:500;line-height:1.1;margin:0}
 button,input{font:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-.top{padding:18px 20px 10px;max-width:1500px;margin:0 auto}
-.top h1{font-size:clamp(28px,4vw,44px)}
-.top p{margin:6px 0 0;color:var(--mute);max-width:70ch}
-.wrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:0;max-width:1500px;margin:0 auto;border-top:1px solid var(--line)}
-#map{height:min(78vh,820px);min-height:460px;background:var(--sea)}
+.top{padding:20px 20px 12px;max-width:1500px;margin:0 auto}
+.top h1{font-size:clamp(28px,3.6vw,40px);letter-spacing:.01em}
+.top .dek{margin:6px 0 0;max-width:78ch;font:500 18px/1.4 "EB Garamond",Georgia,serif}
+.top .meta{margin:8px 0 0;font-size:13px;color:var(--mute)}
+.top .meta a{color:inherit}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 370px;max-width:1500px;margin:0 auto;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+#map{height:min(80vh,840px);min-height:460px;background:var(--sea)}
 .leaflet-container{background:var(--sea);font:inherit}
-aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-height:min(78vh,820px)}
-@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}#map{height:62vh}aside{border-left:0;max-height:none}}
-.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:0 0 10px}
-.stages button{min-height:44px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;padding:4px 2px;cursor:pointer;line-height:1.1;font-size:14px}
-.stages button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.stages button:focus-visible,input:focus-visible{outline:3px solid var(--wav);outline-offset:2px}
-#sth{font-size:21px;margin:2px 0 6px}
+aside{padding:14px 18px 18px;border-left:1px solid var(--ink);overflow:auto;max-height:min(80vh,840px)}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}#map{height:62vh}aside{border-left:0;border-top:1px solid var(--ink);max-height:none}}
+.sc{font:600 13px/1.2 "EB Garamond",Georgia,serif;font-variant:small-caps;letter-spacing:.08em;text-transform:lowercase;color:var(--mute);margin:16px 0 6px;padding-bottom:3px;border-bottom:1px solid var(--line)}
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 12px;border:1px solid var(--ink)}
+.stages button{min-height:44px;border:0;border-left:1px solid var(--ink);background:transparent;color:var(--ink);padding:5px 3px;cursor:pointer;line-height:1.15;font-size:14px;font-weight:600}
+.stages button:first-child{border-left:0}
+.stages button small{font-weight:400;font-size:12px;color:var(--mute)}
+.stages button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.stages button[aria-pressed=true] small{color:inherit}
+.stages button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--cyr);outline-offset:2px}
+#sth{font-size:22px;margin:2px 0 8px}
+.bar{display:flex;height:14px;margin:0 0 6px}
+.bar span{display:block;height:100%}
+.legend{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:2px;font-size:14px}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:50%;flex:none;border:1px solid var(--ink)}
+.legend b{margin-left:auto;font-weight:400;font-variant-numeric:tabular-nums}
+#desc{font-size:13px;margin:4px 0 0;color:var(--mute)}
+.steps{list-style:none;padding:0;margin:4px 0 3px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;font-size:12px;line-height:1.2;color:var(--mute);text-align:center}
+.steps i{display:block;height:12px;background:var(--land);position:relative;margin-bottom:3px;border:1px solid var(--line)}
+.steps li+li i{border-left:0}
+.steps i b{position:absolute;inset:0;opacity:.6}
+.steps em{display:block;font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
+.small{font-size:12.5px;line-height:1.4;color:var(--mute);margin:3px 0 0}
 #story{font-size:15px}
 #story p{margin:0 0 8px}
-#story ul{margin:0 0 8px;padding-left:18px}
-#story li{margin:0 0 4px}
-#desc{font-size:13px;margin:0 0 14px;padding:8px 10px;border-left:3px solid var(--line);color:var(--mute)}
-#desc strong{color:var(--ink)}
-.unp{margin:0 0 12px;font-size:14px;border:1px solid var(--line);border-radius:6px;padding:6px 10px}
-.unp summary{cursor:pointer;font-weight:600;min-height:28px;display:list-item}
-.unp p{margin:4px 0 6px;color:var(--mute);font-size:13px}
-.unp ul{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.src{font-size:12.5px;line-height:1.4;color:var(--mute);margin:0 0 4px}
+.src a,.small a{color:inherit}
+table.lists{width:100%;border-collapse:collapse;font-size:13px;margin:2px 0 4px}
+.lists th,.lists td{text-align:left;padding:3px 4px 3px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.lists th{font-weight:600;font-size:12px;color:var(--mute);border-bottom:1px solid var(--ink)}
+.lists td.n,.lists th.n{text-align:right;font-variant-numeric:tabular-nums;padding-right:0}
+.lists td.d{white-space:nowrap;color:var(--mute)}
+.unp{margin:0;font-size:14px}
+.unp summary{cursor:pointer;min-height:28px;display:list-item}
+.unp ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:7px}
 .unp li{display:flex;gap:8px;align-items:flex-start}
-.unp li>i{width:12px;height:12px;border-radius:50%;flex:none;margin-top:4px;border:1px solid var(--ink)}
+.unp li>i{width:11px;height:11px;border-radius:50%;flex:none;margin-top:5px;border:1px solid var(--ink)}
 .unp small{display:block;color:var(--mute);font-size:12.5px;line-height:1.35}
-.bar{display:flex;height:26px;border-radius:4px;overflow:hidden;margin:4px 0 6px}
-.bar span{display:block;height:100%}
-.legend{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:3px;font-size:14px}
-.legend li{display:flex;align-items:center;gap:8px}
-.legend i{width:14px;height:14px;border-radius:50%;flex:none}
-.legend b{margin-left:auto;font-variant-numeric:tabular-nums}
-.shk{margin:0 0 14px}
-.shk strong{font-size:14px}
-.steps{list-style:none;padding:0;margin:5px 0 3px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font-size:12px;line-height:1.2;color:var(--mute);text-align:center}
-.steps i{display:block;height:14px;border-radius:3px;background:var(--land);position:relative;margin-bottom:3px;overflow:hidden}
-.steps i b{position:absolute;inset:0;opacity:.55}
-.steps em{display:block;font-style:normal;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
-#sth{margin-top:4px}
-.ramp{height:12px;border-radius:3px;background:linear-gradient(90deg,var(--cyr),var(--mid),var(--joh));margin:4px 0 2px}
-.rl{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
-.tog{display:grid;gap:6px;margin:12px 0;font-size:15px}
-.tog label{display:flex;gap:8px;align-items:center;min-height:32px;cursor:pointer}
-.tog input{width:18px;height:18px}
-.lkey{list-style:none;padding:0 0 0 26px;margin:-4px 0 0;display:grid;gap:3px;font-size:13px;color:var(--mute)}
+.tog{display:grid;gap:4px;font-size:14px}
+.tog label{display:flex;gap:8px;align-items:center;min-height:30px;cursor:pointer}
+.tog input{width:16px;height:16px;accent-color:var(--ink)}
+.lkey{list-style:none;padding:0 0 0 24px;margin:-2px 0 0;display:grid;gap:3px;font-size:13px;color:var(--mute)}
 .lkey li{display:flex;gap:8px;align-items:center}
 .lkey svg{flex:none}
-.lsrc{font-size:12.5px;line-height:1.4;color:var(--mute);margin:2px 0 0 26px}
-.dlab span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:700 13px/1 Alegreya,Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:light-dark(#3d342b,#e3d9cc);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 7px var(--bg);opacity:.8}
-.lsrc a,.src a{color:inherit}
-.src{font-size:12.5px;line-height:1.4;color:var(--mute);margin:-2px 0 10px}
-.note{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
+.tog .small{margin-left:24px}
+.dlab span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:500 14px/1 "EB Garamond",Georgia,serif;letter-spacing:.28em;text-transform:uppercase;color:light-dark(#6b5e4f,#cfc3b3);text-shadow:0 0 3px var(--land),0 0 3px var(--land),0 0 6px var(--land)}
+.city span{position:absolute;transform:translate(5px,-50%);white-space:nowrap;font:600 14px/1 "EB Garamond",Georgia,serif;font-variant:small-caps;letter-spacing:.04em;color:var(--ink);text-shadow:0 0 2px var(--land),0 0 2px var(--land),0 0 4px var(--land),0 0 4px var(--land)}
+.note{font-size:13px;color:var(--mute)}
 .note a{color:inherit}
-.note summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:14px;min-height:28px;display:list-item}
-.note h3{font-size:13px;margin:10px 0 4px;color:var(--ink)}
+.note summary{cursor:pointer;color:var(--ink);font-size:14px;min-height:28px;display:list-item}
+.note h3{font:600 13px/1.2 "EB Garamond",Georgia,serif;font-variant:small-caps;letter-spacing:.08em;text-transform:lowercase;margin:12px 0 4px;color:var(--ink)}
 .note ul{margin:0 0 8px;padding-left:16px}
 .note li{margin:0 0 4px}
+.note p{margin:0 0 8px}
+.leaflet-bar,.leaflet-bar a,.leaflet-bar a:first-child,.leaflet-bar a:last-child{border-radius:0!important}
+.leaflet-touch .leaflet-bar{border:1px solid #1b1714;box-shadow:none}
+.leaflet-control-scale-line{border-color:#1b1714;background:rgba(253,252,248,.8);font-size:11px;color:#1b1714}
+.leaflet-popup-content-wrapper,.leaflet-tooltip{border-radius:0}
 .leaflet-popup-content{font-size:14px;line-height:1.4;margin:10px 12px}
-.leaflet-popup-content h3{font:700 16px Alegreya,Georgia,serif;margin:0 0 2px}
-.pp{color:#6b635a;font-size:13px;margin-bottom:6px}
-.bp{margin:6px 0 0;padding-top:6px;border-top:1px solid #ddd5c8}
-.tag{display:inline-block;padding:1px 6px;border-radius:3px;color:#fff;font-size:12px;font-weight:600}
+.leaflet-popup-content h3{font:600 18px "EB Garamond",Georgia,serif;margin:0 0 2px}
+.pp{color:#625a51;font-size:12.5px;margin-bottom:6px}
+.bp{margin:6px 0 0;padding-top:6px;border-top:1px solid #cfc6b8}
+.tag{display:inline-block;padding:0 5px;color:#fff;font-size:12px;font-weight:600}
 .bp ul{margin:3px 0 0;padding-left:16px;font-size:13px}
+.bp .ref{font-size:12px;color:#625a51;margin-top:3px}
 .leaflet-tooltip{font-size:13px}
 </style>
 <header class="top">
-<h1>Ephesus, 431: Syria went with John, almost everyone else with Cyril</h1>
-<p>Each dot is a bishop's see, coloured by the side he took on the chosen date: hover for the bishop, click for every list he signed. Provinces are shaded by the balance of their bishops, like an election results map. Hollow dots are sees that sent no one.</p>
+<h1>The Council of Ephesus, 431</h1>
+<p class="dek">The bishops named in the signature lists of the council, mapped by see and by the side each took between 21 June and the end of July 431.</p>
+<p class="meta">Version 1.0, December 2026 · Data: <a href="https://github.com/andrewdamitio/ephesus-431-map/blob/main/ephesus431_bishops.csv">bishops (CSV)</a>, <a href="https://github.com/andrewdamitio/ephesus-431-map/blob/main/ephesus431_sees.csv">sees (CSV)</a>, <a href="https://github.com/andrewdamitio/ephesus-431-map/blob/main/provinces_c400_atlas.geojson">provinces (GeoJSON)</a>, <a href="https://github.com/andrewdamitio/ephesus-431-map/blob/main/DATA.md">notes on the data</a> · <a href="#cite">How to cite</a></p>
 </header>
 <div class="wrap">
-<div id="map" role="img" aria-label="Map of the eastern Roman provinces with bishops' sees coloured by faction"></div>
+<div id="map" role="img" aria-label="Map of the eastern Roman provinces with bishops' sees coloured by side"></div>
 <aside>
 <div class="stages" role="group" aria-label="Date">
-<button data-s="jun21">21 Jun<br><small>protest</small></button>
-<button data-s="jun22">22 Jun<br><small>Nestorius deposed</small></button>
-<button data-s="jun26">26 Jun<br><small>John's council</small></button>
-<button data-s="final">End of July<br><small>final sides</small></button>
+<button data-s="jun21">21 June<br><small>Contestatio</small></button>
+<button data-s="jun22">22 June<br><small>First session</small></button>
+<button data-s="jun26">26 June<br><small>John's council</small></button>
+<button data-s="final">July<br><small>Later sessions</small></button>
 </div>
+<h2 id="sth"></h2>
 <div class="bar" id="bar" aria-hidden="true"></div>
 <ul class="legend" id="legend"></ul>
 <p id="desc"></p>
-<div class="shk"><strong>Provinces, by their bishops' side</strong>
+<h3 class="sc">Provinces: share of bishops with John</h3>
 <ul class="steps" id="steps"></ul>
-<div class="rl"><span>Unshaded: no bishop from the province took a side that day</span></div></div>
-<h2 id="sth"></h2>
+<p class="small">Of the province's bishops with a side on the date shown. Unshaded: none recorded. Figures are numbers of provinces.</p>
+<h3 class="sc">Narrative</h3>
 <div id="story"></div>
 <p class="src" id="src"></p>
+<h3 class="sc">The lists</h3>
+<table class="lists"><thead><tr><th>Document</th><th>Date</th><th>Edition</th><th class="n">Bishops</th></tr></thead><tbody id="lists"></tbody></table>
+<p class="small">Counted bishops whose names appear in each list, as marked in Guillén Pérez de Ploch's tables. Select a see on the map for the lists that name its bishop.</p>
+<h3 class="sc">Sees not mapped</h3>
 <details class="unp" id="unp"><summary id="unpS"></summary>
-<p>Their sees can't be located, so they have no dot on the map, but they count in the totals.</p>
 <ul id="unpL"></ul></details>
+<h3 class="sc">Layers</h3>
 <div class="tog">
-<label><input type="checkbox" id="tAbs" checked> Sees that sent no one</label>
+<label><input type="checkbox" id="tAbs" checked> Sees with no bishop in the lists</label>
 <label><input type="checkbox" id="tProv" checked> Province shading</label>
-<label><input type="checkbox" id="tDio" checked> Dioceses (groups of provinces) and frontier</label>
+<label><input type="checkbox" id="tDio" checked> Diocese boundaries and frontier</label>
 <ul class="lkey" id="lkey"></ul>
-<p class="lsrc">A diocese was a group of provinces run by a Roman government official, not a bishop's territory. Source: the <a href="https://sourcebooks.web.fordham.edu/source/notitiadignitatum.asp">Notitia Dignitatum</a> (c. 400); lines drawn where provinces of different dioceses meet.</p>
+<p class="small">A diocese was a group of provinces under a vicar of the praetorian prefect, a civil official, not a bishop's territory. Dioceses follow the <a href="https://sourcebooks.web.fordham.edu/source/notitiadignitatum.asp">Notitia Dignitatum</a> (c. 400).</p>
 </div>
-<details class="note"><summary>Sources and method</summary>
+<h3 class="sc">Sources and method</h3>
+<details class="note"><summary>Sources, method and citation</summary>
 <h3>Primary sources</h3>
 <ul>
-<li>The Acts of the Council of Ephesus: signature lists, session minutes and letters of both councils. Edited by E. Schwartz, <i>Acta Conciliorum Oecumenicorum</i> I (1922–30); English translation by R. Price and T. Graumann, <i>The Council of Ephesus of 431</i> (Liverpool, 2020).</li>
-<li>Cyril's letters to Nestorius and the Twelve Anathemas: <a href="https://ccel.org/ccel/schaff/npnf214.x.html">English translation</a> (Nicene and Post-Nicene Fathers II.14).</li>
+<li>The Acts of the council: E. Schwartz (ed.), <i>Acta Conciliorum Oecumenicorum</i> I (Berlin, 1922–30), cited as ACO. First session of Cyril's council, ACO I.1.2; sessions of July, ACO I.1.3 and I.1.7; John's council, ACO I.1.5; the Contestatio, ACO I.4. English translation: R. Price and T. Graumann, <i>The Council of Ephesus of 431: Documents and Proceedings</i> (Liverpool, 2020).</li>
+<li>Cyril of Alexandria, letters to Nestorius and the Twelve Chapters: <a href="https://ccel.org/ccel/schaff/npnf214.x.html">English translation</a> (Nicene and Post-Nicene Fathers II.14).</li>
 <li>Socrates, <a href="https://www.newadvent.org/fathers/26017.htm"><i>Church History</i> 7.34</a>.</li>
-<li>Evagrius, <a href="https://tertullian.org/fathers/evagrius_1_book1.htm"><i>Church History</i>, book 1</a>.</li>
+<li>Evagrius, <a href="https://tertullian.org/fathers/evagrius_1_book1.htm"><i>Church History</i> 1</a>.</li>
 <li>Cyril of Scythopolis, <i>Life of Euthymius</i>, for Peter, bishop of the Saracen camps.</li>
-<li>The <a href="https://sourcebooks.web.fordham.edu/source/notitiadignitatum.asp">Notitia Dignitatum</a>, for the provinces in each diocese.</li>
+<li><a href="https://sourcebooks.web.fordham.edu/source/notitiadignitatum.asp">Notitia Dignitatum</a>, for the provinces of each diocese.</li>
 </ul>
 <h3>Data and method</h3>
 <div id="note"></div>
+<h3 id="cite">How to cite</h3>
+<p><i>The Council of Ephesus, 431: Bishops and Sees</i>, version 1.0 (December 2026), https://andrewdamitio.github.io/ephesus-431-map/. Data: CC BY-SA 4.0. Code: MIT.</p>
 </details>
 </aside>
 </div>
@@ -137,60 +157,81 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 <script>
 {
 const D = __DATA__;
-const C = {cyril:'#1f4e8c', john:'#b8322a', switched:'#5fa3d9', waver:'#c98a1b', none:'#9c958c', nestorius:'#111111'};
+const C = {cyril:'#1d5c66', john:'#b0622a', switched:'#86bcc2', waver:'#7a6a9e', none:'#a39b90', nestorius:'#111111'};
 const SOC = '<a href="https://www.newadvent.org/fathers/26017.htm">Socrates, <i>Church History</i> 7.34</a>', CYR = 'https://ccel.org/ccel/schaff/npnf214.x.html';
+// the lists, in the order of the council; keys are those stored on each bishop
+const LISTS = {
+  con:{t:'Contestatio of the bishops waiting for John', s:'Contestatio', d:'21 June', e:'ACO I.4'},
+  att:{t:"Attendance, first session of Cyril's council", s:'22 June, present', d:'22 June', e:'ACO I.1.2'},
+  vot:{t:"Votes approving Cyril's Second Letter to Nestorius", s:'22 June, vote', d:'22 June', e:'ACO I.1.2'},
+  dep:{t:'Subscriptions to the deposition of Nestorius', s:'22 June, deposition', d:'22 June', e:'ACO I.1.2'},
+  ori:{t:"John's council: subscriptions to the deposition of Cyril and Memnon", s:"26 June, John's council", d:'26 June', e:'ACO I.1.5'},
+  exc:{t:'Named in the sentence against John and his bishops', s:'17 July, sentence', d:'17 July', e:'ACO I.1.3'},
+  j22:{t:'Subscriptions, session of 22 July', s:'22 July', d:'22 July', e:'ACO I.1.7'}
+};
 const STAGES = {
- jun21:{title:'21 June: “Wait for John”',
-        story:[`Emperor Theodosius II had called the bishops to Ephesus for Pentecost, 7 June 431, to settle a bitter quarrel. Nestorius, bishop of Constantinople, objected to calling Mary <i>Theotokos</i>, “God-bearer”: to him it blurred the line between Christ's divine and human natures. Cyril of Alexandria accused him in turn of splitting Christ into two persons.`,
-          `Cyril arrived with about fifty Egyptian bishops and found a strong ally in Memnon, bishop of Ephesus, who controlled the city's churches and brought in the bishops of Asia. But John of Antioch and the bishops of Syria, Nestorius's natural allies, were still on the road, and Pope Celestine's legates had not come either. After two weeks Cyril announced that the council would open on 22 June. On the 21st, bishops already in the city signed a letter begging him to wait a few more days for John. The emperor's commissioner, Count Candidian, took their side.`],
-        desc:"Not every protester was Nestorius's ally: half went on to sign John's council, but 29 later signed with Cyril.",
-        src:`Sources: the protest and Candidian's objections, in the Acts of the council; ${SOC}.`,
-        lab:{john:'Signed the protest',none:'No recorded stance',nestorius:'Nestorius'}},
- jun22:{title:'22 June: Nestorius deposed in a day',
-        story:[`Cyril opened the council anyway, in the Church of Mary at Ephesus. Candidian came in person, read out the emperor's instructions and demanded a delay; the bishops sent him away. Nestorius was summoned three times and refused to come until all the bishops had arrived.`,
-          `The assembly read the Nicene Creed, declared Cyril's second letter to Nestorius in agreement with it and rejected Nestorius's reply. It heard extracts from his sermons and, before the day was out, deposed him. Crowds escorted the bishops home with torches. Candidian had the posted sentence torn down and reported to the emperor that the meeting was illegal.`],
-        desc:"Grey bishops arrived later or appear only in later lists.",
-        src:`Sources: minutes of the first session, in the Acts; <a href="${CYR}">Cyril's letters to Nestorius</a>.`,
-        lab:{cyril:"At Cyril's session",john:'Protested, stayed away',none:'Not yet recorded',nestorius:'Nestorius (deposed)'}},
- jun26:{title:'26 June: John holds a council of his own',
-        story:[`John of Antioch reached Ephesus on 26 June to find Nestorius already deposed. Within hours, with Candidian present, he gathered the Syrian bishops and the protesters at his lodgings. Why not simply join the council already sitting? They had three objections:`,
-          `<ul><li><b>It was illegal.</b> Cyril had opened it against the emperor's order and his commissioner's protest, without the Syrian bishops or Rome's legates, so in their eyes it had no authority.</li><li><b>Cyril's theology.</b> His Twelve Anathemas, sent to Nestorius the year before, read to the Syrians like the old heresy of Apollinaris, which swallowed Christ's humanity into his divinity.</li><li><b>Memnon.</b> The bishop of Ephesus had shut the city's churches to them, and they accused his supporters of violence.</li></ul>`,
-          `John's council deposed Cyril and Memnon and excommunicated everyone who had sided with them until they rejected the Twelve Anathemas. Ephesus now had two councils, each claiming to be the real one.`],
-        desc:"Most of the protesters who signed neither side later came over to Cyril.",
-        src:`Sources: the acts of John's council, preserved in the Acts; <a href="${CYR}">Cyril's Twelve Anathemas</a>.`,
-        lab:{cyril:"With Cyril (22 Jun)",john:"Signed John's council",waver:'Protested, signed neither',none:'Not yet recorded',nestorius:'Nestorius'}},
- final:{title:'July: Rome backs Cyril and the sides set',
-        story:[`The pope's legates, the bishops Arcadius and Projectus and the priest Philip, arrived around 10 July and endorsed the deposition of Nestorius. With Rome behind it, Cyril's council summoned John three times to answer for deposing Cyril. He refused, and on 17 July it excommunicated him and the bishops with him. Both councils kept appealing to the emperor.`,
-          `The quarrel was settled outside Ephesus. In August an imperial official arrested Cyril, Memnon and Nestorius. That autumn Theodosius accepted Nestorius's deposition and sent him back to his monastery near Antioch, let Cyril go home to Alexandria, and dissolved the council. In 433 Cyril and John made peace: John accepted that Nestorius was deposed, and Cyril accepted a statement of faith drafted by the Syrians without insisting on his Twelve Anathemas.`],
-        desc:"11 of the bishops with Cyril appear only in his letters from outside the sessions, most from a group lobbying for him in Constantinople. John's bishops were excommunicated on 17 July.",
-        src:`Sources: the Acts of the later sessions; ${SOC}; <a href="https://tertullian.org/fathers/evagrius_1_book1.htm">Evagrius, <i>Church History</i> 1</a>.`,
-        lab:{cyril:'With Cyril',switched:'Protested, then joined Cyril',john:'With John',none:'No final record',nestorius:'Nestorius'}}
+ jun21:{title:'21 June: the Contestatio',
+        story:[`Theodosius II summoned the council to Ephesus for Pentecost, 7 June 431. The dispute concerned Nestorius, bishop of Constantinople, who objected to calling Mary <i>Theotokos</i>, “God-bearer”. Cyril of Alexandria accused him of dividing Christ into two persons.`,
+          `Cyril arrived with about fifty Egyptian bishops and had the support of Memnon of Ephesus and the bishops of Asia. John of Antioch and the bishops of Oriens had not yet arrived, nor had the legates of Pope Celestine. Cyril fixed the opening for 22 June. On 21 June bishops already in the city signed a protest asking him to wait for John, the Contestatio. The imperial commissioner, Count Candidian, supported them.`],
+        desc:"65 signed the Contestatio; Basil of Larissa protested in a letter to the emperor. Of these 66, 37 were with John at the end of July and 29 with Cyril.",
+        src:`Sources: the Contestatio, ACO I.4; ${SOC}.`,
+        lab:{john:'Protested the opening',none:'No protest recorded',nestorius:'Nestorius'}},
+ jun22:{title:"22 June: first session of Cyril's council",
+        story:[`Cyril opened the council in the church of Mary at Ephesus. Candidian read the emperor's instructions and asked for a delay; the bishops asked him to leave. Nestorius was summoned three times and refused to attend until all the bishops had arrived.`,
+          `The council read the Nicene Creed, approved Cyril's Second Letter to Nestorius as agreeing with it, and rejected Nestorius's reply. Extracts from his writings were read, and he was deposed the same day. Cyril describes the torchlight escort that followed in a letter to the clergy and people of Alexandria (Letter 24). Candidian had the posted sentence taken down and reported the session to the emperor as irregular.`],
+        desc:"Grey: bishops not named in the lists of 22 June.",
+        src:`Sources: minutes and subscriptions of the first session, ACO I.1.2; <a href="${CYR}">Cyril's letters to Nestorius</a>.`,
+        lab:{cyril:'In the lists of 22 June',john:'Protested; absent',none:'Not in the lists of 22 June',nestorius:'Nestorius, deposed'}},
+ jun26:{title:'26 June: the council of John of Antioch',
+        story:[`John reached Ephesus on 26 June, after Nestorius had been deposed. The same day, with Candidian present, he met the bishops of Oriens and the protesters of 21 June at his lodgings.`,
+          `Their acts and letters give three objections. Cyril had opened the council against the emperor's instructions and before the bishops of Oriens and the Roman legates arrived. His Twelve Chapters, sent to Nestorius in 430, were in their view Apollinarian. Memnon had closed the churches of Ephesus to them, and his supporters had used force.`,
+          `John's council deposed Cyril and Memnon and excommunicated the bishops who had joined them until they condemned the Twelve Chapters.`],
+        desc:"Violet: protesters of 21 June who signed neither council's acts by 26 June. 29 of the 33 later signed with Cyril.",
+        src:`Sources: acts of John's council, ACO I.1.5; <a href="${CYR}">Cyril's Twelve Chapters</a>.`,
+        lab:{cyril:'With Cyril (lists of 22 June)',john:"Signed at John's council",waver:'Protested; in neither council',none:'Not in the lists by 26 June',nestorius:'Nestorius'}},
+ final:{title:'July: the later sessions',
+        story:[`The Roman legates, the bishops Arcadius and Projectus and the presbyter Philip, arrived about 10 July and confirmed the deposition of Nestorius. Cyril's council then summoned John three times. He did not appear, and on 17 July the council excommunicated him and the bishops with him. Both councils continued to petition the emperor.`,
+          `In August the imperial official John, count of the sacred largesses, placed Cyril, Memnon and Nestorius under arrest. In the autumn Theodosius confirmed the deposition of Nestorius, who returned to his monastery near Antioch, allowed Cyril to return to Alexandria, and dissolved the council. In 433 Cyril and John were reconciled on the basis of a formula of union drafted by the bishops of Oriens.`],
+        desc:"11 of the bishops with Cyril are known only from letters written outside the sessions, most from a group acting for him in Constantinople.",
+        src:`Sources: acts of the July sessions, ACO I.1.3 and I.1.7; ${SOC}; <a href="https://tertullian.org/fathers/evagrius_1_book1.htm">Evagrius, <i>Church History</i> 1</a>.`,
+        lab:{cyril:'With Cyril',switched:'Protested, then with Cyril',john:'With John',none:'Side not recorded',nestorius:'Nestorius'}}
 };
 const ORDER = ['cyril','switched','waver','none','john','nestorius'];
-const bLab = (b, lab) => { const st=b.st[stage]; return (lab[st]||st) + (stage==='final' && b.away ? ' (in letters, not at the sessions)' : ''); };
+const bLab = (b, lab) => { const st=b.st[stage]; return (lab[st]||st) + (stage==='final' && b.away ? ' (letters only)' : ''); };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mix = (a,b,t) => { const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)); const A=p(a),B=p(b); return '#'+A.map((x,i)=>Math.round(x+(B[i]-x)*t).toString(16).padStart(2,'0')).join(''); };
-// blue (all Cyril) -> purple (even split) -> red (all John), like a US swing-state map
-const ramp = t => t<.5 ? mix('#1f4e8c','#7a3e96',t*2) : mix('#7a3e96','#b8322a',(t-.5)*2);
+// teal (all Cyril) -> sand (even) -> ochre (all John)
+const ramp = t => t<.5 ? mix(C.cyril,'#b3a378',t*2) : mix('#b3a378',C.john,(t-.5)*2);
+const proxy = b => b.represented ? ' (by proxy' + (b.proxy ? ': ' + b.proxy : '') + ')' : '';
+const ref = b => b.pp ? `Guillén Pérez de Ploch 2001, p. ${esc(b.pp)}${b.es && b.es!==b.name ? ' (' + esc(b.es) + ')' : ''}` : '';
 
 const map = L.map('map',{zoomSnap:.25,preferCanvas:true,attributionControl:true}).fitBounds([[29,19],[44.5,42]]);
 window.ephMap = map;
+L.control.scale({imperial:false,maxWidth:140,position:'bottomleft'}).addTo(map);
 // one shared canvas: stacked canvases would let the top one swallow the pointer,
 // so provinces and dots share it and the dots are kept last in draw order (raiseDots)
 const R = L.canvas({tolerance:3});
 map.attributionControl.setPrefix(false).addAttribution('Bishops: Guillén Pérez de Ploch 2001 · Sees: Pleiades · Provinces: after Cplakidas, Wikimedia Commons, CC BY-SA · Coast: Natural Earth');
 const dark = matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme!=='light' || document.documentElement.dataset.theme==='dark';
-const landCol = dark ? '#2b2620' : '#efe7d6', lineCol = dark ? '#6b6157' : '#8c7f6c';
+const landCol = dark ? '#2b2620' : '#f1ebde', lineCol = dark ? '#6b6157' : '#8c7f6c';
+
+// graticule every 5 degrees, under the land so it shows only at sea
+map.createPane('grat').style.zIndex = 350;
+const GR = L.canvas({pane:'grat'}), gs = {renderer:GR,interactive:false,color:dark?'#34444a':'#b2c3c7',weight:1};
+for(let y=-10; y<=70; y+=5) L.polyline([[y,-30],[y,70]],gs).addTo(map);
+for(let x=-30; x<=70; x+=5) L.polyline([[-10,x],[70,x]],gs).addTo(map);
 
 const geo = (g) => ({type:'Feature',geometry:g,properties:{}});
 L.geoJSON(geo(D.land),{interactive:false,style:{color:lineCol,weight:.8,fillColor:landCol,fillOpacity:1}}).addTo(map);
-const LS = {diocese:{color:dark?'#b3a48f':'#5b4f42',weight:1.8,dashArray:'8 4 2 4'}, frontier:{color:dark?'#d9c9b0':'#3d342b',weight:2.4}, 'east-west':{color:'#b8322a',weight:1.6,dashArray:'6 5'}};
+const LS = {diocese:{color:dark?'#b3a48f':'#5b4f42',weight:1.6,dashArray:'8 4 2 4'}, frontier:{color:dark?'#d9c9b0':'#3d342b',weight:2.4}, 'east-west':{color:dark?'#d9c9b0':'#3d342b',weight:1.4,dashArray:'2 4'}};
 const dioLines = L.layerGroup(D.lines.map(l => L.polyline(l.coords.map(c=>[c[1],c[0]]),Object.assign({interactive:false},LS[l.kind]||LS.diocese))));
-// diocese names, in their own pane above the shading; the pane ignores the pointer so dots stay clickable
+// diocese and city names, in their own pane above the shading; the pane ignores the pointer so dots stay clickable
 map.createPane('dlab').style.cssText = 'z-index:450;pointer-events:none';
 (D.dioLabels||[]).forEach(({name:n,lat,lon}) => dioLines.addLayer(L.marker([lat,lon],{pane:'dlab',interactive:false,keyboard:false,
     icon:L.divIcon({className:'dlab',html:`<span>${n}</span>`,iconSize:[0,0]})})));
-document.getElementById('lkey').innerHTML = [['diocese','Diocese boundary'],['frontier','Frontier of the empire'],['east-west','Border between the eastern and western empires']]
+(D.cities||[]).forEach(({name:n,lat,lon}) => L.marker([lat,lon],{pane:'dlab',interactive:false,keyboard:false,
+    icon:L.divIcon({className:'city',html:`<span>${n}</span>`,iconSize:[0,0]})}).addTo(map));
+document.getElementById('lkey').innerHTML = [['diocese','Diocese boundary'],['frontier','Frontier of the empire'],['east-west','Division between the eastern and western empires']]
   .map(([k,t]) => `<li><svg width="34" height="10" aria-hidden="true"><line x1="1" y1="5" x2="33" y2="5" stroke="${LS[k].color}" stroke-width="${LS[k].weight}"${LS[k].dashArray?` stroke-dasharray="${LS[k].dashArray}"`:''}/></svg>${t}</li>`).join('');
 
 let stage = 'final', pset = 'atlas';
@@ -202,19 +243,19 @@ function mk(list, title){ return list.map(p => {
   return {p,lyr};
 });}
 const SETS = {
-  atlas: mk(D.atlas, p => p.name + (p.book.length ? ' (' + p.book.join(', ') + ')' : ' (no bishops in the lists)'))
+  atlas: mk(D.atlas, p => p.name + (p.book.length && p.book.join(', ')!==p.name ? ' (' + p.book.join(', ') + ')' : ''))
 };
 let provShapes = SETS.atlas;
 function useSet(k){ provL.clearLayers(); pset=k; provShapes=SETS[k]; provShapes.forEach(o=>provL.addLayer(o.lyr)); shade(); raiseDots(); }
 function raiseDots(){ if(map.hasLayer(absL)) absL.eachLayer(l=>l.bringToFront()); seeMarks.forEach(o=>o.m.bringToFront()); }
 function counts(p,s){ return (p.tally.st||{})[s]||{}; }
 function provTip(p, title){
-  const c = counts(p,stage), lab = STAGES[stage].lab;
+  const c = counts(p,stage), lab = STAGES[stage].lab, nb = p.tally.n_bishops||0;
   const rows = ORDER.filter(k=>c[k]).map(k=>`<div><span style="color:${C[k]}">&#9679;</span> ${esc(lab[k]||k)}: ${c[k]}</div>`).join('');
-  return `<strong>${esc(title)}</strong><br><span style="color:#6b635a">${p.tally.n_bishops||0} bishops at Ephesus · ${p.tally.n_sees_known||0} sees known</span>${rows}`;
+  return `<strong>${esc(title)}</strong><br><span style="color:#625a51">${nb ? nb + (nb===1?' bishop':' bishops') + ' in the lists' : 'No bishop in the lists'} · ${p.tally.n_sees_known||0} sees known</span>${rows}`;
 }
-// five steps rather than a smooth gradient: most provinces sent only a handful of bishops
-const STEPS = [['All Cyril',0],['Mostly Cyril',.25],['Split',.5],['Mostly John',.75],['All John',1]];
+// five classes rather than a smooth gradient: most provinces sent only a handful of bishops
+const STEPS = [['0%',0],['1–39%',.25],['40–60%',.5],['61–99%',.75],['100%',1]];
 const stepOf = t => t===0 ? 0 : t===1 ? 4 : t<0.4 ? 1 : t>0.6 ? 3 : 2;
 function shade(){
   const on=document.getElementById('tProv').checked, n=[0,0,0,0,0];
@@ -223,37 +264,36 @@ function shade(){
     const cy = (c.cyril||0)+(c.switched||0), jo = (c.john||0)+(c.waver||0);
     const tot = cy+jo, k = tot ? stepOf(jo/tot) : -1;
     if(k>=0) n[k]++;
-    lyr.setStyle(tot && on ? {fillColor:ramp(STEPS[k][1]),fillOpacity:.55} : {fillOpacity:0});
+    lyr.setStyle(tot && on ? {fillColor:ramp(STEPS[k][1]),fillOpacity:.6} : {fillOpacity:0});
   });
   document.getElementById('steps').innerHTML = STEPS.map(([lab,t],k)=>`<li><i><b style="background:${ramp(t)}"></b></i>${lab}<em>${n[k]}</em></li>`).join('');
 }
 
 const absL = L.layerGroup(D.absent.map(a => L.circleMarker([a.lat,a.lon],{renderer:R,radius:2.6,weight:1,color:dark?'#a89f93':'#7d7368',fill:false,opacity:.8})
-  .bindTooltip(`${esc(a.see)} (${esc(a.province)}): no bishop at Ephesus`))).addTo(map);
+  .bindTooltip(`${esc(a.see)} (${esc(a.province)}): no bishop in the lists`))).addTo(map);
 
 const seeL = L.layerGroup().addTo(map);
 const seeMarks = D.sees.map(s => {
-  const m = L.circleMarker([s.lat,s.lon],{renderer:R,radius:3.6+1.4*(s.bishops.length-1),weight:1.3,color:dark?'#f4efe6':'#1b1714',fillOpacity:1,
+  const m = L.circleMarker([s.lat,s.lon],{renderer:R,radius:3.6+1.4*(s.bishops.length-1),weight:1.2,color:dark?'#f4efe6':'#1b1714',fillOpacity:1,
            dashArray: (s.cert==='approximate'||s.cert==='uncertain')?'2.5 2':null});
-  m.bindPopup(()=>seePop(s),{maxWidth:300});
+  m.bindPopup(()=>seePop(s),{maxWidth:320});
   m.bindTooltip(()=>seeTip(s),{direction:'top',offset:[0,-6]});
   m.on('popupopen',()=>m.closeTooltip());
   seeL.addLayer(m); return {s,m};
 });
 function seeTip(s){
   const lab = STAGES[stage].lab;
-  const loc = (s.cert==='approximate'||s.cert==='uncertain') ? `<div style="color:#8a5a00;font-size:12px">Location ${esc(s.cert)}: ${esc(s.lnote)}</div>` : '';
-  return `<strong>${esc(s.see)}</strong> <span style="color:#6b635a">${esc(s.province)}</span>` + loc + s.bishops.map(b=>{
+  const loc = (s.cert==='approximate'||s.cert==='uncertain') ? `<div style="color:#7a5a1a;font-size:12px">Location ${esc(s.cert)}: ${esc(s.lnote)}</div>` : '';
+  return `<strong>${esc(s.see)}</strong> <span style="color:#625a51">${esc(s.province)}</span>` + loc + s.bishops.map(b=>{
     const st=b.st[stage];
-    return `<div><span style="color:${C[st]}">&#9679;</span> ${esc(b.name)}${b.represented?' (repr.)':''}: ${esc(bLab(b,lab))}</div>`;}).join('')
-    + `<div style="color:#6b635a;font-size:12px">Click for every list signed</div>`;
+    return `<div><span style="color:${C[st]}">&#9679;</span> ${esc(b.name)}${proxy(b)}: ${esc(bLab(b,lab))}</div>`;}).join('');
 }
 function seePop(s){
   const lab = STAGES[stage].lab;
-  return `<h3>${esc(s.see)}</h3><div class="pp">${esc(s.province)} · ${esc(s.diocese)}<br>Location: ${esc(s.cert||'')}${s.lnote?' – '+esc(s.lnote):''}</div>` + s.bishops.map(b=>{
+  return `<h3>${esc(s.see)}</h3><div class="pp">Province of ${esc(s.province)}, diocese of ${esc(s.diocese)}<br>Location ${esc(s.cert||'')}${s.lnote?': '+esc(s.lnote):''}</div>` + s.bishops.map(b=>{
     const st=b.st[stage];
-    return `<div class="bp"><strong>${esc(b.name)}</strong>${b.represented?' <em>(represented)</em>':''} <span class="tag" style="background:${C[st]}">${esc(bLab(b,lab))}</span>
-    <ul>${b.lists.map(l=>`<li>${esc(l)}</li>`).join('')||'<li>No signature in these lists</li>'}</ul></div>`;}).join('');
+    return `<div class="bp"><strong>${esc(b.name)}</strong>${esc(proxy(b))} <span class="tag" style="background:${C[st]}">${esc(bLab(b,lab))}</span>
+    <ul>${b.lists.map(l=>`<li>${esc(LISTS[l].t)}, ${LISTS[l].d} (${LISTS[l].e})</li>`).join('')||'<li>In none of these lists; named in letters</li>'}</ul><div class="ref">${ref(b)}</div></div>`;}).join('');
 }
 function paint(){
   seeMarks.forEach(({s,m})=>{
@@ -268,27 +308,31 @@ function panel(){
   const n = keys.reduce((a,k)=>a+t[k],0);
   const S = STAGES[stage];
   document.getElementById('sth').textContent = S.title;
-  document.getElementById('story').innerHTML = S.story.map(p => p.startsWith('<ul') ? p : `<p>${p}</p>`).join('');
+  document.getElementById('story').innerHTML = S.story.map(p => `<p>${p}</p>`).join('');
   document.getElementById('desc').innerHTML = S.desc;
   document.getElementById('src').innerHTML = S.src;
   unplacedList();
   document.getElementById('bar').innerHTML = keys.map(k=>`<span style="width:${100*t[k]/n}%;background:${C[k]}" title="${esc(lab[k])}: ${t[k]}"></span>`).join('');
   document.getElementById('legend').innerHTML = keys.map(k=>`<li><i style="background:${C[k]}"></i>${esc(lab[k])}<b>${t[k]}</b></li>`).join('')
-    + `<li><i style="border:1.5px solid #7d7368"></i>See that sent no one<b>${D.absent.length}</b></li>`
-    + `<li><i style="border:1.5px dashed #1b1714;background:transparent"></i>Location approximate or uncertain<b>${D.sees.filter(s=>s.cert==='approximate'||s.cert==='uncertain').length}</b></li>`;
+    + `<li><i style="background:transparent;border-color:#7d7368"></i>See with no bishop in the lists<b>${D.absent.length}</b></li>`
+    + `<li><i style="border-style:dashed;background:transparent"></i>Location approximate or uncertain<b>${D.sees.filter(s=>s.cert==='approximate'||s.cert==='uncertain').length}</b></li>`;
   document.querySelectorAll('.stages button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===stage));
 }
 function unplacedList(){
   const U = D.unplaced || [], lab = STAGES[stage].lab;
   document.getElementById('unp').hidden = !U.length;
-  document.getElementById('unpS').textContent = `${U.length} bishops whose sees can't be placed`;
+  document.getElementById('unpS').textContent = `${U.length} bishops whose sees cannot be located (included in the totals)`;
   const rank = b => ORDER.indexOf(b.st[stage]);
   document.getElementById('unpL').innerHTML = U.slice().sort((a,b)=>rank(a)-rank(b) || a.province.localeCompare(b.province) || a.name.localeCompare(b.name)).map(b =>
-    `<li><i style="background:${C[b.st[stage]]}"></i><div><strong>${esc(b.name)}</strong> of ${esc(b.see)} <span style="color:var(--mute)">(${esc(b.province)})</span>`
-    + `<small>${esc(bLab(b,lab))}${b.represented?' · represented':''}${b.lists.length?' · '+esc(b.lists.join('; ')):''}</small>`
-    + (b.why ? `<small><em>Why no dot:</em> ${esc(b.why)}</small>` : '') + `</div></li>`).join('');
+    `<li><i style="background:${C[b.st[stage]]}"></i><div>${esc(b.name)} of ${esc(b.see)} <span style="color:var(--mute)">(${esc(b.province)})</span>`
+    + `<small>${esc(bLab(b,lab))}${esc(proxy(b))}${b.lists.length?' · '+b.lists.map(l=>esc(LISTS[l].s)).join('; '):''}</small>`
+    + (b.why ? `<small>Location: ${esc(b.why)}</small>` : '') + `</div></li>`).join('');
 }
 function setStage(s){ stage=s; shade(); paint(); panel(); map.closePopup(); try{history.replaceState(null,'',s==='final'?location.pathname+location.search:'#'+s)}catch(e){} }
+
+const ALL = D.sees.flatMap(s=>s.bishops).concat(D.unplaced||[]);
+document.getElementById('lists').innerHTML = Object.entries(LISTS).map(([k,l]) =>
+  `<tr><td>${esc(l.t)}</td><td class="d">${l.d}</td><td class="d">${l.e}</td><td class="n">${ALL.filter(b=>b.lists.includes(k)).length}</td></tr>`).join('');
 
 document.querySelectorAll('.stages button').forEach(b=>b.addEventListener('click',()=>setStage(b.dataset.s)));
 document.addEventListener('keydown',e=>{
@@ -304,11 +348,12 @@ dioLines.addTo(map);
 
 const nb = D.sees.reduce((a,s)=>a+s.bishops.length,0);
 document.getElementById('note').innerHTML =
- `<p>Bishops and lists: M. G. Guillén Pérez de Ploch, <a href="https://revistas.um.es/ayc/issue/view/5011">Hombres de fe, hombres políticos. El Concilio de Éfeso (431) y sus participantes</a> (Antigüedad y Cristianismo XVIII, 2001), whose tables mark each bishop against the lists in Schwartz's <i>Acta Conciliorum Oecumenicorum</i>. Sees placed with the <a href="https://pleiades.stoa.org">Pleiades</a> gazetteer.</p>
- <p>${nb} of ${Object.values(D.totals.final).reduce((a,b)=>a+b,0)} bishops are drawn. The rest, at sees that could not be placed, are listed under the legend and still count in the totals.</p>
- <p>Province outlines and the frontier come from <a href="https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg">The Roman Empire ca. 400 AD</a> by Cplakidas (Wikimedia Commons, CC BY-SA; the derived shapes here are under the same licence). The coastline and lakes are modern, from <a href="https://www.naturalearthdata.com">Natural Earth</a>, so ancient harbours now silted up, such as Ephesus itself, sit inland. The atlas was fitted to real coordinates through ${D.georef.n} of its city markers; a city typically lands ${D.georef.loo_median_km} km from its true position. The atlas shows one Pamphylia where the book has two, so the book's Pamphylia I and II share one shade. The book has one Macedonia where the atlas has two, so each Macedonian bishop counts in the atlas province his see lies in, or the nearest one.</p>
- <p>Each see was checked against the <a href="https://imperium.ahlfeldt.se">Digital Atlas of the Roman Empire</a>: ${D.sees.filter(s=>s.cert==='confirmed').length} of ${D.sees.length} agree within 1 km. Fifteen sees were placed or moved by hand, from the published literature. Hover a dashed ring to see why its location is uncertain.</p>
- <p>Signatures are not secret ballots: the lists were copied, corrected and padded after the fact.</p>`;
+ `<p>Bishops and lists: M. G. Guillén Pérez de Ploch, <a href="https://revistas.um.es/ayc/issue/view/5011">Hombres de fe, hombres políticos. El Concilio de Éfeso (431) y sus participantes</a> (<i>Antigüedad y Cristianismo</i> 18, 2001), whose tables mark each bishop against the lists in the ACO. Each see's details give the page of the table on which its bishop appears.</p>
+ <p>A bishop is counted if he held a see in 431, took a side by an act of his own (attending, voting, signing, serving on a deputation, or being listed by either party as acting with the other), and is not already represented by another. The book lists 286 bishops; six fail this test and are listed in the <a href="https://github.com/andrewdamitio/ephesus-431-map/blob/main/DATA.md">notes on the data</a>. Of the ${ALL.length} counted, ${nb} are mapped; the others are listed under “Sees not mapped”.</p>
+ <p>Names are given in their usual English or Latin form: places after the Barrington Atlas as published in <a href="https://pleiades.stoa.org">Pleiades</a>, persons in the conventional Latin spelling. The book's Spanish forms are kept in the data files.</p>
+ <p>Sees were located with Pleiades and checked against the <a href="https://imperium.ahlfeldt.se">Digital Atlas of the Roman Empire</a>: ${D.sees.filter(s=>s.cert==='confirmed').length} of ${D.sees.length} mapped sees agree within 1 km. Fifteen were placed or moved by hand from the published literature. A dashed outline marks a location that is approximate or uncertain.</p>
+ <p>Province outlines and the frontier are from <a href="https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg">The Roman Empire ca. 400 AD</a> by Cplakidas (Wikimedia Commons, CC BY-SA), fitted to ${D.georef.n} located cities (median error ${D.georef.loo_median_km} km). The coastline and lakes are modern, from <a href="https://www.naturalearthdata.com">Natural Earth</a>, so harbours since silted up, Ephesus among them, lie inland. The atlas has one Pamphylia where the book has two, which therefore share a shade; the book has one Macedonia where the atlas has two, and each Macedonian bishop is counted in the atlas province containing, or nearest to, his see.</p>
+ <p>The lists were copied, corrected and supplemented after the sessions, so a name in a list does not prove presence on that day.</p>`;
 
 setStage((location.hash||'').slice(1) in STAGES ? location.hash.slice(1) : 'final');
 }
