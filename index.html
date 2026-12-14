@@ -197,7 +197,7 @@ function panel(){
     + `<li><i style="border:1.5px dashed #1b1714;background:transparent"></i>Location approximate or uncertain<b>${D.sees.filter(s=>s.cert==='approximate'||s.cert==='uncertain').length}</b></li>`;
   document.querySelectorAll('.stages button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===stage));
 }
-function setStage(s){ stage=s; shade(); paint(); panel(); map.closePopup(); try{history.replaceState(null,'','#'+s)}catch(e){} }
+function setStage(s){ stage=s; shade(); paint(); panel(); map.closePopup(); try{history.replaceState(null,'',s==='final'?location.pathname+location.search:'#'+s)}catch(e){} }
 
 document.querySelectorAll('.stages button').forEach(b=>b.addEventListener('click',()=>setStage(b.dataset.s)));
 document.addEventListener('keydown',e=>{
