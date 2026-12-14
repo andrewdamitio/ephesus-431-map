@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fdfcf8,#12100e);--ink:light-dark(#1b1714,#ece6dc);--mute:light-dark(#625a51,#a89f93);--line:light-dark(#cfc6b8,#3a332c);
---cyr:#1d5c66;--joh:#b0622a;--sw:#86bcc2;--wav:#7a6a9e;--non:#a39b90;--sea:light-dark(#dfe7e8,#1b262b);--land:light-dark(#f1ebde,#2b2620)}
+--cyr:#1f4e8c;--joh:#b8322a;--sw:#5fa3d9;--mid:#7a3e96;--wav:#c98a1b;--non:#9c958c;--sea:light-dark(#dfe7e8,#1b262b);--land:light-dark(#f1ebde,#2b2620)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
@@ -50,7 +50,7 @@ aside{padding:14px 18px 18px;border-left:1px solid var(--ink);overflow:auto;max-
 .steps{list-style:none;padding:0;margin:4px 0 3px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;font-size:12px;line-height:1.2;color:var(--mute);text-align:center}
 .steps i{display:block;height:12px;background:var(--land);position:relative;margin-bottom:3px;border:1px solid var(--line)}
 .steps li+li i{border-left:0}
-.steps i b{position:absolute;inset:0;opacity:.6}
+.steps i b{position:absolute;inset:0;opacity:.55}
 .steps em{display:block;font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
 .small{font-size:12.5px;line-height:1.4;color:var(--mute);margin:3px 0 0}
 #story{font-size:15px}
@@ -129,7 +129,7 @@ table.lists{width:100%;border-collapse:collapse;font-size:13px;margin:2px 0 4px}
 <ul id="unpL"></ul></details>
 <h3 class="sc">Layers</h3>
 <div class="tog">
-<label><input type="checkbox" id="tAbs" checked> Sees with no bishop in the lists</label>
+<label><input type="checkbox" id="tAbs"> Sees with no bishop in the lists</label>
 <label><input type="checkbox" id="tProv" checked> Province shading</label>
 <label><input type="checkbox" id="tDio" checked> Diocese boundaries and frontier</label>
 <ul class="lkey" id="lkey"></ul>
@@ -157,7 +157,7 @@ table.lists{width:100%;border-collapse:collapse;font-size:13px;margin:2px 0 4px}
 <script>
 {
 const D = __DATA__;
-const C = {cyril:'#1d5c66', john:'#b0622a', switched:'#86bcc2', waver:'#7a6a9e', none:'#a39b90', nestorius:'#111111'};
+const C = {cyril:'#1f4e8c', john:'#b8322a', switched:'#5fa3d9', waver:'#c98a1b', none:'#9c958c', nestorius:'#111111'};
 const SOC = '<a href="https://www.newadvent.org/fathers/26017.htm">Socrates, <i>Church History</i> 7.34</a>', CYR = 'https://ccel.org/ccel/schaff/npnf214.x.html';
 // the lists, in the order of the council; keys are those stored on each bishop
 const LISTS = {
@@ -186,7 +186,7 @@ const STAGES = {
         story:[`John reached Ephesus on 26 June, after Nestorius had been deposed. The same day, with Candidian present, he met the bishops of Oriens and the protesters of 21 June at his lodgings.`,
           `Their acts and letters give three objections. Cyril had opened the council against the emperor's instructions and before the bishops of Oriens and the Roman legates arrived. His Twelve Chapters, sent to Nestorius in 430, were in their view Apollinarian. Memnon had closed the churches of Ephesus to them, and his supporters had used force.`,
           `John's council deposed Cyril and Memnon and excommunicated the bishops who had joined them until they condemned the Twelve Chapters.`],
-        desc:"Violet: protesters of 21 June who signed neither council's acts by 26 June. 29 of the 33 later signed with Cyril.",
+        desc:"Amber: protesters of 21 June who signed neither council's acts by 26 June. 29 of the 33 later signed with Cyril.",
         src:`Sources: acts of John's council, ACO I.1.5; <a href="${CYR}">Cyril's Twelve Chapters</a>.`,
         lab:{cyril:'With Cyril (lists of 22 June)',john:"Signed at John's council",waver:'Protested; in neither council',none:'Not in the lists by 26 June',nestorius:'Nestorius'}},
  final:{title:'July: the later sessions',
@@ -200,8 +200,8 @@ const ORDER = ['cyril','switched','waver','none','john','nestorius'];
 const bLab = (b, lab) => { const st=b.st[stage]; return (lab[st]||st) + (stage==='final' && b.away ? ' (letters only)' : ''); };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mix = (a,b,t) => { const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)); const A=p(a),B=p(b); return '#'+A.map((x,i)=>Math.round(x+(B[i]-x)*t).toString(16).padStart(2,'0')).join(''); };
-// teal (all Cyril) -> sand (even) -> ochre (all John)
-const ramp = t => t<.5 ? mix(C.cyril,'#b3a378',t*2) : mix('#b3a378',C.john,(t-.5)*2);
+// blue (all Cyril) -> purple (even) -> red (all John)
+const ramp = t => t<.5 ? mix(C.cyril,'#7a3e96',t*2) : mix('#7a3e96',C.john,(t-.5)*2);
 const proxy = b => b.represented ? ' (by proxy' + (b.proxy ? ': ' + b.proxy : '') + ')' : '';
 const ref = b => b.pp ? `Guillén Pérez de Ploch 2001, p. ${esc(b.pp)}${b.es && b.es!==b.name ? ' (' + esc(b.es) + ')' : ''}` : '';
 
@@ -264,13 +264,13 @@ function shade(){
     const cy = (c.cyril||0)+(c.switched||0), jo = (c.john||0)+(c.waver||0);
     const tot = cy+jo, k = tot ? stepOf(jo/tot) : -1;
     if(k>=0) n[k]++;
-    lyr.setStyle(tot && on ? {fillColor:ramp(STEPS[k][1]),fillOpacity:.6} : {fillOpacity:0});
+    lyr.setStyle(tot && on ? {fillColor:ramp(STEPS[k][1]),fillOpacity:.55} : {fillOpacity:0});
   });
   document.getElementById('steps').innerHTML = STEPS.map(([lab,t],k)=>`<li><i><b style="background:${ramp(t)}"></b></i>${lab}<em>${n[k]}</em></li>`).join('');
 }
 
 const absL = L.layerGroup(D.absent.map(a => L.circleMarker([a.lat,a.lon],{renderer:R,radius:2.6,weight:1,color:dark?'#a89f93':'#7d7368',fill:false,opacity:.8})
-  .bindTooltip(`${esc(a.see)} (${esc(a.province)}): no bishop in the lists`))).addTo(map);
+  .bindTooltip(`${esc(a.see)} (${esc(a.province)}): no bishop in the lists`)));
 
 const seeL = L.layerGroup().addTo(map);
 const seeMarks = D.sees.map(s => {

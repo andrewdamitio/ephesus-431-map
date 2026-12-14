@@ -8,7 +8,7 @@ Version 1.0, December 2026. Map: https://andrewdamitio.github.io/ephesus-431-map
 
 ## The map
 
-Each filled circle is a see whose bishop appears in the lists, coloured by his side at the selected date: teal for Cyril, ochre for John. Open circles are sees known in 431 with no bishop in the lists. A dashed outline marks a location that is approximate or uncertain. Provinces are shaded by the share of their bishops with John, in five classes. Selecting a see shows its bishop, the lists that name him, with their volume in the *Acta Conciliorum Oecumenicorum* (ACO), and the page of the source table.
+Each filled circle is a see whose bishop appears in the lists, coloured by his side at the selected date: blue for Cyril, red for John. Open circles, off by default, are sees known in 431 with no bishop in the lists. A dashed outline marks a location that is approximate or uncertain. Provinces are shaded by the share of their bishops with John, in five classes. Selecting a see shows its bishop, the lists that name him, with their volume in the *Acta Conciliorum Oecumenicorum* (ACO), and the page of the source table.
 
 There are four dates: the Contestatio of 21 June (ACO I.4); the first session of Cyril's council, 22 June (ACO I.1.2); John's council, 26 June (ACO I.1.5); and the July sessions (ACO I.1.3, I.1.7).
 
