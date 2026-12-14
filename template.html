@@ -33,7 +33,20 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 .stages button{min-height:44px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;padding:4px 2px;cursor:pointer;line-height:1.1;font-size:14px}
 .stages button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .stages button:focus-visible,input:focus-visible{outline:3px solid var(--wav);outline-offset:2px}
-#desc{font-size:15px;margin:0 0 12px}
+#sth{font-size:21px;margin:2px 0 6px}
+#story{font-size:15px}
+#story p{margin:0 0 8px}
+#story ul{margin:0 0 8px;padding-left:18px}
+#story li{margin:0 0 4px}
+#desc{font-size:14px;margin:0 0 12px;padding:8px 10px;border-left:3px solid var(--line);color:var(--mute)}
+#desc strong{color:var(--ink)}
+.unp{margin:0 0 12px;font-size:14px;border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+.unp summary{cursor:pointer;font-weight:600;min-height:28px;display:list-item}
+.unp p{margin:4px 0 6px;color:var(--mute);font-size:13px}
+.unp ul{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.unp li{display:flex;gap:8px;align-items:flex-start}
+.unp li>i{width:12px;height:12px;border-radius:50%;flex:none;margin-top:4px;border:1px solid var(--ink)}
+.unp small{display:block;color:var(--mute);font-size:12.5px;line-height:1.35}
 .bar{display:flex;height:26px;border-radius:4px;overflow:hidden;margin:4px 0 6px}
 .bar span{display:block;height:100%}
 .legend{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:3px;font-size:14px}
@@ -68,9 +81,14 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 <button data-s="jun26">26 Jun<br><small>John's council</small></button>
 <button data-s="final">End of July<br><small>final sides</small></button>
 </div>
+<h2 id="sth"></h2>
+<div id="story"></div>
 <p id="desc"></p>
 <div class="bar" id="bar" aria-hidden="true"></div>
 <ul class="legend" id="legend"></ul>
+<details class="unp" id="unp"><summary id="unpS"></summary>
+<p>Their sees can't be located, so they have no dot on the map, but they count in the totals above.</p>
+<ul id="unpL"></ul></details>
 <div><strong style="font-size:14px">Province shading: share of bishops with Cyril</strong>
 <div class="ramp"></div><div class="rl"><span>all Cyril</span><span>even</span><span>all John</span></div>
 <div class="rl"><span>Unshaded: no bishop from the province took a side that day</span></div></div>
@@ -91,13 +109,26 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 const D = __DATA__;
 const C = {cyril:'#1f4e8c', john:'#b8322a', switched:'#5fa3d9', waver:'#c98a1b', none:'#9c958c', nestorius:'#111111'};
 const STAGES = {
- jun21:{desc:"Before John of Antioch and the Roman legates arrived, bishops signed a protest asking Cyril not to open the council yet. Red marks the protesters. Everyone else has no recorded stance yet.",
+ jun21:{title:'21 June: “Wait for John”',
+        story:[`Emperor Theodosius II had called the bishops to Ephesus for Pentecost, 7 June 431, to settle a bitter quarrel. Nestorius, bishop of Constantinople, objected to calling Mary <i>Theotokos</i>, “God-bearer”: to him it blurred the line between Christ's divine and human natures. Cyril of Alexandria accused him in turn of splitting Christ into two persons.`,
+          `Cyril arrived with about fifty Egyptian bishops and found a strong ally in Memnon, bishop of Ephesus, who controlled the city's churches and brought in the bishops of Asia. But John of Antioch and the bishops of Syria, Nestorius's natural allies, were still on the road, and Pope Celestine's legates had not come either. After two weeks Cyril announced that the council would open on 22 June. On the 21st, bishops already in the city signed a letter begging him to wait a few more days for John. The emperor's commissioner, Count Candidian, took their side.`],
+        desc:"<strong>On the map:</strong> red marks the bishops who signed the protest. Not all were Nestorius's allies: half of them went on to sign John's council, but 29 of the rest later signed with Cyril. Grey bishops have no recorded stance yet.",
         lab:{john:'Signed the protest',none:'No recorded stance',nestorius:'Nestorius'}},
- jun22:{desc:"Cyril opened the council anyway, and his first session deposed Nestorius. Blue marks bishops present or voting that day. Red marks protesters who stayed away. Grey bishops arrived later or appear only in later lists.",
+ jun22:{title:'22 June: Nestorius deposed in a day',
+        story:[`Cyril opened the council anyway, in the Church of Mary at Ephesus. Candidian came in person, read out the emperor's instructions and demanded a delay; the bishops sent him away. Nestorius was summoned three times and refused to come until all the bishops had arrived.`,
+          `The assembly read the Nicene Creed, declared Cyril's second letter to Nestorius in agreement with it and rejected Nestorius's reply. It heard extracts from his sermons and, before the day was out, deposed him. Crowds escorted the bishops home with torches. Candidian had the posted sentence torn down and reported to the emperor that the meeting was illegal.`],
+        desc:"<strong>On the map:</strong> blue marks bishops present or voting at Cyril's session. Red marks protesters who stayed away. Grey bishops arrived later or appear only in later lists.",
         lab:{cyril:"At Cyril's session",john:'Protested, stayed away',none:'Not yet recorded',nestorius:'Nestorius (deposed)'}},
- jun26:{desc:"John arrived and held his own council, which deposed Cyril and Memnon of Ephesus. Red marks its signatories. Ochre marks protesters who signed neither side, many of whom later came over to Cyril.",
+ jun26:{title:'26 June: John holds a council of his own',
+        story:[`John of Antioch reached Ephesus on 26 June to find Nestorius already deposed. Within hours, with Candidian present, he gathered the Syrian bishops and the protesters at his lodgings. Why not simply join the council already sitting? They had three objections:`,
+          `<ul><li><b>It was illegal.</b> Cyril had opened it against the emperor's order and his commissioner's protest, without the Syrian bishops or Rome's legates, so in their eyes it had no authority.</li><li><b>Cyril's theology.</b> His Twelve Anathemas, sent to Nestorius the year before, read to the Syrians like the old heresy of Apollinaris, which swallowed Christ's humanity into his divinity.</li><li><b>Memnon.</b> The bishop of Ephesus had shut the city's churches to them, and they accused his supporters of violence.</li></ul>`,
+          `John's council deposed Cyril and Memnon and excommunicated everyone who had sided with them until they rejected the Twelve Anathemas. Ephesus now had two councils, each claiming to be the real one.`],
+        desc:"<strong>On the map:</strong> red marks the signatories of John's council. Ochre marks protesters who signed neither side; most of them later came over to Cyril. Blue bishops had been with Cyril since 22 June.",
         lab:{cyril:"With Cyril (22 Jun)",john:"Signed John's council",waver:'Protested, signed neither',none:'Not yet recorded',nestorius:'Nestorius'}},
- final:{desc:"By late July the lines were set. Blue bishops signed Cyril's acts; 14 of them appear only in Cyril's letters from outside the sessions, most from a group lobbying for him in Constantinople. Red bishops stayed with John and were excommunicated by Cyril's assembly on 17 July. Light-blue bishops had protested in June, then signed with Cyril.",
+ final:{title:'July: Rome backs Cyril and the sides set',
+        story:[`The pope's legates, the bishops Arcadius and Projectus and the priest Philip, arrived around 10 July and endorsed the deposition of Nestorius. With Rome behind it, Cyril's council summoned John three times to answer for deposing Cyril. He refused, and on 17 July it excommunicated him and the bishops with him. Both councils kept appealing to the emperor.`,
+          `The quarrel was settled outside Ephesus. In August an imperial official arrested Cyril, Memnon and Nestorius. That autumn Theodosius accepted Nestorius's deposition and sent him back to his monastery near Antioch, let Cyril go home to Alexandria, and dissolved the council. In 433 Cyril and John made peace: John accepted that Nestorius was deposed, and Cyril accepted a statement of faith drafted by the Syrians without insisting on his Twelve Anathemas.`],
+        desc:"<strong>On the map:</strong> blue bishops signed Cyril's acts; 14 of them appear only in Cyril's letters from outside the sessions, most from a group lobbying for him in Constantinople. Light-blue bishops had protested in June, then signed with Cyril. Red bishops stayed with John and were excommunicated on 17 July.",
         lab:{cyril:'With Cyril',switched:'Protested, then joined Cyril',john:'With John',none:'No final record',nestorius:'Nestorius'}}
 };
 const ORDER = ['cyril','switched','waver','none','john','nestorius'];
@@ -190,12 +221,26 @@ function panel(){
   const t = D.totals[stage], lab = STAGES[stage].lab;
   const keys = ORDER.filter(k=>t[k]);
   const n = keys.reduce((a,k)=>a+t[k],0);
-  document.getElementById('desc').textContent = STAGES[stage].desc;
+  const S = STAGES[stage];
+  document.getElementById('sth').textContent = S.title;
+  document.getElementById('story').innerHTML = S.story.map(p => p.startsWith('<ul') ? p : `<p>${p}</p>`).join('');
+  document.getElementById('desc').innerHTML = S.desc;
+  unplacedList();
   document.getElementById('bar').innerHTML = keys.map(k=>`<span style="width:${100*t[k]/n}%;background:${C[k]}" title="${esc(lab[k])}: ${t[k]}"></span>`).join('');
   document.getElementById('legend').innerHTML = keys.map(k=>`<li><i style="background:${C[k]}"></i>${esc(lab[k])}<b>${t[k]}</b></li>`).join('')
     + `<li><i style="border:1.5px solid #7d7368"></i>See that sent no one<b>${D.absent.length}</b></li>`
     + `<li><i style="border:1.5px dashed #1b1714;background:transparent"></i>Location approximate or uncertain<b>${D.sees.filter(s=>s.cert==='approximate'||s.cert==='uncertain').length}</b></li>`;
   document.querySelectorAll('.stages button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===stage));
+}
+function unplacedList(){
+  const U = D.unplaced || [], lab = STAGES[stage].lab;
+  document.getElementById('unp').hidden = !U.length;
+  document.getElementById('unpS').textContent = `${U.length} bishops whose sees can't be placed`;
+  const rank = b => ORDER.indexOf(b.st[stage]);
+  document.getElementById('unpL').innerHTML = U.slice().sort((a,b)=>rank(a)-rank(b) || a.province.localeCompare(b.province) || a.name.localeCompare(b.name)).map(b =>
+    `<li><i style="background:${C[b.st[stage]]}"></i><div><strong>${esc(b.name)}</strong> of ${esc(b.see)} <span style="color:var(--mute)">(${esc(b.province)})</span>`
+    + `<small>${esc(bLab(b,lab))}${b.represented?' · represented':''}${b.lists.length?' · '+esc(b.lists.join('; ')):''}</small>`
+    + (b.why ? `<small><em>Why no dot:</em> ${esc(b.why)}</small>` : '') + `</div></li>`).join('');
 }
 function setStage(s){ stage=s; shade(); paint(); panel(); map.closePopup(); try{history.replaceState(null,'',s==='final'?location.pathname+location.search:'#'+s)}catch(e){} }
 
@@ -215,7 +260,7 @@ dioLines.addTo(map);
 const nb = D.sees.reduce((a,s)=>a+s.bishops.length,0);
 document.getElementById('note').innerHTML =
  `<p>Bishops and lists: M. G. Guillén Pérez de Ploch, <a href="https://revistas.um.es/ayc/issue/view/5011">Hombres de fe, hombres políticos. El Concilio de Éfeso (431) y sus participantes</a> (Antigüedad y Cristianismo XVIII, 2001), whose tables mark each bishop against the lists in Schwartz's <i>Acta Conciliorum Oecumenicorum</i>. Sees placed with the <a href="https://pleiades.stoa.org">Pleiades</a> gazetteer.</p>
- <p>${nb} of 286 bishops are drawn; the rest sit at sees that could not be placed, but count in the totals. Province outlines, coastline, diocese lines and frontier are traced from <a href="https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg">The Roman Empire ca. 400 AD</a> by Cplakidas (Wikimedia Commons, CC BY-SA; so are these derived shapes), itself compiled from historical atlases, the Notitia Dignitatum and the Synecdemus. It was fitted to real coordinates through ${D.georef.n} of its city markers matched to Pleiades: a city's predicted position is typically ${D.georef.loo_median_km} km off (90% within ${D.georef.loo_p90_km} km). 89% of located sees fall inside the atlas province the book assigns them to; the misses sit near borders. The atlas shows one Pamphylia and two Macedonias where the book lists Pamphylia I–II and one Macedonia, so those share a shade. The other outline option gives each see the land nearest it, merged by the book's province. A dashed ring marks a see whose location is approximate or uncertain; hover it for the reason. Each location was cross-checked against a second gazetteer, the <a href="https://imperium.ahlfeldt.se">Digital Atlas of the Roman Empire</a>: ${D.sees.filter(s=>s.cert==='confirmed').length} of ${D.sees.length} drawn sees agree within 1 km (the two are not fully independent: both draw partly on the Barrington Atlas). Nine sees were placed or moved by hand from excavation reports and other gazetteers (vici.org, the DAI gazetteer, Wikidata), and island sees sit at their town rather than the island's centre. Signatures are not secret ballots: lists were copied, corrected and padded after the fact.</p>`;
+ <p>${nb} of 286 bishops are drawn; the rest sit at sees that could not be placed; they are listed under the legend and count in the totals. Province outlines, coastline, diocese lines and frontier are traced from <a href="https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg">The Roman Empire ca. 400 AD</a> by Cplakidas (Wikimedia Commons, CC BY-SA; so are these derived shapes), itself compiled from historical atlases, the Notitia Dignitatum and the Synecdemus. It was fitted to real coordinates through ${D.georef.n} of its city markers matched to Pleiades: a city's predicted position is typically ${D.georef.loo_median_km} km off (90% within ${D.georef.loo_p90_km} km). 89% of located sees fall inside the atlas province the book assigns them to; the misses sit near borders. The atlas shows one Pamphylia and two Macedonias where the book lists Pamphylia I–II and one Macedonia, so those share a shade. The other outline option gives each see the land nearest it, merged by the book's province. A dashed ring marks a see whose location is approximate or uncertain; hover it for the reason. Each location was cross-checked against a second gazetteer, the <a href="https://imperium.ahlfeldt.se">Digital Atlas of the Roman Empire</a>: ${D.sees.filter(s=>s.cert==='confirmed').length} of ${D.sees.length} drawn sees agree within 1 km (the two are not fully independent: both draw partly on the Barrington Atlas). Nine sees were placed or moved by hand from excavation reports and other gazetteers (vici.org, the DAI gazetteer, Wikidata), and island sees sit at their town rather than the island's centre. Signatures are not secret ballots: lists were copied, corrected and padded after the fact.</p>`;
 
 setStage((location.hash||'').slice(1) in STAGES ? location.hash.slice(1) : 'final');
 }

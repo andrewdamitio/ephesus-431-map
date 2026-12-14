@@ -84,6 +84,12 @@ for (lat, lon), bs in by_see.items():
                  for b in bs]))
 absent = [dict(lat=round(float(s['lat']), 4), lon=round(float(s['lon']), 4), see=s['see'], province=s['province'], cert=s.get('location_certainty',''))
           for s in located if s['has_bishop_at_ephesus'] == 'no']
+# bishops whose see could not be placed: listed beside the map instead of drawn
+unplaced = [dict(name=b['bishop'], see=b['see'], province=b['province'], diocese=b['diocese'], st=b['_st'], away=b['_away'],
+                 represented=b['represented_not_present'] == 'yes',
+                 lists=[lab for k, lab in LIST_LABELS if b[k] == 'yes'],
+                 why=b.get('location_note') or b.get('geo_status', ''))
+            for b in bish if not b['lat']]
 
 # ---- province tallies -----------------------------------------------------
 tally = {}
@@ -111,7 +117,7 @@ dio_east['geometry'] = dio_east.geometry.simplify(0.02, preserve_topology=True)
 data = dict(
     dioceses=[dict(name=r['diocese'], geom=r3(r.geometry)) for _, r in dio_east.iterrows()],
     provinces=[dict(name=r['province'], geom=r3(r.geometry), tally=tally.get(r['province'], {})) for _, r in prov.iterrows()],
-    sees=sees_out, absent=absent,
+    sees=sees_out, absent=absent, unplaced=unplaced,
     totals={stg: {} for stg in ['jun21', 'jun22', 'jun26', 'final']},
 )
 for b in bish:
