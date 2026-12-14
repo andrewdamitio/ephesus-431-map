@@ -63,8 +63,14 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 .lkey svg{flex:none}
 .lsrc{font-size:12.5px;line-height:1.4;color:var(--mute);margin:2px 0 0 26px}
 .dlab span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:700 13px/1 Alegreya,Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:light-dark(#3d342b,#e3d9cc);text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 7px var(--bg);opacity:.8}
+.lsrc a,.src a{color:inherit}
+.src{font-size:12.5px;line-height:1.4;color:var(--mute);margin:-2px 0 10px}
 .note{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
 .note a{color:inherit}
+.note summary{cursor:pointer;font-weight:600;color:var(--ink);font-size:14px;min-height:28px;display:list-item}
+.note h3{font-size:13px;margin:10px 0 4px;color:var(--ink)}
+.note ul{margin:0 0 8px;padding-left:16px}
+.note li{margin:0 0 4px}
 .leaflet-popup-content{font-size:14px;line-height:1.4;margin:10px 12px}
 .leaflet-popup-content h3{font:700 16px Alegreya,Georgia,serif;margin:0 0 2px}
 .pp{color:#6b635a;font-size:13px;margin-bottom:6px}
@@ -88,6 +94,7 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 </div>
 <h2 id="sth"></h2>
 <div id="story"></div>
+<p class="src" id="src"></p>
 <p id="desc"></p>
 <div class="bar" id="bar" aria-hidden="true"></div>
 <ul class="legend" id="legend"></ul>
@@ -105,9 +112,21 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 <label><input type="checkbox" id="tProv" checked> Province shading</label>
 <label><input type="checkbox" id="tDio" checked> Dioceses (groups of provinces) and frontier</label>
 <ul class="lkey" id="lkey"></ul>
-<p class="lsrc">In the late empire a diocese was a civil region grouping several provinces, not a bishop's district. Which provinces belonged to which diocese is recorded in the Notitia Dignitatum, a list of offices from about 400. The lines are the outer edges of those groups, traced from the same atlas map as the provinces, so they are just as approximate.</p>
+<p class="lsrc">A diocese was a civil group of provinces, not a bishop's district. Source: the <a href="https://sourcebooks.web.fordham.edu/source/notitiadignitatum.asp">Notitia Dignitatum</a> (c. 400); lines traced from the atlas map.</p>
 </div>
-<div class="note" id="note"></div>
+<details class="note"><summary>Sources and method</summary>
+<h3>Primary sources</h3>
+<ul>
+<li>The Acts of the Council of Ephesus: signature lists, session minutes and letters of both councils. Edited by E. Schwartz, <i>Acta Conciliorum Oecumenicorum</i> I (1922–30); English translation by R. Price and T. Graumann, <i>The Council of Ephesus of 431</i> (Liverpool, 2020).</li>
+<li>Cyril's letters to Nestorius and the Twelve Anathemas: <a href="https://ccel.org/ccel/schaff/npnf214.x.html">English translation</a> (Nicene and Post-Nicene Fathers II.14).</li>
+<li>Socrates, <a href="https://www.newadvent.org/fathers/26017.htm"><i>Church History</i> 7.34</a>.</li>
+<li>Evagrius, <a href="https://tertullian.org/fathers/evagrius_1_book1.htm"><i>Church History</i>, book 1</a>.</li>
+<li>Cyril of Scythopolis, <i>Life of Euthymius</i>, for Peter, bishop of the Saracen camps.</li>
+<li>The <a href="https://sourcebooks.web.fordham.edu/source/notitiadignitatum.asp">Notitia Dignitatum</a>, for the provinces in each diocese.</li>
+</ul>
+<h3>Data and method</h3>
+<div id="note"></div>
+</details>
 </aside>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -115,27 +134,32 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 {
 const D = __DATA__;
 const C = {cyril:'#1f4e8c', john:'#b8322a', switched:'#5fa3d9', waver:'#c98a1b', none:'#9c958c', nestorius:'#111111'};
+const SOC = '<a href="https://www.newadvent.org/fathers/26017.htm">Socrates, <i>Church History</i> 7.34</a>', CYR = 'https://ccel.org/ccel/schaff/npnf214.x.html';
 const STAGES = {
  jun21:{title:'21 June: “Wait for John”',
         story:[`Emperor Theodosius II had called the bishops to Ephesus for Pentecost, 7 June 431, to settle a bitter quarrel. Nestorius, bishop of Constantinople, objected to calling Mary <i>Theotokos</i>, “God-bearer”: to him it blurred the line between Christ's divine and human natures. Cyril of Alexandria accused him in turn of splitting Christ into two persons.`,
           `Cyril arrived with about fifty Egyptian bishops and found a strong ally in Memnon, bishop of Ephesus, who controlled the city's churches and brought in the bishops of Asia. But John of Antioch and the bishops of Syria, Nestorius's natural allies, were still on the road, and Pope Celestine's legates had not come either. After two weeks Cyril announced that the council would open on 22 June. On the 21st, bishops already in the city signed a letter begging him to wait a few more days for John. The emperor's commissioner, Count Candidian, took their side.`],
         desc:"<strong>On the map:</strong> red marks the bishops who signed the protest. Not all were Nestorius's allies: half of them went on to sign John's council, but 29 of the rest later signed with Cyril. Grey bishops have no recorded stance yet.",
+        src:`Sources: the protest and Candidian's objections, in the Acts of the council; ${SOC}.`,
         lab:{john:'Signed the protest',none:'No recorded stance',nestorius:'Nestorius'}},
  jun22:{title:'22 June: Nestorius deposed in a day',
         story:[`Cyril opened the council anyway, in the Church of Mary at Ephesus. Candidian came in person, read out the emperor's instructions and demanded a delay; the bishops sent him away. Nestorius was summoned three times and refused to come until all the bishops had arrived.`,
           `The assembly read the Nicene Creed, declared Cyril's second letter to Nestorius in agreement with it and rejected Nestorius's reply. It heard extracts from his sermons and, before the day was out, deposed him. Crowds escorted the bishops home with torches. Candidian had the posted sentence torn down and reported to the emperor that the meeting was illegal.`],
         desc:"<strong>On the map:</strong> blue marks bishops present or voting at Cyril's session. Red marks protesters who stayed away. Grey bishops arrived later or appear only in later lists.",
+        src:`Sources: minutes of the first session, in the Acts; <a href="${CYR}">Cyril's letters to Nestorius</a>.`,
         lab:{cyril:"At Cyril's session",john:'Protested, stayed away',none:'Not yet recorded',nestorius:'Nestorius (deposed)'}},
  jun26:{title:'26 June: John holds a council of his own',
         story:[`John of Antioch reached Ephesus on 26 June to find Nestorius already deposed. Within hours, with Candidian present, he gathered the Syrian bishops and the protesters at his lodgings. Why not simply join the council already sitting? They had three objections:`,
           `<ul><li><b>It was illegal.</b> Cyril had opened it against the emperor's order and his commissioner's protest, without the Syrian bishops or Rome's legates, so in their eyes it had no authority.</li><li><b>Cyril's theology.</b> His Twelve Anathemas, sent to Nestorius the year before, read to the Syrians like the old heresy of Apollinaris, which swallowed Christ's humanity into his divinity.</li><li><b>Memnon.</b> The bishop of Ephesus had shut the city's churches to them, and they accused his supporters of violence.</li></ul>`,
           `John's council deposed Cyril and Memnon and excommunicated everyone who had sided with them until they rejected the Twelve Anathemas. Ephesus now had two councils, each claiming to be the real one.`],
         desc:"<strong>On the map:</strong> red marks the signatories of John's council. Ochre marks protesters who signed neither side; most of them later came over to Cyril. Blue bishops had been with Cyril since 22 June.",
+        src:`Sources: the acts of John's council, preserved in the Acts; <a href="${CYR}">Cyril's Twelve Anathemas</a>.`,
         lab:{cyril:"With Cyril (22 Jun)",john:"Signed John's council",waver:'Protested, signed neither',none:'Not yet recorded',nestorius:'Nestorius'}},
  final:{title:'July: Rome backs Cyril and the sides set',
         story:[`The pope's legates, the bishops Arcadius and Projectus and the priest Philip, arrived around 10 July and endorsed the deposition of Nestorius. With Rome behind it, Cyril's council summoned John three times to answer for deposing Cyril. He refused, and on 17 July it excommunicated him and the bishops with him. Both councils kept appealing to the emperor.`,
           `The quarrel was settled outside Ephesus. In August an imperial official arrested Cyril, Memnon and Nestorius. That autumn Theodosius accepted Nestorius's deposition and sent him back to his monastery near Antioch, let Cyril go home to Alexandria, and dissolved the council. In 433 Cyril and John made peace: John accepted that Nestorius was deposed, and Cyril accepted a statement of faith drafted by the Syrians without insisting on his Twelve Anathemas.`],
         desc:"<strong>On the map:</strong> blue bishops signed Cyril's acts; 14 of them appear only in Cyril's letters from outside the sessions, most from a group lobbying for him in Constantinople. Light-blue bishops had protested in June, then signed with Cyril. Red bishops stayed with John and were excommunicated on 17 July.",
+        src:`Sources: the Acts of the later sessions; ${SOC}; <a href="https://tertullian.org/fathers/evagrius_1_book1.htm">Evagrius, <i>Church History</i> 1</a>.`,
         lab:{cyril:'With Cyril',switched:'Protested, then joined Cyril',john:'With John',none:'No final record',nestorius:'Nestorius'}}
 };
 const ORDER = ['cyril','switched','waver','none','john','nestorius'];
@@ -239,6 +263,7 @@ function panel(){
   document.getElementById('sth').textContent = S.title;
   document.getElementById('story').innerHTML = S.story.map(p => p.startsWith('<ul') ? p : `<p>${p}</p>`).join('');
   document.getElementById('desc').innerHTML = S.desc;
+  document.getElementById('src').innerHTML = S.src;
   unplacedList();
   document.getElementById('bar').innerHTML = keys.map(k=>`<span style="width:${100*t[k]/n}%;background:${C[k]}" title="${esc(lab[k])}: ${t[k]}"></span>`).join('');
   document.getElementById('legend').innerHTML = keys.map(k=>`<li><i style="background:${C[k]}"></i>${esc(lab[k])}<b>${t[k]}</b></li>`).join('')
