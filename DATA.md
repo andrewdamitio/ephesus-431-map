@@ -4,8 +4,8 @@ Two tables built from M. G. Guillén Pérez de Ploch, *Hombres de fe, hombres po
 
 ## Files
 
-- **ephesus431_bishops.csv**: 286 bishops, one row each, as the book lists them. The map counts 282: `counted` = no marks four, with the reason in `not_counted_reason` (see the review of 14 Dec 2026).
-- **ephesus431_sees.csv**: 802 sees. 279 had a counted bishop in the lists. 523 are sees the book records in its geography chapter (ch. III) that sent no one.
+- **ephesus431_bishops.csv**: 286 bishops, one row each, as the book lists them. The map counts 280: `counted` = no marks six, with the reason in `not_counted_reason` (see the review of 14 Dec 2026).
+- **ephesus431_sees.csv**: 802 sees. 278 had a counted bishop in the lists. 524 are sees the book records in its geography chapter (ch. III) that sent no one.
 
 ## Faction (`faction`)
 
@@ -41,7 +41,7 @@ The map's end-of-July colour, computed from the list columns (code in `pipeline/
 
 | Side | Rule | Bishops |
 |---|---|---|
-| with Cyril | signed Cyril's deposition of Nestorius or his July lists (S1, S3, S4, P4), without having protested in June; or one of the 12 described below | 189 |
+| with Cyril | signed Cyril's deposition of Nestorius or his July lists (S1, S3, S4, P4), without having protested in June; or one of the 11 described below | 187 |
 | protested, then joined Cyril | signed the June protest, then Cyril's lists, and not John's 26 June council | 29 |
 | with John | signed John's 26 June council, or was listed as a dissident (1 Jul) or excommunicated (17 Jul) by Cyril's side, or signed an Oriental letter of late July or early August (A3, A4) | 59 |
 | no final record | none of the above | 4 |
@@ -52,7 +52,7 @@ The map's end-of-July colour, computed from the list columns (code in `pipeline/
 - the case of the bishops of Europa (A3);
 - the deputation and post-council letters (D1–D10).
 
-The imperial sacra (C1) doesn't count, because it names bishops of both sides. These 14 are Celestine of Rome (through his legates), Maximian of Constantinople, Eleusius of Neocaesarea (who voted by proxy on 22 June), and eleven bishops known only from those letters. Since 14 Dec 2026, Celestine and Maximian are not counted, which leaves 12 on the map.
+The imperial sacra (C1) doesn't count, because it names bishops of both sides. These 14 are Celestine of Rome (through his legates), Maximian of Constantinople, Eleusius of Neocaesarea (who voted by proxy on 22 June), and eleven bishops known only from those letters. Since 14 Dec 2026, Celestine, Maximian and the unnamed bishop of Sausadia and Aphrodisias (A3 only) are not counted, which leaves 11 on the map.
 
 The 4 counted as "no final record":
 - three bishops on the 22 June attendance or vote lists only: Eutychius of Erythrae, Protimius of Conana, and Acacius of Arca, who may be a duplicate of Caesarius of Arca;
@@ -101,7 +101,7 @@ Every located see was cross-checked against a second gazetteer, the Digital Atla
 
 | Rating | Meaning | Sees with a bishop |
 |---|---|---|
-| confirmed | Pleiades and DARE agree within 1 km, or the site is excavated | 204 |
+| confirmed | Pleiades and DARE agree within 1 km, or the site is excavated | 203 |
 | located | They agree within 6 km, or only one gazetteer has the place | 42 |
 | approximate | Only a district, lagoon, island or rough position is known | 5 |
 | uncertain | The gazetteers disagree by more than 6 km, the literature says the site is unknown, or Pleiades marks the identification with "?" | 12 |
@@ -140,18 +140,27 @@ Questions about the book's list. These were reviewed further on 14 Dec 2026; the
 - **Possible duplicates.** Perrebius of Lykostomion (book p. 141, under Macedonia) and Perrebius of Pharsalus (p. 142, Thessaly) have identical marks on every list. They may be one man, listed under two sees. Protimius of Conana (Pisidia) and Protimius of Comana (Pontus Polemoniacus) both appear only on the 22 June attendance and vote lists, and the two names differ by one letter. Acacius of Arca appears only on the 22 June attendance list, beside Acacius of nearby Melitene.
 - **Not at the council.** Acacius of Beroea, the aged bishop of Aleppo, is named only as someone the Orientals wrote to. Maximian of Constantinople was still a priest in summer 431: he was made bishop on 25 October, and the book lists him only in the deputation and post-council letters (D4–D9). Celestine of Rome did not travel and is counted through his legates, who are also counted. Philip, one of those legates, was a priest, not a bishop.
 
-Outcome. Four bishops are no longer counted. Their rows stay in `ephesus431_bishops.csv` with `counted` = no and the reason:
+Outcome. The test for counting a bishop is not whether he sat in the sessions, since the map shows sides, and a bishop who signed for Cyril from Constantinople took a side as clearly as one in the church at Ephesus. A bishop counts if:
 
-- **Celestine of Rome, Maximian of Constantinople and Acacius of Beroea** were not at the council. Rome is still represented by its three legates. Constantinople still has Nestorius. Beroea is now drawn as a see that sent no one.
+1. he was a bishop in 431;
+2. he took a side by an act of his own: he attended, voted, signed, served on a deputation, or was listed by either side as acting with the other (the 1 July and 17 July Oriental lists). Being written to, addressed in the emperor's letter (C1), or the subject of a case does not count; and
+3. his side is not already counted through someone else.
+
+Six of the book's 286 fail, and their rows stay in `ephesus431_bishops.csv` with `counted` = no and the reason:
+
+- **Maximian of Constantinople** (test 1) was a priest until 25 October 431. Constantinople still has Nestorius.
+- **Philip**, one of the papal legates (test 1), was a priest.
+- **Acacius of Beroea** (test 2) is only written to by the Orientals and addressed in the emperor's letter; he stayed in Beroea. Beroea is now drawn as a see that sent no one.
+- **The unnamed bishop of Sausadia and Aphrodisias** (test 2) is known only from the case of the bishops of Europa (A3), which concerns him. Sausadia is now drawn as a see that sent no one.
+- **Celestine of Rome** (test 3) took Cyril's side through his legates, the bishops Arcadius and Projectus, who are counted.
 - **Protimius of Comana** is the same man as Protimius of Conana. The editors of the council's acts assigned him to Comana Pontica. Later study of the manuscripts corrected this to Conana in Pisidia (E. Honigmann, *Patristic Studies*, 1953, pp. 74–77; S. Destephen, *Prosopographie du diocèse d'Asie*, p. 827). The book has both entries. Comana is now drawn as a see that sent no one.
 
-The end-of-July totals become: with Cyril 189, protested then joined Cyril 29, with John 59, no final record 4, Nestorius 1; 282 in all.
+The end-of-July totals become: with Cyril 187, protested then joined Cyril 29, with John 59, no final record 4, Nestorius 1; 280 in all. All 11 bishops known only from Cyril's letters pass the test: each signed the 13 August letter (A1) or served on a deputation (D7, D8). So do the bishops represented by a proxy, such as Capreolus of Carthage, whose deacon Bessula signed for him. So does Cyriacus of Diocletianopolis, who signed an Oriental letter in September; he stays "no final record" because the map's last date is the end of July.
 
 The other questions stay open, and the book's entries are kept:
 
 - **Perrebius.** The book's index ties Perrebius of Lykostomion only to its geography chapter (p. 112) and its table (p. 141). Its narrative and its appendices name only Perrebius of Pharsalus (pp. 114, 142, 306–339). The standard list of the bishops of Pharsalus (after Le Quien) has a Perrebius at Ephesus in 431. Together with the identical marks on every list, this suggests one man listed twice, but no source we could check says so.
 - **Acacius and Caesarius of Arca.** The standard list of the bishops of Arca has only Acacius in 431. The book has Acacius on the 22 June attendance list alone, and Caesarius on the deposition and the July lists. They may be one bishop, under two names in different lists.
-- **Philip**, one of the papal legates, was a priest, not a bishop. He is counted, as the book counts him, because he attended and signed for Rome.
 - **Eleusius of Neocaesarea** voted by proxy on 22 June and stays counted, as the book counts him.
 
 ## Coordinates (`geo_status`)

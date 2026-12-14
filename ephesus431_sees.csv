@@ -1,6 +1,6 @@
 see,province,diocese,patriarchate,has_bishop_at_ephesus,n_bishops,lat,lon,location_certainty,location_note,location_source,dare_check_km,pleiades_id,pleiades_title,geo_status,match_method
 Cartago,Roma,Occidente,Occidente,no,0,,,unlocated,no confident identification found,,,,,unlocated,alias+none
-Roma,Roma,Occidente,Occidente,yes,3,41.88987,12.49169,confirmed,City site known; drawn at the city centre,Pleiades 423025,0.7,423025,Roma,checked by eye,alias+exact-key
+Roma,Roma,Occidente,Occidente,yes,2,41.88987,12.49169,confirmed,City site known; drawn at the city centre,Pleiades 423025,0.7,423025,Roma,checked by eye,alias+exact-key
 Cartago,África,Occidente,Occidente,yes,1,36.85306,10.32306,confirmed,Pleiades and DARE agree within 1 km,Pleiades 314921,0.0,314921,Carthago,checked by eye,alias+exact-key
 Adramition,Asia,D. Asia,Constantinopla,yes,1,39.49864,26.9361,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550403,0.6,550403,Adramyttium,"auto (exact name, unique in province)",exact-key
 Aega,Asia,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
@@ -381,7 +381,7 @@ Orni,Europa,D. Tracia,Constantinopla,no,0,40.91431,27.28033,confirmed,Pleiades a
 Panion,Europa,D. Tracia,Constantinopla,no,0,40.90713,27.467,confirmed,Pleiades and DARE agree within 1 km,Pleiades 511351,0.0,511351,Panion/Theodosiopolis,"auto (exact name, unique in province)",exact-key
 Quersoneso,Europa,D. Tracia,Constantinopla,no,0,42.2801,27.76981,located,Pleiades and DARE agree within 4 km,Pleiades 216765,3.6,216765,Chersonesos,"auto (exact name, several candidates)",exact-key
 Sausadia,Europa,D. Tracia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
-Sausadia y Afrodisia,Europa,D. Tracia,Constantinopla,yes,1,40.53871,26.83464,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501352,0.0,501352,Aphrodisias/Col. Flaviopolis,"auto (exact name, unique in province)",exact-key
+Sausadia y Afrodisia,Europa,D. Tracia,Constantinopla,no,0,40.53871,26.83464,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501352,0.0,501352,Aphrodisias/Col. Flaviopolis,"auto (exact name, unique in province)",exact-key
 Anjialos,Haemimontos,D. Tracia,Constantinopla,no,0,42.55594,27.64137,confirmed,Pleiades and DARE agree within 1 km,Pleiades 216702,0.0,216702,Anchialus,"auto fuzzy, confirmed by DARE",fuzzy-0.91
 Debeltos,Haemimontos,D. Tracia,Constantinopla,no,0,42.38776,27.28105,confirmed,Pleiades and DARE agree within 1 km,Pleiades 216788,0.1,216788,Deultum,"auto (exact name, unique in province)",exact-key
 Debeltos y Sozópolis,Haemimontos,D. Tracia,Constantinopla,yes,1,42.38776,27.28105,confirmed,Pleiades and DARE agree within 1 km,Pleiades 216788,0.1,216788,Deultum,"auto (exact name, unique in province)",exact-key
