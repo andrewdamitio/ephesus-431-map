@@ -1,0 +1,11966 @@
+{
+ "bishops": [
+  {
+   "name": "Abibo",
+   "see": "Dolique",
+   "prov": "P. Eufratesia",
+   "pages": [
+    55,
+    56,
+    102,
+    280
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ablabio",
+   "see": "Amorion",
+   "prov": "P. Galacia Sal.",
+   "pages": [
+    66,
+    135,
+    180
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Abraamio",
+   "see": "Carras",
+   "prov": "P. Osroena",
+   "pages": [
+    100,
+    272
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Abraham",
+   "see": "Ostracina",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91,
+    139
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Acacio",
+   "see": "Arca",
+   "prov": "P. Armenia II",
+   "pages": [
+    71,
+    121,
+    136,
+    193
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Acacio",
+   "see": "Ariaracia",
+   "prov": "P. Armenia II",
+   "pages": [
+    51,
+    71,
+    136,
+    194,
+    195,
+    321,
+    328
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Acacio",
+   "see": "Berea",
+   "prov": "P. Siria I",
+   "pages": [
+    37,
+    39,
+    53,
+    54,
+    55,
+    97,
+    147,
+    232,
+    254,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    265,
+    268,
+    269,
+    274,
+    275,
+    276,
+    278,
+    279,
+    280,
+    281,
+    285,
+    286,
+    323,
+    338,
+    349,
+    350,
+    361
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Acacio",
+   "see": "Cotena",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86,
+    138,
+    219
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Acacio",
+   "see": "Melitene",
+   "prov": "P. Armenia II",
+   "pages": [
+    36,
+    37,
+    40,
+    42,
+    48,
+    51,
+    71,
+    136,
+    152,
+    165,
+    178,
+    179,
+    191,
+    192,
+    193,
+    194,
+    202,
+    238,
+    293,
+    294,
+    318,
+    319,
+    326,
+    327,
+    328,
+    354,
+    356
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Acilino",
+   "see": "Barbalisos",
+   "prov": "P. Eufratesia",
+   "pages": [
+    56,
+    103,
+    283
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Adelfio",
+   "see": "Onufis",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    139,
+    242
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Adelfio",
+   "see": "Sais",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    139,
+    241
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Aecio",
+   "see": "Pionia",
+   "prov": "P. Helesponto",
+   "pages": [
+    72,
+    136,
+    145,
+    197
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Afobio",
+   "see": "Coloa",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    170
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Aftoneto",
+   "see": "Heraclea Latmos",
+   "prov": "P. Caria",
+   "pages": [
+    74,
+    137,
+    201
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Agatocles",
+   "see": "Coronea",
+   "prov": "P. Acaya",
+   "pages": [
+    113,
+    142,
+    303,
+    335
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Aianes",
+   "see": "Sicamazon",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    141,
+    292
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Alejandro",
+   "see": "Apamea",
+   "prov": "P. Siria II",
+   "pages": [
+    40
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Alejandro",
+   "see": "Arcadiópolis",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    170
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Alejandro",
+   "see": "Cleopatris",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    139,
+    242
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Alejandro",
+   "see": "Hadrianos",
+   "prov": "P. Bitinia",
+   "pages": [
+    184
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Alejandro",
+   "see": "Hierápolis",
+   "prov": "P. Eufratesia",
+   "pages": [
+    40,
+    53,
+    54,
+    55,
+    56,
+    102,
+    148,
+    189,
+    225,
+    255,
+    261,
+    262,
+    265,
+    267,
+    271,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    332,
+    363,
+    365
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Alipio",
+   "see": "Sala",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92,
+    140,
+    247
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Amasio",
+   "see": "Capitolias",
+   "prov": "P. Palestina II",
+   "pages": [
+    334
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Amfiloquio",
+   "see": "Side",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    37,
+    62,
+    85,
+    138,
+    215,
+    216,
+    217,
+    231,
+    329,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ammon",
+   "see": "Butos",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    139,
+    240
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ammonio",
+   "see": "Laodicea",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ammonio",
+   "see": "Panefiso",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92,
+    140
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Anastasio",
+   "see": "Ténedos",
+   "prov": "P. Islas",
+   "pages": [
+    51,
+    56,
+    87,
+    146,
+    163,
+    221,
+    322,
+    330
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Anastasio",
+   "see": "Tesalónica",
+   "prov": "P. Macedonia",
+   "pages": [
+    339
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Anderio",
+   "see": "Quersoneso",
+   "prov": "P. Creta",
+   "pages": [
+    41,
+    115,
+    142,
+    308,
+    335,
+    336
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Andrés",
+   "see": "Hermópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    93,
+    140,
+    249,
+    250
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Andrés",
+   "see": "Samosata",
+   "prov": "P. Eufratesia",
+   "pages": [
+    39,
+    52,
+    53,
+    55,
+    102,
+    255,
+    265,
+    267,
+    269,
+    270,
+    271,
+    276,
+    277,
+    278,
+    279,
+    281,
+    282,
+    353,
+    365
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Anisio",
+   "see": "Tebas",
+   "prov": "P. Acaya",
+   "pages": [
+    41,
+    113,
+    142,
+    303,
+    335
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Antioco",
+   "see": "Bostra",
+   "prov": "P. Arabia",
+   "pages": [
+    105,
+    148,
+    287
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Antonio",
+   "see": "Germe",
+   "prov": "P. Helesponto",
+   "pages": [
+    329
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Apelas",
+   "see": "Cibira",
+   "prov": "P. Caria",
+   "pages": [
+    76,
+    137,
+    204
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Apeles",
+   "see": "Letópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93,
+    249
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Apringio",
+   "see": "Calcis",
+   "prov": "P. Siria I",
+   "pages": [
+    48,
+    97,
+    147,
+    258,
+    259,
+    274,
+    323
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Aquilides",
+   "see": "Elea",
+   "prov": "P. Asia",
+   "pages": [
+    65,
+    135,
+    175,
+    321
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Argino",
+   "see": "Pompeiópolis",
+   "prov": "P. Paflagonia",
+   "pages": [
+    68,
+    136,
+    186
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Aristobolo",
+   "see": "Thmuis",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92,
+    140
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Aristocrito",
+   "see": "Olimpo",
+   "prov": "P. Licia",
+   "pages": [
+    80,
+    137,
+    209
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Aristonico",
+   "see": "Laodicea",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76,
+    137,
+    204,
+    205,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Arquelao",
+   "see": "Mindos",
+   "prov": "P. Caria",
+   "pages": [
+    74,
+    137,
+    202
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Asclepiades",
+   "see": "Trapezópolis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76,
+    137,
+    146,
+    206,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Asterie",
+   "see": "Amida",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101,
+    148,
+    273
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Atanasio",
+   "see": "Atenas",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Atanasio",
+   "see": "Debeltos y Sozópolis",
+   "prov": "P. Haemimontos",
+   "pages": [
+    88,
+    139,
+    147,
+    222
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Atanasio",
+   "see": "Escepsis",
+   "prov": "P. Helesponto",
+   "pages": [
+    72,
+    136,
+    145
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Atanasio",
+   "see": "Páralos",
+   "prov": "P. Egipto",
+   "pages": [
+    41,
+    91,
+    139,
+    243
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Atanasio",
+   "see": "Paros",
+   "prov": "P. Islas",
+   "pages": [
+    87,
+    221,
+    330
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Atanasio",
+   "see": "Perra",
+   "prov": "P. Eufratesia",
+   "pages": [
+    239,
+    266,
+    282
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Atanasio",
+   "see": "Troas",
+   "prov": "P. Helesponto",
+   "pages": [
+    198
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Aureliano",
+   "see": "Irenópolis",
+   "prov": "P. Isauria",
+   "pages": [
+    100,
+    147,
+    268
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Ausonio",
+   "see": "Himeria",
+   "prov": "P. Osroena",
+   "pages": [
+    101,
+    148,
+    272
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Basilio",
+   "see": "Larisa",
+   "prov": "P. Tesalia",
+   "pages": [
+    56,
+    114,
+    149,
+    303,
+    304,
+    319,
+    335,
+    336,
+    337
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Bereniano",
+   "see": "Perge",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    62,
+    84,
+    121,
+    138,
+    146,
+    208,
+    209,
+    212,
+    213,
+    215,
+    320,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Bosporio",
+   "see": "Gangra. P, Paflagonia",
+   "prov": "",
+   "pages": [
+    68,
+    121,
+    136,
+    145,
+    186,
+    319,
+    327,
+    328
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Calícrates",
+   "see": "Naupactos",
+   "prov": "P. Acaya",
+   "pages": [
+    112,
+    142,
+    302
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Calinico",
+   "see": "Apamea",
+   "prov": "P. Bitinia",
+   "pages": [
+    67,
+    121,
+    135,
+    182,
+    319,
+    328
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Calistrato",
+   "see": "Isaurópolis",
+   "prov": "P. Licaonia",
+   "pages": [
+    82,
+    211
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Capreolo",
+   "see": "Cartago",
+   "prov": "",
+   "pages": [
+    41,
+    61,
+    134,
+    154,
+    338
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Celestino",
+   "see": "Roma",
+   "prov": "",
+   "pages": [
+    28,
+    29,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    41,
+    44,
+    55,
+    60,
+    61,
+    111,
+    134,
+    151,
+    152,
+    153,
+    155,
+    156,
+    157,
+    159,
+    160,
+    161,
+    163,
+    189,
+    232,
+    233,
+    236,
+    244,
+    245,
+    255,
+    290,
+    291,
+    316,
+    322,
+    336,
+    337,
+    338,
+    342,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    357,
+    358,
+    360,
+    361
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Cenobio",
+   "see": "Barca",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95,
+    141,
+    253
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Cenobio",
+   "see": "Cnosos",
+   "prov": "P. Creta",
+   "pages": [
+    115,
+    142,
+    308,
+    335
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Cenobio",
+   "see": "Zefirion",
+   "prov": "P. Cilicia I",
+   "pages": [
+    56,
+    98,
+    264
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Cesario",
+   "see": "Arca",
+   "prov": "P. Armenia II",
+   "pages": [
+    136,
+    194
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ciriaco",
+   "see": "Dioclecianópolis",
+   "prov": "P. Tracia",
+   "pages": [
+    87,
+    147,
+    222
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Cirilo",
+   "see": "Adana",
+   "prov": "P. Cilicia I",
+   "pages": [
+    97,
+    147,
+    263
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Cirilo",
+   "see": "Alejandría",
+   "prov": "",
+   "pages": [
+    28,
+    29,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    46,
+    47,
+    48,
+    49,
+    50,
+    52,
+    53,
+    54,
+    55,
+    89,
+    121,
+    139,
+    151,
+    152,
+    153,
+    154,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    206,
+    207,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    270,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    293,
+    294,
+    295,
+    296,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    326,
+    327,
+    329,
+    330,
+    331,
+    332,
+    335,
+    336,
+    337,
+    338,
+    340,
+    341,
+    342,
+    343,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Cirilo",
+   "see": "Coela",
+   "prov": "P. Europa",
+   "pages": [
+    66,
+    120,
+    135,
+    176,
+    177
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ciro",
+   "see": "Afrodisia",
+   "prov": "P. Caria",
+   "pages": [
+    74,
+    137,
+    201,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ciro",
+   "see": "Aquea",
+   "prov": "P. Augustámnica",
+   "pages": [
+    140,
+    247
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ciro",
+   "see": "Marcópolis",
+   "prov": "P. Osroena",
+   "pages": [
+    101,
+    148,
+    272
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Ciro",
+   "see": "Hierápolis",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ciro",
+   "see": "Tiro",
+   "prov": "P. Fenicia",
+   "pages": [
+    103,
+    148,
+    258,
+    284
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Cómodo",
+   "see": "Trípoli",
+   "prov": "P. Lidia",
+   "pages": [
+    73,
+    137,
+    146,
+    199
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Constancio",
+   "see": "Dioclea",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77,
+    137,
+    206
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Constantino",
+   "see": "Melitene",
+   "prov": "P. Armenia II",
+   "pages": [
+    193,
+    195
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Crisafio",
+   "see": "Apros",
+   "prov": "P. Europa",
+   "pages": [
+    51,
+    66,
+    135,
+    177,
+    321
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Crisaorio",
+   "see": "Afroditópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93,
+    140,
+    249
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Dafno",
+   "see": "Magnesia",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    168
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Dalmacio",
+   "see": "Cicico",
+   "prov": "P. Helesponto",
+   "pages": [
+    71,
+    121,
+    136,
+    145,
+    195,
+    196
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Daniel",
+   "see": "Colonia",
+   "prov": "P. Capadocia 11",
+   "pages": [
+    51,
+    70,
+    136,
+    190,
+    191,
+    319,
+    321,
+    328
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Daniel",
+   "see": "Darnis",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    38,
+    41,
+    95,
+    121,
+    140,
+    234,
+    240,
+    241,
+    252,
+    320
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Daniel",
+   "see": "Faustinópolis",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70,
+    145
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Dexiano",
+   "see": "Seleucia",
+   "prov": "P. Isauria",
+   "pages": [
+    99,
+    147,
+    267,
+    332
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Diodoro",
+   "see": "Tarsos",
+   "prov": "P. Cilicia I",
+   "pages": [
+    158,
+    259,
+    279,
+    280
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Diogenes",
+   "see": "Edesa",
+   "prov": "P. Osroena",
+   "pages": [
+    269
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Diogenes",
+   "see": "lonópolis",
+   "prov": "P. Paflagonia",
+   "pages": [
+    185,
+    186,
+    327
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Diogenes",
+   "see": "Seleucobelos",
+   "prov": "P. Siria II",
+   "pages": [
+    185,
+    274,
+    275
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Dion",
+   "see": "Tebas",
+   "prov": "P. Tesalia",
+   "pages": [
+    114,
+    142,
+    305
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Diogenes",
+   "see": "lonópolis",
+   "prov": "P. Paflagonia",
+   "pages": [
+    69,
+    145
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Diogenes",
+   "see": "Seleucobelos",
+   "prov": "P. Siria II",
+   "pages": [
+    102,
+    148,
+    274
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Docimasio",
+   "see": "Maronea",
+   "prov": "P. Rodope",
+   "pages": [
+    88,
+    139,
+    224
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Domnino",
+   "see": "Cesarea",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    294
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Domnino",
+   "see": "Cotueion",
+   "prov": "P. Frigia Sai.",
+   "pages": [
+    79,
+    137,
+    208
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Domnino",
+   "see": "Opunta",
+   "prov": "P. Acaya",
+   "pages": [
+    41,
+    335
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Domnino",
+   "see": "Opus",
+   "prov": "P. Acaya",
+   "pages": [
+    112,
+    142,
+    302
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Domno",
+   "see": "Cucuso",
+   "prov": "P. Armenia II",
+   "pages": [
+    194
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Domno",
+   "see": "Horcisto",
+   "prov": "P. Galacia Sai.",
+   "pages": [
+    67,
+    135,
+    180
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Donato",
+   "see": "Nicópolis",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    37,
+    114
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Doroteo",
+   "see": "Marcianópolis",
+   "prov": "P. Misia",
+   "pages": [
+    31,
+    51,
+    55,
+    56,
+    88,
+    147,
+    163,
+    225,
+    226,
+    236,
+    279,
+    330,
+    348
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Doroteo",
+   "see": "Mirina",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    135,
+    173
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Edesio",
+   "see": "Isinda",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85,
+    138,
+    146,
+    214
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Eleusio",
+   "see": "Neocesarea",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69,
+    136,
+    188,
+    319
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eleuterio",
+   "see": "lericó",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    295
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eleuterlo",
+   "see": "Sebaste",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    295
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Enepio",
+   "see": "Maximianópolis",
+   "prov": "P. Rodope",
+   "pages": [
+    88,
+    139,
+    223
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Entrequio",
+   "see": "Quios",
+   "prov": "P. Islas",
+   "pages": [
+    139,
+    222,
+    321
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Epicteto",
+   "see": "Corinto",
+   "prov": "P. Acaya",
+   "pages": [
+    53,
+    54,
+    238,
+    257,
+    261,
+    262,
+    276,
+    278,
+    287,
+    361
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Epifanio",
+   "see": "Cratea",
+   "prov": "P. Honoria",
+   "pages": [
+    68,
+    136,
+    184,
+    319
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Erenniano",
+   "see": "Mira",
+   "prov": "P. Licia",
+   "pages": [
+    79,
+    121,
+    137,
+    208,
+    209,
+    315,
+    319,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Espudasio",
+   "see": "Ceramos",
+   "prov": "P. Caria",
+   "pages": [
+    75,
+    137,
+    202
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Esteban",
+   "see": "lamnia",
+   "prov": "P. Palestina I",
+   "pages": [
+    291
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Esteban",
+   "see": "Teo",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    134,
+    171,
+    172
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Estrategio",
+   "see": "Atribis",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92,
+    140,
+    247
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eucario",
+   "see": "Dirraquion",
+   "prov": "P. Epiro Nuevo",
+   "pages": [
+    116,
+    142,
+    309,
+    335
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eudoxio",
+   "see": "Coma",
+   "prov": "P. Licia",
+   "pages": [
+    80,
+    121,
+    137,
+    209
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eugenio",
+   "see": "Apolonia",
+   "prov": "P. Bitinia",
+   "pages": [
+    67,
+    121,
+    135,
+    145,
+    183,
+    328
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Eulalio",
+   "see": "Calcedonia",
+   "prov": "P. Bitinia",
+   "pages": [
+    67,
+    135,
+    183,
+    321
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eulalio",
+   "see": "Nazianzos",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70,
+    191
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eulogio",
+   "see": "Terenutis",
+   "prov": "P. Egipto",
+   "pages": [
+    91,
+    121,
+    139,
+    243
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Euporo",
+   "see": "Hipepa",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    170
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Euprepio",
+   "see": "Bizia",
+   "prov": "P. Europa",
+   "pages": [
+    65,
+    120,
+    135,
+    145,
+    176,
+    177,
+    319,
+    322
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Eusebio",
+   "see": "Aspona",
+   "prov": "P. Galacia",
+   "pages": [
+    66,
+    135,
+    179
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eusebio",
+   "see": "Clazómenas",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    134,
+    172
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eusebio",
+   "see": "Dorilea",
+   "prov": "P. Frigia Sai.",
+   "pages": [
+    169,
+    171,
+    201
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eusebio",
+   "see": "Heraclea",
+   "prov": "P. Honoria",
+   "pages": [
+    68,
+    184
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eusebio",
+   "see": "Magnesia Sipilo",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    135,
+    172
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eusebio",
+   "see": "Nilópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93,
+    140,
+    249
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eusebio",
+   "see": "Pelusion",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91,
+    245
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eusebio",
+   "see": "Samosata",
+   "prov": "P. Eufratesia",
+   "pages": [
+    259
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eustacio",
+   "see": "Atalia",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    212,
+    213
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eustacio",
+   "see": "Docimion",
+   "prov": "P. Frigia Sai.",
+   "pages": [
+    79,
+    137,
+    207
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eustacio",
+   "see": "Parnaso",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70,
+    145,
+    190
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Eutalio",
+   "see": "Colofón",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    134,
+    171
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Euterio",
+   "see": "Estratonicia",
+   "prov": "P. Lidia",
+   "pages": [
+    74,
+    137,
+    146,
+    201
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Euterio",
+   "see": "Tiana",
+   "prov": "P. Capadocia II",
+   "pages": [
+    51,
+    53,
+    55,
+    56,
+    153,
+    163,
+    188,
+    189,
+    190,
+    261,
+    262,
+    319,
+    326
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Euterio",
+   "see": "Tiana",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70,
+    145,
+    362,
+    364,
+    365
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Eutiquio",
+   "see": "Eritrea",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    135,
+    172
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eutiquio",
+   "see": "Teodosiópolis",
+   "prov": "P. Asia",
+   "pages": [
+    65,
+    135,
+    174
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eutropio",
+   "see": "Etena",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86,
+    138,
+    219
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Eutropio",
+   "see": "Evaza",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    135,
+    170
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Evagrio",
+   "see": "Solos",
+   "prov": "P. Chipre",
+   "pages": [
+    107,
+    141,
+    289,
+    332
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Evagrio",
+   "see": "Valencia",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76,
+    146,
+    206,
+    319,
+    322,
+    330,
+    342
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Evoptio",
+   "see": "Ptolemais",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    48,
+    51,
+    95,
+    140,
+    252,
+    253
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Fania",
+   "see": "Harpasa",
+   "prov": "P. Caria",
+   "pages": [
+    75,
+    137,
+    203,
+    321
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Felipe",
+   "see": "Pergamo",
+   "prov": "P. Asia",
+   "pages": [
+    65,
+    135,
+    173
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Felipe",
+   "see": "Teodosiana",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77,
+    207
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Felix",
+   "see": "Apolonia",
+   "prov": "P. Epiro Nuevo",
+   "pages": [
+    116,
+    142,
+    299,
+    310,
+    335
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Fido",
+   "see": "Joppe",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    141,
+    293
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Filadelfo",
+   "see": "Gracianópolis",
+   "prov": "P. Rodope",
+   "pages": [
+    88,
+    139,
+    224
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Fileto",
+   "see": "Amizon",
+   "prov": "P. Caria",
+   "pages": [
+    75,
+    137,
+    202
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Filomeno",
+   "see": "Cinna",
+   "prov": "P. Galacia",
+   "pages": [
+    66,
+    135,
+    179
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Filon II",
+   "see": "Cirene",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95,
+    254
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Filtacio",
+   "see": "Resina",
+   "prov": "P. Osroena",
+   "pages": [
+    100,
+    148,
+    272
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Firmo",
+   "see": "Cesarea",
+   "prov": "P. Capadocia I",
+   "pages": [
+    37,
+    39,
+    48,
+    51,
+    52,
+    62,
+    120,
+    134,
+    164,
+    165,
+    166,
+    179,
+    185,
+    189,
+    255,
+    318,
+    320,
+    325,
+    326,
+    327,
+    353
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Flaviano",
+   "see": "Filipos",
+   "prov": "P. Macedonia",
+   "pages": [
+    35,
+    43,
+    48,
+    51,
+    112,
+    141,
+    157,
+    233,
+    291,
+    297,
+    298,
+    318,
+    320,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    351
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Foebammon",
+   "see": "Coptos",
+   "prov": "P. Tebas",
+   "pages": [
+    94,
+    140,
+    250,
+    251
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Fosco",
+   "see": "Ciatira",
+   "prov": "P. Lidia",
+   "pages": [
+    73,
+    137,
+    146,
+    199,
+    200
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Fritilas",
+   "see": "Heraclea",
+   "prov": "P. Europa",
+   "pages": [
+    45,
+    65,
+    120,
+    145,
+    175,
+    176,
+    318,
+    331
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Gayano",
+   "see": "Medaba",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Gemelino",
+   "see": "Perra",
+   "prov": "P. Eufratesia",
+   "pages": [
+    56,
+    102,
+    282,
+    283,
+    331,
+    332
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ceroncio",
+   "see": "Claudiópolis",
+   "prov": "P. Isauria",
+   "pages": [
+    100,
+    147,
+    268
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Glicon",
+   "see": "Cesarea",
+   "prov": "P. Palestina I",
+   "pages": [
+    334
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Gregorio",
+   "see": "Cerasus",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69,
+    136,
+    188,
+    319
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Gregorio",
+   "see": "Nazianzos",
+   "prov": "P. Capadocia II",
+   "pages": [
+    191
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Heladio",
+   "see": "Adramition",
+   "prov": "P. Asia",
+   "pages": [
+    65,
+    135,
+    174
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Heladio",
+   "see": "Ptolemais",
+   "prov": "P. Fenicia",
+   "pages": [
+    103,
+    148,
+    284
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Heladio",
+   "see": "Tarsos",
+   "prov": "P. Cilicia I",
+   "pages": [
+    51,
+    53,
+    55,
+    56,
+    97,
+    147,
+    153,
+    163,
+    189,
+    261,
+    262,
+    263,
+    264,
+    265
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Helanico",
+   "see": "Rodas",
+   "prov": "P. Islas",
+   "pages": [
+    41,
+    86,
+    220,
+    325,
+    329
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Heliades",
+   "see": "Zeugma",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102,
+    148,
+    280
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Heracleon",
+   "see": "Tralles",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    168
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Heraclidas",
+   "see": "Nisa",
+   "prov": "P. Capadocia I",
+   "pages": [
+    62,
+    166
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Heraclides",
+   "see": "Heracleópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93,
+    140,
+    248,
+    249
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Heraclio",
+   "see": "Tamiatis",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92,
+    140,
+    246
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Heraclio",
+   "see": "Tinis",
+   "prov": "P. Tebas",
+   "pages": [
+    94,
+    140,
+    251
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Hermógenes",
+   "see": "Rhinocorura",
+   "prov": "P. Augustámnica",
+   "pages": [
+    243,
+    244,
+    245
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Hermolao",
+   "see": "Atuda",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76,
+    137,
+    146,
+    205,
+    206,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Hermógenes",
+   "see": "Rhinocorura",
+   "prov": "P. Augustámnica",
+   "pages": [
+    41,
+    91,
+    139
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Hesiquio",
+   "see": "Castabala",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    147,
+    266
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Hesiquio",
+   "see": "Parion",
+   "prov": "P. Helesponto",
+   "pages": [
+    71,
+    136,
+    196,
+    319,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Hierax",
+   "see": "Afnaeon",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91,
+    140,
+    245
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Himerio",
+   "see": "Nicomedia",
+   "prov": "P. Bitinia",
+   "pages": [
+    48,
+    51,
+    53,
+    67,
+    145,
+    163,
+    180,
+    181,
+    261,
+    323,
+    328
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Idduas",
+   "see": "Esmirna",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    134,
+    172
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Isaac",
+   "see": "Helearquia",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Isaac",
+   "see": "Taua",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    139,
+    242
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Isaias",
+   "see": "Panemoticos",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    51,
+    85,
+    138,
+    215,
+    321
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Ibas",
+   "see": "Edesa",
+   "prov": "P. Osroena",
+   "pages": [
+    270
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Iconio",
+   "see": "Cortina",
+   "prov": "P. Creta",
+   "pages": [
+    115,
+    142,
+    308,
+    335,
+    336
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Jacobo",
+   "see": "Durostoros",
+   "prov": "P. Misia",
+   "pages": [
+    88,
+    147,
+    226
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Jovino",
+   "see": "Ascalon",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    295
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Juan",
+   "see": "Antioquía",
+   "prov": "",
+   "pages": [
+    28,
+    29,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44,
+    46,
+    48,
+    52,
+    53,
+    54,
+    55,
+    56,
+    96,
+    121,
+    147,
+    152,
+    153,
+    156,
+    157,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    175,
+    176,
+    178,
+    180,
+    181,
+    185,
+    188,
+    189,
+    190,
+    191,
+    193,
+    197,
+    198,
+    199,
+    202,
+    203,
+    205,
+    207,
+    209,
+    211,
+    214,
+    221,
+    223,
+    225,
+    232,
+    233,
+    235,
+    236,
+    237,
+    238,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    269,
+    271,
+    272,
+    273,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    283,
+    284,
+    285,
+    286,
+    287,
+    289,
+    290,
+    291,
+    294,
+    315,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    326,
+    327,
+    328,
+    332,
+    333,
+    335,
+    336,
+    337,
+    338,
+    341,
+    351,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    360,
+    361,
+    362,
+    363,
+    364,
+    365
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Juan",
+   "see": "Augustópolis",
+   "prov": "P. Palestina III",
+   "pages": [
+    110,
+    141,
+    296
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Juan",
+   "see": "Aureliópolis",
+   "prov": "P. Lidia",
+   "pages": [
+    73,
+    137,
+    146,
+    200
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Juan",
+   "see": "Damasco",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    40,
+    48,
+    104,
+    148,
+    255,
+    257,
+    285,
+    286,
+    323
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Juan",
+   "see": "Germanicia",
+   "prov": "P. Eufratesia",
+   "pages": [
+    56,
+    102,
+    265,
+    267,
+    277,
+    282
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Juan",
+   "see": "Hefesto",
+   "prov": "P. Augustámnica",
+   "pages": [
+    41,
+    92,
+    140,
+    246
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Juan",
+   "see": "Lesbos",
+   "prov": "P. Islas",
+   "pages": [
+    51,
+    87,
+    138,
+    146,
+    163,
+    221,
+    319,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Juan",
+   "see": "Proconeso",
+   "prov": "P. Helesponto",
+   "pages": [
+    71,
+    136
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Juan",
+   "see": "Niciu",
+   "prov": "P. Egipto",
+   "pages": [
+    228
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Juan",
+   "see": "Proconeso",
+   "prov": "P. Helesponto",
+   "pages": [
+    196,
+    330
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Juan",
+   "see": "Tiberias",
+   "prov": "P. Palestina II",
+   "pages": [
+    334
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Julián",
+   "see": "Larisa",
+   "prov": "P. Siria II",
+   "pages": [
+    102,
+    148,
+    274
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Julián",
+   "see": "Sárdica",
+   "prov": "P. Dacia Mediterranea",
+   "pages": [
+    51,
+    56,
+    116,
+    149,
+    310,
+    336,
+    337,
+    338,
+    339,
+    340
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Juvenal",
+   "see": "Jerusalén",
+   "prov": "",
+   "pages": [
+    35,
+    36,
+    37,
+    39,
+    48,
+    51,
+    60,
+    107,
+    108,
+    141,
+    152,
+    157,
+    191,
+    192,
+    207,
+    209,
+    217,
+    233,
+    235,
+    290,
+    291,
+    292,
+    294,
+    316,
+    317,
+    320,
+    334,
+    342,
+    343,
+    351,
+    354,
+    355
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Lampetio",
+   "see": "Casion",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91,
+    140,
+    244
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Letoio",
+   "see": "Libias",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    141,
+    294
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Libanio",
+   "see": "Palaiópolis",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85,
+    138,
+    146
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Limenio",
+   "see": "Setas",
+   "prov": "P. Lidia",
+   "pages": [
+    73,
+    137,
+    146,
+    200
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Luciano",
+   "see": "Topiros",
+   "prov": "P. Rodope",
+   "pages": [
+    88,
+    139,
+    224
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Máximo",
+   "see": "Assos",
+   "prov": "P. Asia",
+   "pages": [
+    65,
+    135
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Máximo",
+   "see": "Cima",
+   "prov": "P. Asia",
+   "pages": [
+    65,
+    135
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Máximo",
+   "see": "Demetrias",
+   "prov": "P. Tesalia",
+   "pages": [
+    56,
+    114,
+    149,
+    304
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Macario",
+   "see": "Anteópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    94,
+    140,
+    250
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Macario",
+   "see": "Laodicea",
+   "prov": "P. S iria I",
+   "pages": [
+    40,
+    48,
+    53,
+    96,
+    147,
+    255,
+    257,
+    258,
+    259,
+    263,
+    284,
+    285,
+    286,
+    323
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Macario",
+   "see": "Metelis",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    139,
+    239
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Macedonio",
+   "see": "Xois",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    139,
+    241
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Maras",
+   "see": "Gabbula",
+   "prov": "P. S iria I",
+   "pages": [
+    97,
+    260
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Marcelo",
+   "see": "Arca",
+   "prov": "P. Fenicia",
+   "pages": [
+    103,
+    148,
+    284,
+    285
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Marciano",
+   "see": "Abritos",
+   "prov": "P. Misia",
+   "pages": [
+    89,
+    147,
+    227
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Mariniano",
+   "see": "Dolique",
+   "prov": "P. Eufratesia",
+   "pages": [
+    280
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Mariniano",
+   "see": "Resafa",
+   "prov": "P. Eufratesia",
+   "pages": [
+    103,
+    283
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Marino",
+   "see": "Heliópolis",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92,
+    140,
+    248,
+    321
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Martirio",
+   "see": "Ilistra",
+   "prov": "P. Licaonia",
+   "pages": [
+    82,
+    138,
+    210
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Marutas",
+   "see": "Martirópolis",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    273
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Matidiano",
+   "see": "Coracesion",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86,
+    138
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Matroiano",
+   "see": "Pompeiópolis",
+   "prov": "P. Cilicia I",
+   "pages": [
+    97,
+    264
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Maximino",
+   "see": "Anazarbos",
+   "prov": "P. Cilicia II",
+   "pages": [
+    53,
+    98,
+    147,
+    165,
+    262,
+    265,
+    266,
+    267
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Máximo",
+   "see": "Assos",
+   "prov": "P. Asia",
+   "pages": [
+    174
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Máximo",
+   "see": "Cima",
+   "prov": "P. Asia",
+   "pages": [
+    173
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Máximo",
+   "see": "Demetrias",
+   "prov": "P. Tesalia",
+   "pages": [
+    304,
+    305,
+    323,
+    335,
+    336,
+    337
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Melecio",
+   "see": "Mopsuestia",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    266,
+    267
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Melecio",
+   "see": "Neocesarea",
+   "prov": "P. Eufratesia",
+   "pages": [
+    55,
+    56,
+    103,
+    148,
+    280
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Memnón",
+   "see": "Efeso",
+   "prov": "P. Asia",
+   "pages": [
+    28,
+    40,
+    42,
+    43,
+    44,
+    47,
+    48,
+    49,
+    50,
+    52,
+    63,
+    120,
+    134,
+    152,
+    153,
+    154,
+    156,
+    162,
+    164,
+    165,
+    166,
+    167,
+    168,
+    175,
+    181,
+    183,
+    185,
+    188,
+    190,
+    191,
+    199,
+    202,
+    203,
+    206,
+    207,
+    208,
+    209,
+    211,
+    213,
+    214,
+    215,
+    220,
+    221,
+    223,
+    225,
+    226,
+    236,
+    237,
+    240,
+    241,
+    243,
+    245,
+    247,
+    248,
+    250,
+    251,
+    253,
+    256,
+    258,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    266,
+    267,
+    268,
+    272,
+    273,
+    274,
+    275,
+    277,
+    278,
+    280,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    317,
+    318,
+    320,
+    321,
+    323,
+    328,
+    329,
+    330,
+    343,
+    354,
+    355,
+    356,
+    357,
+    358,
+    360
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Menodoro",
+   "see": "S ebaste",
+   "prov": "P. Cilicia I",
+   "pages": [
+    97,
+    264
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Meonio",
+   "see": "Sardes",
+   "prov": "P. Lidia",
+   "pages": [
+    72,
+    137,
+    145,
+    198,
+    199
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Metrodoro",
+   "see": "Leontópolis",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92,
+    140,
+    247
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Modesto",
+   "see": "Anea",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    167,
+    168
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Museo",
+   "see": "Arados y Amarados",
+   "prov": "P. Fenicia",
+   "pages": [
+    104,
+    148
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Natiras",
+   "see": "Gaza",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    141,
+    293
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Nectario",
+   "see": "Senea/Casai",
+   "prov": "P. Pamfilia 1",
+   "pages": [
+    85,
+    138,
+    218
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Nesio",
+   "see": "Colibrasos",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86,
+    138,
+    220
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Nestorio",
+   "see": "Constantinopla",
+   "prov": "",
+   "pages": [
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    52,
+    53,
+    54,
+    55,
+    62,
+    121,
+    145,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    190,
+    192,
+    193,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Nestorio",
+   "see": "Siae",
+   "prov": "P. Asia",
+   "pages": [
+    65,
+    135,
+    174
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Nielas",
+   "see": "Megara",
+   "prov": "P. Acaya",
+   "pages": [
+    113,
+    142,
+    303,
+    335
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Nilamonn",
+   "see": "Gerrha",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91,
+    248
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Nunequio",
+   "see": "Selga",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    85,
+    138,
+    218
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Olimpio",
+   "see": "Carpasia",
+   "prov": "P. Chipre",
+   "pages": [
+    107,
+    148,
+    289,
+    332
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Olimpio",
+   "see": "Claudiópolis",
+   "prov": "P. Honoria",
+   "pages": [
+    68,
+    136,
+    185
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Olimpio",
+   "see": "Cucuso",
+   "prov": "P. Armenia II",
+   "pages": [
+    51,
+    71,
+    136,
+    194,
+    321,
+    328
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Otreo",
+   "see": "Melitene",
+   "prov": "P. Armenia II",
+   "pages": [
+    191
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pabisco",
+   "see": "Apolonópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    94,
+    121,
+    140,
+    250
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pablo",
+   "see": "Antedon",
+   "prov": "P. Palestina 1",
+   "pages": [
+    108,
+    141,
+    292,
+    321
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pablo",
+   "see": "Daldis",
+   "prov": "P. Lidia",
+   "pages": [
+    74,
+    137,
+    146,
+    200
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Pablo",
+   "see": "Emesa",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    40,
+    48,
+    54,
+    55,
+    104,
+    148,
+    189,
+    226,
+    238,
+    255,
+    257,
+    260,
+    262,
+    276,
+    278,
+    285,
+    286,
+    287,
+    323,
+    361,
+    362
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Pablo",
+   "see": "Eritron",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95,
+    254
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pablo",
+   "see": "Fragonis",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    241,
+    242
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pablo",
+   "see": "Lampa",
+   "prov": "P. Creta",
+   "pages": [
+    41,
+    115,
+    142,
+    243,
+    244,
+    309,
+    335,
+    336
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pablo",
+   "see": "Orimna",
+   "prov": "P. Pamfiha 1",
+   "pages": [
+    86,
+    138,
+    146,
+    219
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Pablo",
+   "see": "Samosata",
+   "prov": "P. Eufratesia",
+   "pages": [
+    32,
+    159
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Paladio",
+   "see": "Amasia",
+   "prov": "P. Helenoponto",
+   "pages": [
+    69,
+    136,
+    186
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pamfilo",
+   "see": "Abidos",
+   "prov": "P. Helesponto",
+   "pages": [
+    71,
+    197
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Paralio",
+   "see": "Andrapa",
+   "prov": "P. Helenoponto",
+   "pages": [
+    69,
+    136,
+    187
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pauliniano",
+   "see": "Maiuma",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    141,
+    29,
+    3
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pausanio",
+   "see": "Hipata",
+   "prov": "P. Tesalia",
+   "pages": [
+    56,
+    114,
+    149,
+    305,
+    306,
+    323,
+    335,
+    336,
+    337
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Pedro",
+   "see": "Oxirinco",
+   "prov": "P. Arcadia",
+   "pages": [
+    93,
+    140,
+    248
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pedro",
+   "see": "Parembole",
+   "prov": "P. Palestina I",
+   "pages": [
+    41,
+    109,
+    141,
+    192,
+    243,
+    244,
+    290,
+    294
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Pedro",
+   "see": "Prusa",
+   "prov": "P. Bitinia",
+   "pages": [
+    67,
+    121,
+    135,
+    145,
+    182,
+    183,
+    328
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Pedro",
+   "see": "Trajanópolis",
+   "prov": "P. Rodope",
+   "pages": [
+    51,
+    88,
+    147,
+    163,
+    223,
+    319
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Perígenes",
+   "see": "Corinto",
+   "prov": "P. Acaya",
+   "pages": [
+    112,
+    142,
+    299,
+    301,
+    335,
+    339
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Perrebio",
+   "see": "Farsalos",
+   "prov": "P. Tesalia",
+   "pages": [
+    114,
+    142,
+    306,
+    307,
+    319,
+    335,
+    337,
+    339
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Perrebio",
+   "see": "Licostomio",
+   "prov": "P. Macedonia",
+   "pages": [
+    112,
+    141
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Petronio",
+   "see": "Neva",
+   "prov": "P. Arabia",
+   "pages": [
+    106,
+    148,
+    288
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Pio",
+   "see": "Pessino",
+   "prov": "P. Galacia Sai.",
+   "pages": [
+    66,
+    135,
+    145,
+    179,
+    319,
+    327
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Placon",
+   "see": "Laodicea",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104,
+    148
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Policronio",
+   "see": "Epifania",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    147,
+    266
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Policronio",
+   "see": "Heraclea Salbaca",
+   "prov": "P. Caria",
+   "pages": [
+    75,
+    146,
+    203,
+    342
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Praevalis",
+   "see": "Vie. Tesalónica",
+   "prov": "",
+   "pages": [
+    111,
+    116,
+    142,
+    335
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Probacio",
+   "see": "Berenice",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95,
+    254
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Promaquio",
+   "see": "Alinda",
+   "prov": "P. Caria",
+   "pages": [
+    75,
+    137,
+    203
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Protimio",
+   "see": "Comana",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69,
+    136
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Protimio",
+   "see": "Conana",
+   "prov": "P. Pisidia",
+   "pages": [
+    84,
+    121,
+    138,
+    212
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Publio",
+   "see": "Olbia",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95,
+    141,
+    253
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Rabula",
+   "see": "Edesa",
+   "prov": "P. Osroena",
+   "pages": [
+    52,
+    56,
+    100,
+    148,
+    193,
+    256,
+    269,
+    270,
+    271,
+    272,
+    276,
+    281,
+    282,
+    283,
+    331,
+    332,
+    361
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Regino",
+   "see": "Constancia",
+   "prov": "P. Chipre",
+   "pages": [
+    42,
+    106,
+    141,
+    288,
+    289,
+    332,
+    333,
+    334,
+    356
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Rodon",
+   "see": "Palaiópolis",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    171
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Romano",
+   "see": "Rafia",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    141,
+    293
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Rufino",
+   "see": "Gaba",
+   "prov": "P. Palestina II",
+   "pages": [
+    110,
+    141,
+    295,
+    296
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Rufino",
+   "see": "Tabas",
+   "prov": "P. Caria",
+   "pages": [
+    75,
+    137,
+    204,
+    419
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Rufo",
+   "see": "Tesalónica",
+   "prov": "P. Macedonia",
+   "pages": [
+    35,
+    50,
+    51,
+    111,
+    120,
+    156,
+    157,
+    181,
+    233,
+    291,
+    299,
+    300,
+    327,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    359
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Sabacio",
+   "see": "Eritron",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    254
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Sabino",
+   "see": "Panópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    94,
+    140,
+    250
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Salda",
+   "see": "Faino. R Palestina III",
+   "prov": "",
+   "pages": [
+    111,
+    141,
+    296
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Salustio",
+   "see": "Coricos",
+   "prov": "P. Cilicia I",
+   "pages": [
+    97,
+    147,
+    262,
+    263
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Samuel",
+   "see": "Distis",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95,
+    141
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Sapricio",
+   "see": "Pafos",
+   "prov": "P. Chipre",
+   "pages": [
+    106,
+    141,
+    289,
+    332
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Saturnino",
+   "see": "Marcianópolis",
+   "prov": "P. Misia",
+   "pages": [
+    226
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Secundiano",
+   "see": "Lamia",
+   "prov": "P. Tesalia",
+   "pages": [
+    114,
+    142,
+    305
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Senecion",
+   "see": "Escodra",
+   "prov": "P. Praevalis",
+   "pages": [
+    116,
+    142,
+    311
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Severo",
+   "see": "Codrula",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    51,
+    85,
+    138,
+    215
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Severo",
+   "see": "Sinada",
+   "prov": "P. Frigia Sai.",
+   "pages": [
+    78,
+    137,
+    146,
+    207
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Severo",
+   "see": "Sozópolis",
+   "prov": "P. Pisidia",
+   "pages": [
+    83,
+    138,
+    146,
+    211
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Silvano",
+   "see": "Ceretapa",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76,
+    137,
+    206,
+    319,
+    321,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Silvano",
+   "see": "Copritis",
+   "prov": "P. Egipto",
+   "pages": [
+    90,
+    139,
+    239
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Silvano",
+   "see": "Omboi",
+   "prov": "P. Tebas",
+   "pages": [
+    251
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Silvano",
+   "see": "Troas",
+   "prov": "P. Helesponto",
+   "pages": [
+    72,
+    198
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Sinesio",
+   "see": "Cirene",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    252,
+    254
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Solón",
+   "see": "Caralia",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86,
+    138,
+    220
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Sopatro",
+   "see": "Septimiace",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    95,
+    140
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Sucenso",
+   "see": "Diocesarea",
+   "prov": "P. Isauria",
+   "pages": [
+    99,
+    268,
+    269,
+    331
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Tarlano",
+   "see": "Augusta",
+   "prov": "P. Cilicia I",
+   "pages": [
+    98,
+    147,
+    263
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Tarlano",
+   "see": "Lirbe",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86,
+    138,
+    218
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Temistio",
+   "see": "lasos",
+   "prov": "P. Caria",
+   "pages": [
+    75,
+    137,
+    204
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teoctisto",
+   "see": "Cesarea",
+   "prov": "P. Tesalia",
+   "pages": [
+    114,
+    149,
+    306,
+    336
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Teoctisto",
+   "see": "Focea",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    135,
+    173
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoreto",
+   "see": "Ciro",
+   "prov": "P. Eufratesia",
+   "pages": [
+    39,
+    48,
+    49,
+    50,
+    53,
+    55,
+    56,
+    62,
+    102,
+    148,
+    157,
+    182,
+    189,
+    199,
+    225,
+    252,
+    255,
+    257,
+    261,
+    262,
+    276,
+    277,
+    278,
+    279,
+    280,
+    281,
+    282,
+    284,
+    323,
+    326,
+    353,
+    360,
+    363
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Teodoro",
+   "see": "Aninetos",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    169
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoro",
+   "see": "Arindela",
+   "prov": "P. Palestina III",
+   "pages": [
+    110,
+    141,
+    296
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoro",
+   "see": "Atalia",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    84,
+    138,
+    146,
+    212
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Teodoro",
+   "see": "Dodone",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115,
+    142
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoro",
+   "see": "Equinos",
+   "prov": "P. Tesalia",
+   "pages": [
+    114,
+    142,
+    305
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoro",
+   "see": "Gadara",
+   "prov": "P. Palestina II",
+   "pages": [
+    110,
+    141,
+    295
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoro",
+   "see": "Mopsuestia",
+   "prov": "P. Cilicia II",
+   "pages": [
+    158,
+    165,
+    179,
+    193,
+    239,
+    257,
+    270,
+    271,
+    272,
+    279,
+    280,
+    327
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodosio",
+   "see": "Mastaura",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    169
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodosio",
+   "see": "Nicium",
+   "prov": "P. Egipto",
+   "pages": [
+    243
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoto",
+   "see": "Ancira",
+   "prov": "P. Galacia",
+   "pages": [
+    37,
+    39,
+    40,
+    41,
+    42,
+    48,
+    51,
+    52,
+    66,
+    120,
+    135,
+    165,
+    178,
+    179,
+    293,
+    318,
+    319,
+    320,
+    326,
+    327,
+    354,
+    356
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoto",
+   "see": "Hierápolis",
+   "prov": "P. Eufratesia",
+   "pages": [
+    275
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodoto",
+   "see": "Nisa",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    169
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodulo",
+   "see": "Basilinópolis",
+   "prov": "P. Bitinia",
+   "pages": [
+    67,
+    135,
+    183,
+    321,
+    328
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teodulo",
+   "see": "Elusa",
+   "prov": "P. Palestina III",
+   "pages": [
+    41,
+    110,
+    141,
+    296
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teófanes",
+   "see": "Filadelfia",
+   "prov": "P. Lidia",
+   "pages": [
+    198,
+    199,
+    319,
+    322
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teon",
+   "see": "Setroe",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91,
+    140,
+    245
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teonas",
+   "see": "Psinco",
+   "prov": "P. Tebas",
+   "pages": [
+    94,
+    140,
+    251
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teopempto",
+   "see": "Cabasa",
+   "prov": "P. Egipto",
+   "pages": [
+    38,
+    41,
+    90,
+    121,
+    139,
+    162,
+    240,
+    241,
+    252,
+    320
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teopempto",
+   "see": "Nicium",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teosebio",
+   "see": "Cios",
+   "prov": "P. Bitinia",
+   "pages": [
+    56,
+    67,
+    145,
+    181,
+    182
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Teosebio",
+   "see": "Priene",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    168
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Teófanes",
+   "see": "Filadelfia",
+   "prov": "P. Lidia",
+   "pages": [
+    45,
+    72,
+    145,
+    198
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Timoteo",
+   "see": "Antinópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    93,
+    251
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Timoteo",
+   "see": "Briula",
+   "prov": "P. Asia",
+   "pages": [
+    63,
+    134,
+    169
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Timoteo",
+   "see": "Germa",
+   "prov": "P. Helesponto",
+   "pages": [
+    72,
+    136,
+    145,
+    196,
+    197
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Timoteo",
+   "see": "Letópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    249
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Timoteo",
+   "see": "Termesos y Eudocia",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    84,
+    138,
+    146,
+    213,
+    214
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Timoteo",
+   "see": "Tomi",
+   "prov": "P. Escitia",
+   "pages": [
+    89,
+    139,
+    147,
+    227,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Tomás",
+   "see": "Derbe",
+   "prov": "P. Licaonia",
+   "pages": [
+    82,
+    138,
+    210
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Tomás",
+   "see": "Valentinianópolis",
+   "prov": "P. Asia",
+   "pages": [
+    64,
+    134,
+    171
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Tomás",
+   "see": "Mopsuestia",
+   "prov": "P. Cilicia II",
+   "pages": [
+    267
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Tranquilino",
+   "see": "Antioquía",
+   "prov": "P. Pisidia",
+   "pages": [
+    83,
+    146,
+    211,
+    319,
+    330
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Triboniano",
+   "see": "Aspendos",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    85,
+    138
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Troilo",
+   "see": "Constancia",
+   "prov": "P. Chipre",
+   "pages": [
+    288,
+    332
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Valentino",
+   "see": "Malos",
+   "prov": "P. Cilicia I",
+   "pages": [
+    98,
+    147,
+    264
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  },
+  {
+   "name": "Valeriano",
+   "see": "Iconion",
+   "prov": "P. Licaonia",
+   "pages": [
+    36,
+    37,
+    81,
+    138,
+    210,
+    216,
+    238,
+    325,
+    329,
+    330,
+    342
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Venancio",
+   "see": "Hier-polis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76,
+    137,
+    146,
+    205,
+    319,
+    330
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": true
+  },
+  {
+   "name": "Verres",
+   "see": "Omboi",
+   "prov": "P. Tebas",
+   "pages": [
+    94,
+    251
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Zebenno",
+   "see": "Eleuterópolis",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    295
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Zebenno",
+   "see": "Martirópolis",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101,
+    273
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Zebenno",
+   "see": "Pele",
+   "prov": "P. Palestina II",
+   "pages": [
+    334
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Zenón",
+   "see": "Curion",
+   "prov": "P. Chipre",
+   "pages": [
+    106,
+    141,
+    289,
+    332
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Zenón",
+   "see": "Teuquira",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95,
+    141
+   ],
+   "in_cyr_table": true,
+   "in_ori_table": false
+  },
+  {
+   "name": "Zósimo",
+   "see": "Menois",
+   "prov": "P. Palestina I",
+   "pages": [
+    334
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": false
+  },
+  {
+   "name": "Zosis",
+   "see": "Esbus",
+   "prov": "P. Arabia",
+   "pages": [
+    105,
+    148,
+    287,
+    288
+   ],
+   "in_cyr_table": false,
+   "in_ori_table": true
+  }
+ ],
+ "sees": [
+  {
+   "see": "Abidos",
+   "prov": "P. Helesponto",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Abila",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Abou'l-hayyb",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Abritos",
+   "prov": "P. Misia",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Acalissos",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Acarassos",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Acaya",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    111,
+    112,
+    142,
+    335
+   ]
+  },
+  {
+   "see": "Acmonia",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Aerase",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Adada",
+   "prov": "P. Pisidia",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Adana",
+   "prov": "P. Cilicia I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "Adraa",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Adramition",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Aega",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Aegiale",
+   "prov": "P. Islas",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Afnaeon",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Afrodisia",
+   "prov": "P. Caria",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Afrodisia",
+   "prov": "P. Europa",
+   "pages": [
+    65,
+    176,
+    177
+   ]
+  },
+  {
+   "see": "Afroditópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Aigai",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    267
+   ]
+  },
+  {
+   "see": "Aila",
+   "prov": "P. Palestina III",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Ainos",
+   "prov": "P. Rodope",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Alabanda",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Alejandría",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    267,
+    282
+   ]
+  },
+  {
+   "see": "Alejandría",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    60
+   ]
+  },
+  {
+   "see": "Algiza",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Alia",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Alinda",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Amadassa",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Amantia",
+   "prov": "P. Epiro Nuevo",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Amasia",
+   "prov": "P. Helenoponto",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Amastris",
+   "prov": "P. Paflagonia",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Amathus",
+   "prov": "P. Chipre",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Amatus",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    334
+   ]
+  },
+  {
+   "see": "Amblada",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Amida",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Amiso",
+   "prov": "P. Helenoponto",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Amizon",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Amorion",
+   "prov": "P. Galacia Sal.",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Anasarza",
+   "prov": "P. Siria I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "Anazarbos",
+   "prov": "P. Cilicia 11",
+   "pages": [
+    55,
+    98,
+    262,
+    265
+   ]
+  },
+  {
+   "see": "Ancira Sidera",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Ancira",
+   "prov": "P. Galacia",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Andrapa",
+   "prov": "P. Helenoponto",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Andros",
+   "prov": "P. Islas",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Andrónpolis",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Anea",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Anemurion",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Aninetos",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Anjialos",
+   "prov": "P. Haemimontos",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Anquiasmos",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Antandros",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Antarados",
+   "prov": "P. Fenicia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Antedon",
+   "prov": "P. Palestina I",
+   "pages": [
+    108
+   ]
+  },
+  {
+   "see": "Anteópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Antifelos",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Antifra",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Antinópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Antioquía ad Meandrum",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Antioquía",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Antioquía",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Antipatris",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    334
+   ]
+  },
+  {
+   "see": "Anzitene",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Apamea",
+   "prov": "P. Bitinia",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Apamea",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Apamea",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Apamea",
+   "prov": "P. Siria II",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Apolonia",
+   "prov": "P. Bitinia",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Apolonia",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Apolonia",
+   "prov": "P. Epiro Nuevo",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Apolonis",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Apolonoshieron",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Apolonópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Appia",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Appiaria",
+   "prov": "P. Misia",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Apros",
+   "prov": "P. Europa",
+   "pages": [
+    66,
+    177
+   ]
+  },
+  {
+   "see": "Aqua",
+   "prov": "P. Dacia R ipuaria",
+   "pages": [
+    117
+   ]
+  },
+  {
+   "see": "Aquea",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Arabia",
+   "prov": "P. Augustámnica",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Arabia",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    105,
+    107,
+    148,
+    287
+   ]
+  },
+  {
+   "see": "Arabisso",
+   "prov": "P. Armenia II",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Arados",
+   "prov": "P. Fenicia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Araxa",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Arca",
+   "prov": "P. Armenia II",
+   "pages": [
+    71,
+    325
+   ]
+  },
+  {
+   "see": "Arca",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Arca",
+   "prov": "P. Palestina I",
+   "pages": [
+    109
+   ]
+  },
+  {
+   "see": "Arcadia",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    93,
+    140
+   ]
+  },
+  {
+   "see": "Arcadiópolis",
+   "prov": "P. Europa",
+   "pages": [
+    176
+   ]
+  },
+  {
+   "see": "Arcadiópolis",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Aretusa",
+   "prov": "P. Siria II",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Areópolis",
+   "prov": "P. Palestina III",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Argiza",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Argos",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Ariaracia",
+   "prov": "P. Armenia II",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Ariassos",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Arindela",
+   "prov": "P. Palestina III",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Aristion",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Ariana",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Armenia I",
+   "prov": "D. Ponto",
+   "pages": [
+    62,
+    70,
+    325,
+    342
+   ]
+  },
+  {
+   "see": "Armenia II",
+   "prov": "D. Ponto",
+   "pages": [
+    37,
+    62,
+    71,
+    136,
+    191,
+    325
+   ]
+  },
+  {
+   "see": "Arsinoe",
+   "prov": "P. Chipre",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Arsinoita",
+   "prov": "P. Arcadia",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Ascalon",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    334
+   ]
+  },
+  {
+   "see": "Ascanda",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Asia",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    134,
+    328,
+    329,
+    330,
+    341
+   ]
+  },
+  {
+   "see": "Asia",
+   "prov": "Pt. Constantinopla",
+   "pages": [
+    36,
+    60,
+    62,
+    71,
+    120,
+    134,
+    136,
+    166,
+    195,
+    236,
+    317,
+    325,
+    328,
+    336,
+    337
+   ]
+  },
+  {
+   "see": "Aspendos",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Aspona",
+   "prov": "P. Galacia",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Assos",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Atalia",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Atalia",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Atanasos",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Atenas",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Atribis",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Atuda",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Augustámnica",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    89,
+    91,
+    139,
+    244
+   ]
+  },
+  {
+   "see": "Augusta",
+   "prov": "P. Cilicia I",
+   "pages": [
+    98
+   ]
+  },
+  {
+   "see": "Augustópolis",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Augustópolis",
+   "prov": "P. Palestina III",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Aulon",
+   "prov": "P. Epiro Nuevo",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Aureliópolis",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Aurocra",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Axuma",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Azanoi",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Azotos",
+   "prov": "P. Palestina I",
+   "pages": [
+    108
+   ]
+  },
+  {
+   "see": "Babilon",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Bacata",
+   "prov": "P. Palestina III",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Bagis",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Balaneas",
+   "prov": "P. Siria II",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Balbura",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Barata",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Barbalisos",
+   "prov": "P. Eufratesia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Barca",
+   "prov": "P. Libia Pentópolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Baretta",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Bargala",
+   "prov": "P. Macedonia",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Bargilia",
+   "prov": "P. Caria",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Baris",
+   "prov": "P. Helesponto",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Baris",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Basilinápolis",
+   "prov": "P. Bitinia",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Belén",
+   "prov": "P. Palestina I",
+   "pages": [
+    109
+   ]
+  },
+  {
+   "see": "Belis",
+   "prov": "P. Epiro Nuevo",
+   "pages": [
+    116,
+    299
+   ]
+  },
+  {
+   "see": "Berea",
+   "prov": "P. Macedonia",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Berea",
+   "prov": "P. S iria I",
+   "pages": [
+    33,
+    97,
+    269
+   ]
+  },
+  {
+   "see": "Berenice",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Beritos",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Biblos",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Bitinia",
+   "prov": "D. Ponto",
+   "pages": [
+    62,
+    67,
+    121,
+    135,
+    145,
+    180,
+    322,
+    326,
+    328
+   ]
+  },
+  {
+   "see": "Bizia",
+   "prov": "P. Europa",
+   "pages": [
+    65,
+    176,
+    177
+   ]
+  },
+  {
+   "see": "Blaundos",
+   "prov": "P. Lidia",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Boreion",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    96
+   ]
+  },
+  {
+   "see": "Bostra",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Botris",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Briula",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Bruzos",
+   "prov": "P. Frigia S ai.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Bubastos",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Bubón",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Bucolia",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Busiris",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Butos",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Butrotos",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Cabasa",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Cadi",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Calcedonia",
+   "prov": "P. Bitinia",
+   "pages": [
+    48,
+    49,
+    50,
+    51,
+    59,
+    60,
+    61,
+    62,
+    67,
+    152,
+    153,
+    154,
+    156,
+    165,
+    167,
+    171,
+    172,
+    174,
+    178,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    213,
+    214,
+    217,
+    218,
+    219,
+    220,
+    221,
+    223,
+    224,
+    228,
+    237,
+    242,
+    244,
+    245,
+    253,
+    255,
+    256,
+    258,
+    263,
+    264,
+    265,
+    266,
+    273,
+    274,
+    276,
+    278,
+    279,
+    283,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    292,
+    293,
+    296,
+    297,
+    317,
+    321,
+    323,
+    328,
+    333,
+    334,
+    338,
+    342
+   ]
+  },
+  {
+   "see": "Calcis",
+   "prov": "P. Acaya",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Calcis",
+   "prov": "P. S iria I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "Calinda",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Calinicon",
+   "prov": "P. Osroena",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Calípolis",
+   "prov": "P. Europa",
+   "pages": [
+    66,
+    177
+   ]
+  },
+  {
+   "see": "Cana",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Candiba",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Canotha",
+   "prov": "P. Arabia",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Cantano",
+   "prov": "P. Creta",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Capadocia I",
+   "prov": "D. Ponto",
+   "pages": [
+    37,
+    62,
+    164,
+    325,
+    327
+   ]
+  },
+  {
+   "see": "Capadocia II",
+   "prov": "D. Ponto",
+   "pages": [
+    55,
+    62,
+    70,
+    136,
+    145,
+    165,
+    188,
+    190,
+    322,
+    326,
+    328
+   ]
+  },
+  {
+   "see": "Capitolias",
+   "prov": "P. Palestina II",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Caralia",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Caria",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    74,
+    137,
+    146,
+    201,
+    322,
+    329
+   ]
+  },
+  {
+   "see": "Caristos",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "C a φ a s i a",
+   "prov": "P. Chipre",
+   "pages": [
+    107
+   ]
+  },
+  {
+   "see": "C a φ a t o s",
+   "prov": "P. Islas",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Carras",
+   "prov": "P. Osroena",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Cartago",
+   "prov": "Pt. Roma",
+   "pages": [
+    61,
+    154,
+    353
+   ]
+  },
+  {
+   "see": "Casandria",
+   "prov": "P. Macedonia",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Casion",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Gastábala",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98
+   ]
+  },
+  {
+   "see": "Castra Martis",
+   "prov": "P. Dacia Ripuaria",
+   "pages": [
+    117
+   ]
+  },
+  {
+   "see": "Caunos",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Cefas",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Celenderis",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Ceramos",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Cerasas",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Cerasus",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Ceretapa",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Cerinea",
+   "prov": "P. CJiipre",
+   "pages": [
+    107
+   ]
+  },
+  {
+   "see": "Cesarea",
+   "prov": "P. Bitinia",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Cesarea",
+   "prov": "P. Capadocia I",
+   "pages": [
+    62,
+    120,
+    226,
+    343
+   ]
+  },
+  {
+   "see": "Cesarea",
+   "prov": "P. Palestina I",
+   "pages": [
+    60,
+    107,
+    108,
+    290,
+    291
+   ]
+  },
+  {
+   "see": "Cesarea",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Cestros",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Ciatira",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Cibira",
+   "prov": "P. Caria",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Cibistra",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Cicico",
+   "prov": "P. Helesponto",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Cidiesos",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Cidonia",
+   "prov": "P. Creta",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Cilicia I",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    97,
+    147,
+    261,
+    262,
+    322,
+    331
+   ]
+  },
+  {
+   "see": "Cilicia II",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    98,
+    147,
+    262,
+    265,
+    267,
+    363
+   ]
+  },
+  {
+   "see": "Cima",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Cinna",
+   "prov": "P. Galacia",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Cinnaborion",
+   "prov": "P. Frigia S ai.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Cinópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Cinópolis",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Cios",
+   "prov": "P. Bitinia",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Circesion",
+   "prov": "P. Osroena",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Cirene",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Cition",
+   "prov": "P. Chipre",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Claudiópolis",
+   "prov": "P. Honoria",
+   "pages": [
+    68,
+    184
+   ]
+  },
+  {
+   "see": "Claudiópolis",
+   "prov": "P. Isauria",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Clazómenas",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Cleopatris",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Clisma",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Cnidos",
+   "prov": "P. Caria",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Cnosos",
+   "prov": "P. Creta",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Codrula",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Coela",
+   "prov": "P. Europa",
+   "pages": [
+    66,
+    176,
+    177
+   ]
+  },
+  {
+   "see": "Colibrasos",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Coloa",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Colofón",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Colonia",
+   "prov": "P. Armenia I",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Colonia",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Colossas",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Coma",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Comana",
+   "prov": "P. Armenia II",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Comana",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Commama",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Conana",
+   "prov": "P. Pisidia",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Conocora",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Constancia",
+   "prov": "P. Arabia",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Constancia",
+   "prov": "P. Chipre",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Constan tina",
+   "prov": "P. Osroena",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Copritis",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Coptos",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Coracesion",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Corada",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Corcira",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Coricos",
+   "prov": "P. Cilicia I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "Coridala",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Corinto",
+   "prov": "P. Acaya",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Corna",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Coronea",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Cos",
+   "prov": "P. Islas",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Cotena",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Cotueion",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Cratea",
+   "prov": "P. Honoria",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Creta",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    111,
+    115,
+    142
+   ]
+  },
+  {
+   "see": "Cucuso",
+   "prov": "P. Armenia II",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Curion",
+   "prov": "P. Chipre",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Cusai",
+   "prov": "P. Tebas",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "CH Charadros",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Chipre",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    45,
+    96,
+    6,
+    141,
+    148,
+    288,
+    322,
+    331,
+    342
+   ]
+  },
+  {
+   "see": "Chitros",
+   "prov": "P. Chipre",
+   "pages": [
+    107
+   ]
+  },
+  {
+   "see": "Dacia Mediterranea",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    111,
+    116,
+    149,
+    322
+   ]
+  },
+  {
+   "see": "Dacia Ripuaria",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    111,
+    117
+   ]
+  },
+  {
+   "see": "Dacia",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    335
+   ]
+  },
+  {
+   "see": "Dadibra",
+   "prov": "P. Paflagonia",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Daldis",
+   "prov": "P. Lidia",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Dalisandos",
+   "prov": "P. Isauria",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Damasco",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Dañaba",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Dardania",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    111,
+    116
+   ]
+  },
+  {
+   "see": "Dardanos",
+   "prov": "P. Helesponto",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Darnis",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    95,
+    121
+   ]
+  },
+  {
+   "see": "David",
+   "prov": "P. Eufratesia",
+   "pages": [
+    283
+   ]
+  },
+  {
+   "see": "Debeltos",
+   "prov": "P. Haemimontos",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Demetrias",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Derbe",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Diocesarea",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Dioclea",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Dioclecianópolis",
+   "prov": "P. Palestina I",
+   "pages": [
+    109
+   ]
+  },
+  {
+   "see": "Dioclecianópolis",
+   "prov": "P. Tracia",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Dion",
+   "prov": "P. Macedonia",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Dionisias",
+   "prov": "P. Arabia",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Dionisiópolis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Dioshieron",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Dirraquion",
+   "prov": "P. Epiro Nuevo",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Distis",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Doara",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Doberos",
+   "prov": "P. Macedonia",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Docimion",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Dodone",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Dolique",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Domiciópolis",
+   "prov": "P. Isauria",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Dorilea",
+   "prov": "P. Frigia Sai.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Durostoros",
+   "prov": "P. Misia",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Edesa",
+   "prov": "P. Osroena",
+   "pages": [
+    100,
+    269,
+    270,
+    271
+   ]
+  },
+  {
+   "see": "Efeso",
+   "prov": "P. Asia",
+   "pages": [
+    28,
+    29,
+    35,
+    36,
+    38,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    51,
+    59,
+    60,
+    61,
+    62,
+    63,
+    107,
+    119,
+    120,
+    121,
+    151,
+    153,
+    154,
+    156,
+    161,
+    164,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200
+   ]
+  },
+  {
+   "see": "Egina",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Egipto",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    59,
+    89,
+    228
+   ]
+  },
+  {
+   "see": "Elatea",
+   "prov": "P. Acaya",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Elea",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Eleuterna",
+   "prov": "P. Creta",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Eleuterópolis",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    334
+   ]
+  },
+  {
+   "see": "Elis",
+   "prov": "P. Acaya",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Elusa",
+   "prov": "P. Palestina 111",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Eluza",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Emesa",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Epifania",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98
+   ]
+  },
+  {
+   "see": "Epiro Antiguo",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    52,
+    111,
+    114,
+    142,
+    163,
+    321,
+    335
+   ]
+  },
+  {
+   "see": "Epiro Nuevo",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    111,
+    116,
+    142,
+    335
+   ]
+  },
+  {
+   "see": "Equinos",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Eritrea",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Eritron",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Eriza",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Errhe",
+   "prov": "P. Arabia",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Esbida",
+   "prov": "P. Isauria",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Esbus",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Escampes",
+   "prov": "P. Epiro Nuevo",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Escarfia",
+   "prov": "P. Acaya",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Escenae Mandrae",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Escepsis",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Esciro",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Escitia",
+   "prov": "D. Tracia",
+   "pages": [
+    62,
+    89,
+    139,
+    147
+   ]
+  },
+  {
+   "see": "Escitópolis",
+   "prov": "P. Palestina II",
+   "pages": [
+    107,
+    110,
+    334
+   ]
+  },
+  {
+   "see": "Escodra",
+   "prov": "P. Praevalis",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Escopelo",
+   "prov": "P. Haemimontos",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Escopelo",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Escupoi",
+   "prov": "P. Dardania",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Esmirna",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Estectorion",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Estobi",
+   "prov": "P. Macedonia",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Estratonicia",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Estratonicia",
+   "prov": "P. Lidia",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Etena",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Eubea",
+   "prov": "P. Acaya",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Eucarpia",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Eudocia",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Eudocio",
+   "prov": "P. Misia",
+   "pages": [
+    56,
+    89,
+    227
+   ]
+  },
+  {
+   "see": "Eudoxia",
+   "prov": "P. Galacia Sal.",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Eufratesia",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    102,
+    148,
+    221,
+    262,
+    267,
+    275,
+    283,
+    364
+   ]
+  },
+  {
+   "see": "Eulandra",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Eumenea",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Euroea",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Europa",
+   "prov": "D. Tracia",
+   "pages": [
+    45,
+    60,
+    62,
+    65,
+    135,
+    175,
+    176,
+    177,
+    322,
+    330,
+    331,
+    342
+   ]
+  },
+  {
+   "see": "Europa",
+   "prov": "P. Europa",
+   "pages": [
+    145
+   ]
+  },
+  {
+   "see": "Europos",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Eutimia",
+   "prov": "P. Arabia",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Evaria",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Evaza",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Eznos Sarracenon",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Facusa",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Faina",
+   "prov": "P. Arabia",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Faino",
+   "prov": "P. Palestina III",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Faran",
+   "prov": "P. Palestina III",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Farbaitos",
+   "prov": "P. August-mnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Farsalos",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Faselis",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Faustinópolis",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Felos",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Fenicia Libanesia",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    104,
+    148,
+    285,
+    291
+   ]
+  },
+  {
+   "see": "Fenicia",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    103,
+    148,
+    284,
+    291
+   ]
+  },
+  {
+   "see": "Filadelfia",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Filadelfia",
+   "prov": "P. Isauria",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Filadelfia",
+   "prov": "P. Lidia",
+   "pages": [
+    45,
+    72,
+    198
+   ]
+  },
+  {
+   "see": "Filas",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Filipopolis",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Filipopolis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Filipopolis",
+   "prov": "P. Tracia",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Filipos",
+   "prov": "P. Macedonia",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Filoraelion",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Flavias",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    267
+   ]
+  },
+  {
+   "see": "Focea",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Foenice",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Fotice",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Fragonis",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Frigia Pacatiana",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    76,
+    146,
+    204,
+    322
+   ]
+  },
+  {
+   "see": "Frigia Salutarla",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    78,
+    137,
+    146,
+    207
+   ]
+  },
+  {
+   "see": "Frigia",
+   "prov": "D. Asia",
+   "pages": [
+    62
+   ]
+  },
+  {
+   "see": "Gaba",
+   "prov": "P. Palestina II",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Cabala",
+   "prov": "P. Siria I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "Gabbula",
+   "prov": "P. Siria I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "HO Galacia Salutarla",
+   "prov": "D. Ponto",
+   "pages": [
+    62,
+    66,
+    135,
+    145,
+    179,
+    326,
+    327
+   ]
+  },
+  {
+   "see": "Galacia",
+   "prov": "D. Ponto",
+   "pages": [
+    37,
+    62,
+    66,
+    135,
+    178,
+    325,
+    327
+   ]
+  },
+  {
+   "see": "Gangra",
+   "prov": "P. Paflagonia",
+   "pages": [
+    68,
+    121
+   ]
+  },
+  {
+   "see": "Gannus",
+   "prov": "P. Europa",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Gaza",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    334
+   ]
+  },
+  {
+   "see": "Gdanmaa",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Cerasa",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Germa",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Germania",
+   "prov": "P. Dacia Mediterranea",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Germanicia",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Cermanicópolis",
+   "prov": "P. Isauria",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Gerrha",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Gervatis Australis",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Gindaros",
+   "prov": "P. Siria I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "Gordos",
+   "prov": "P. Lidia",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Cortina",
+   "prov": "P. Creta",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Gottia",
+   "prov": "P. Misia",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Gracianópolis",
+   "prov": "P. Rodope",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Hadriana",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Hadriana",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Hadrianos",
+   "prov": "P. Bitinia",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Hadrianoteras",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Hadrianópolis",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Hadrianópolis",
+   "prov": "P. Haemimontos",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Hadrianópolis",
+   "prov": "P. Honoria",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Hadrianópolis",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Haemimontos",
+   "prov": "D. Tracia",
+   "pages": [
+    62,
+    87,
+    139,
+    147,
+    222
+   ]
+  },
+  {
+   "see": "Halicarnaso",
+   "prov": "P. Caria",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Harpasa",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Hefesto",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Helearquia",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Helenoponto",
+   "prov": "D. Ponto",
+   "pages": [
+    62,
+    69,
+    136,
+    186,
+    326
+   ]
+  },
+  {
+   "see": "Helenópolis",
+   "prov": "P. Bitinia",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Helesponto",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    71,
+    136,
+    195,
+    329
+   ]
+  },
+  {
+   "see": "Heliodoro",
+   "prov": "P. Cilicia II",
+   "pages": [
+    99,
+    267
+   ]
+  },
+  {
+   "see": "Heliópolis",
+   "prov": "P. August-mnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Heliópolis",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Heraclea Lacou",
+   "prov": "P. Macedonia",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Heraclea Latmos",
+   "prov": "P. Caria",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Heraclea Salbaca",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Heraclea",
+   "prov": "P. Europa",
+   "pages": [
+    60,
+    65,
+    120,
+    343
+   ]
+  },
+  {
+   "see": "Heraclea",
+   "prov": "P. Honoria",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Heracleópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Honoria",
+   "prov": "D. Ponto",
+   "pages": [
+    62,
+    68,
+    136,
+    184,
+    326,
+    327
+   ]
+  },
+  {
+   "see": "Horcisto",
+   "prov": "P. Galacia Sal.",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Hermógenes",
+   "prov": "P. Cilicia II",
+   "pages": [
+    267
+   ]
+  },
+  {
+   "see": "Hermontis",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Hermógenes",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    267
+   ]
+  },
+  {
+   "see": "Hermópolis",
+   "prov": "P. Egipto",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Hermópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Hida",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Hierápolis",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102,
+    181,
+    185,
+    189,
+    190,
+    279,
+    285,
+    363
+   ]
+  },
+  {
+   "see": "Hierápolis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Hierápolis",
+   "prov": "P. Isauria",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Hierapidna",
+   "prov": "P. Creta",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Hierocesarea",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Himeria",
+   "prov": "P. Osroena",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Hipata",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Hipepa",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Hippos",
+   "prov": "P. Palestina II",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Hipsele",
+   "prov": "P. Tebas",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Hircanis",
+   "prov": "P. Lidia",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Homanada",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Iconion",
+   "prov": "P. Licaonia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Ilion",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Ilistra",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Ipsos",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Irenópolis",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    267
+   ]
+  },
+  {
+   "see": "Irenópolis",
+   "prov": "P. Isauria",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "I labrada",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Iberia",
+   "prov": "P. Iberia",
+   "pages": [
+    89,
+    139
+   ]
+  },
+  {
+   "see": "Ibora",
+   "prov": "P. Helenoponto",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Isauria",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    99,
+    147,
+    262,
+    267
+   ]
+  },
+  {
+   "see": "Isaurópolis",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Isinda",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Islas",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    86,
+    138,
+    146,
+    220,
+    322,
+    329
+   ]
+  },
+  {
+   "see": "Jeremías",
+   "prov": "P. Iberia",
+   "pages": [
+    89,
+    228,
+    321
+   ]
+  },
+  {
+   "see": "Joppe",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    334
+   ]
+  },
+  {
+   "see": "Jotabe",
+   "prov": "P. Palestina III",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Juliosebaste",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Juliópolis",
+   "prov": "P. Galacia",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Lacedemon",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Lagania",
+   "prov": "P. Galacia",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Lamia",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Lampa",
+   "prov": "P. Creta",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Lampsaco",
+   "prov": "P. Helesponto",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Laodicea Trimitaria",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Laodicea",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Laodicea",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Laodicea",
+   "prov": "P. Siria I",
+   "pages": [
+    96
+   ]
+  },
+  {
+   "see": "Lapethos",
+   "prov": "P. Chipre",
+   "pages": [
+    107
+   ]
+  },
+  {
+   "see": "Laranda",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Larisa",
+   "prov": "P. Siria II",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Larisa",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Latópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Lacedonia",
+   "prov": "P. Bitinia",
+   "pages": [
+    359,
+    362,
+    363
+   ]
+  },
+  {
+   "see": "Lebedos",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Ledra",
+   "prov": "P. Chipre",
+   "pages": [
+    107
+   ]
+  },
+  {
+   "see": "Lemnos",
+   "prov": "P. Macedonia",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Leontópolis",
+   "prov": "P. Augustmnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Lesbos",
+   "prov": "P. Islas",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Letópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Libia Marmárica",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    89,
+    94,
+    140,
+    252
+   ]
+  },
+  {
+   "see": "Libia Pentápolis",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    89,
+    95,
+    140,
+    252
+   ]
+  },
+  {
+   "see": "Libia",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    59
+   ]
+  },
+  {
+   "see": "Libias",
+   "prov": "P. Palestina I",
+   "pages": [
+    109
+   ]
+  },
+  {
+   "see": "Licaonia",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    81,
+    138,
+    210,
+    329
+   ]
+  },
+  {
+   "see": "Licia",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    79,
+    137,
+    208
+   ]
+  },
+  {
+   "see": "Licostomio",
+   "prov": "P. Macedonia",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Licópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Lichnos Antiguo",
+   "prov": "P. Praevalis",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Lidde",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    334
+   ]
+  },
+  {
+   "see": "Lidia",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    72,
+    136,
+    145,
+    198,
+    322,
+    329
+   ]
+  },
+  {
+   "see": "Limene",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Limira",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Limnias",
+   "prov": "P. Libia Pentpolis",
+   "pages": [
+    96
+   ]
+  },
+  {
+   "see": "Lirbe",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Lisias",
+   "prov": "P. Frigia S al.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Lisinia",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Lisos",
+   "prov": "P. Praevalis",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Listra",
+   "prov": "P. Licaonia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Macedón",
+   "prov": "P. Osroena",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Macedonia",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    36,
+    111,
+    141,
+    236,
+    254,
+    335
+   ]
+  },
+  {
+   "see": "Magidos",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Magnesia S ipilo",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Magnesia",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Maiuma",
+   "prov": "P. Palestina I",
+   "pages": [
+    109
+   ]
+  },
+  {
+   "see": "Malinópolis",
+   "prov": "P. Pisidia",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Malos",
+   "prov": "P. Cilicia I",
+   "pages": [
+    98
+   ]
+  },
+  {
+   "see": "Maras",
+   "prov": "P. Eufratesia",
+   "pages": [
+    283
+   ]
+  },
+  {
+   "see": "Marciana",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Marcianópolis",
+   "prov": "P. Misia",
+   "pages": [
+    88,
+    225,
+    226
+   ]
+  },
+  {
+   "see": "Marcópolis",
+   "prov": "P. Osroena",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Mareotes",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Margus",
+   "prov": "P. Dacia Mediterranea",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Mariamma",
+   "prov": "P. S iria II",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Marmárica",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Maronea",
+   "prov": "P. Rodope",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Maronópolis",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Martirópolis",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Mastaura",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Maximianópolis",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Maximianópolis",
+   "prov": "P. Palestina II",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Maximianópolis",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Maximianópolis",
+   "prov": "P. Rodope",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Maximianópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Medaba",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Medaion",
+   "prov": "P. Frigia S al.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Megalopolis",
+   "prov": "P. Acaya",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Megara",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Melitene",
+   "prov": "P. Armenia II",
+   "pages": [
+    71,
+    120,
+    191,
+    195,
+    325
+   ]
+  },
+  {
+   "see": "Memfis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Menelaites",
+   "prov": "P. Egipto",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Menois",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    334
+   ]
+  },
+  {
+   "see": "Meonia",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Mesina",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Mesopotamia",
+   "prov": "Pt. Antioquia",
+   "pages": [
+    96,
+    101,
+    148,
+    273
+   ]
+  },
+  {
+   "see": "Metelis",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Metimna",
+   "prov": "P. Islas",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Metones",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Metrópolis",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Metrópolis",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Metrópolis",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Milasa",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Mileto",
+   "prov": "P. Caria",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Miletópolis",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Mindos",
+   "prov": "P. Caria",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Mira",
+   "prov": "P. Licia",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Mirina",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Miscia",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Misia",
+   "prov": "D. Tracia",
+   "pages": [
+    62,
+    88,
+    147,
+    225,
+    322
+   ]
+  },
+  {
+   "see": "Misia",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Mitilene",
+   "prov": "P. Islas",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Mnizos",
+   "prov": "P. Galacia",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Monaule",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Mopsuestia",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98
+   ]
+  },
+  {
+   "see": "Mosina",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Mustina",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Nacolia",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Naisos",
+   "prov": "P. Dacia Mediterranea",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Naucratis",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Naupactos",
+   "prov": "P. Acaya",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Naxos",
+   "prov": "P. Islas",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Nazianzos",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Neápolis",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Neápolis",
+   "prov": "P. Palestina 1",
+   "pages": [
+    108
+   ]
+  },
+  {
+   "see": "Neápolis",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Nefelis",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Nella",
+   "prov": "P. Arabia",
+   "pages": [
+    105
+   ]
+  },
+  {
+   "see": "Neocesarea",
+   "prov": "P. Bitinia",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Neocesarea",
+   "prov": "P. Eufratesia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Neocesarea",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Neva",
+   "prov": "P. Arabia",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Nicea",
+   "prov": "P. Bitinia",
+   "pages": [
+    47,
+    59,
+    60,
+    67,
+    248,
+    317,
+    342,
+    355,
+    358
+   ]
+  },
+  {
+   "see": "Nicium",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Nicomedia",
+   "prov": "P. Bitinia",
+   "pages": [
+    67,
+    360
+   ]
+  },
+  {
+   "see": "Nicópolis",
+   "prov": "P. Armenia I",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Nicópolis",
+   "prov": "P. Epiro Antiguo",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Nicópolis",
+   "prov": "P. Misia",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Nicópolis",
+   "prov": "P. Palestina I",
+   "pages": [
+    108
+   ]
+  },
+  {
+   "see": "Nicópolis",
+   "prov": "P. Tracia",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Nilópolis",
+   "prov": "P. Arcadia",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Nisa",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Nisa",
+   "prov": "P. Capadocia I",
+   "pages": [
+    62
+   ]
+  },
+  {
+   "see": "Nova",
+   "prov": "P. Misia",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Nueva Teodosiópolis",
+   "prov": "P. Europa",
+   "pages": [
+    176
+   ]
+  },
+  {
+   "see": "Nueva Valencia",
+   "prov": "P. Osroena",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Oasis Magna",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Oce",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Odessos",
+   "prov": "P. Misia",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Oinoanda",
+   "prov": "P. Licia",
+   "pages": [
+    81
+   ]
+  },
+  {
+   "see": "Olba",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Olbia",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Ohmpo",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Omboi",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Onufis",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Opus",
+   "prov": "P. Acaya",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Oreos",
+   "prov": "P. Acaya",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Oriente",
+   "prov": "D. Oriente",
+   "pages": [
+    59,
+    60
+   ]
+  },
+  {
+   "see": "Oriente",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    60
+   ]
+  },
+  {
+   "see": "Orimna",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Orni",
+   "prov": "P. Europa",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Ortosia",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Ortosias",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Osroena",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    100,
+    147,
+    269
+   ]
+  },
+  {
+   "see": "Ostracina",
+   "prov": "P. August-mnica",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Otrus",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Oxirinco",
+   "prov": "P. Arcadia",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Paflagonia",
+   "prov": "D. Ponto",
+   "pages": [
+    62,
+    68,
+    136,
+    145,
+    185,
+    322,
+    326,
+    327
+   ]
+  },
+  {
+   "see": "Pafos",
+   "prov": "P. Chipre",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Palaiópolis",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Palaiópolis",
+   "prov": "P. Pamfilia 11",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Palestina I",
+   "prov": "Pt. Jerusalén",
+   "pages": [
+    107,
+    108,
+    290,
+    334342
+   ]
+  },
+  {
+   "see": "Palestina II",
+   "prov": "Pt. Jerusalén",
+   "pages": [
+    107,
+    109,
+    141,
+    295
+   ]
+  },
+  {
+   "see": "Palestina IH",
+   "prov": "Pt. Jerusalén",
+   "pages": [
+    107,
+    110,
+    141,
+    296
+   ]
+  },
+  {
+   "see": "Palmira",
+   "prov": "P. Fenicia Libanesia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Paltos",
+   "prov": "P. Siria I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "Pamfilia I",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    85,
+    138,
+    146,
+    212,
+    215,
+    329,
+    330
+   ]
+  },
+  {
+   "see": "Pamfilia fl",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    84,
+    138,
+    146,
+    212,
+    214,
+    216,
+    329
+   ]
+  },
+  {
+   "see": "Pamfilia",
+   "prov": "D. Asia",
+   "pages": [
+    45,
+    62,
+    215,
+    341
+   ]
+  },
+  {
+   "see": "Paneas",
+   "prov": "P. Fenicia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Panefiso",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Panemoticos",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Panion",
+   "prov": "P. Europa",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Panópolis",
+   "prov": "P. Tebas",
+   "pages": [
+    94,
+    162
+   ]
+  },
+  {
+   "see": "Páralos",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Parembole",
+   "prov": "P. Palestina I",
+   "pages": [
+    109
+   ]
+  },
+  {
+   "see": "Paretonion",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Parion",
+   "prov": "P. Helesponto",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Parláis",
+   "prov": "P. Pisidia",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Parnaso",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Paros",
+   "prov": "P. Islas",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Particópolis",
+   "prov": "P. Macedonia",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Patara",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Patras",
+   "prov": "P. Acaya",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Pednelissos",
+   "prov": "P. Pamfilia H",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Pele",
+   "prov": "P. Palestina II",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Peltas",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Pelusion",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91,
+    229
+   ]
+  },
+  {
+   "see": "Pentápolis",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    59
+   ]
+  },
+  {
+   "see": "Pergamo",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Perge",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    62,
+    84
+   ]
+  },
+  {
+   "see": "Perra",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Perta",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Pessino",
+   "prov": "P. Galacia Sai.",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Petenissos",
+   "prov": "P. Galacia Sai.",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Petra Arábica",
+   "prov": "P. Palestina ili",
+   "pages": [
+    107
+   ]
+  },
+  {
+   "see": "Petra",
+   "prov": "P. Palestina I",
+   "pages": [
+    109
+   ]
+  },
+  {
+   "see": "Petra",
+   "prov": "P. Palestina III",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Phthhenotes",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Finara",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Pionia",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Pisidia",
+   "prov": "D. Asia",
+   "pages": [
+    62,
+    83,
+    138,
+    146,
+    211,
+    322,
+    329
+   ]
+  },
+  {
+   "see": "Pitaña",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Pitio",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Platea",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Plotinópolis",
+   "prov": "P. Haemimontos",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Podalia",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Poemanenon",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Pogla",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Polemonion",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Polibotos",
+   "prov": "P. Frigia Sai.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Pompeiópolis",
+   "prov": "P. Cilicia I",
+   "pages": [
+    97
+   ]
+  },
+  {
+   "see": "Pompeiópolis",
+   "prov": "P. Paflagonia",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Ponto Polemoniaco",
+   "prov": "D. Ponto",
+   "pages": [
+    62,
+    69,
+    136,
+    187,
+    326,
+    327
+   ]
+  },
+  {
+   "see": "Ponto",
+   "prov": "Pt. Constantinopla",
+   "pages": [
+    60,
+    62,
+    66,
+    120,
+    134,
+    135,
+    145,
+    164,
+    178,
+    325,
+    326,
+    328
+   ]
+  },
+  {
+   "see": "Porfireon",
+   "prov": "P. Fenicia",
+   "pages": [
+    104
+   ]
+  },
+  {
+   "see": "Poroselene",
+   "prov": "P. Islas",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Posala",
+   "prov": "P. Licaonia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Priene",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Primnessos",
+   "prov": "P. Frigia Sai.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Proconeso",
+   "prov": "P. Helesponto",
+   "pages": [
+    71
+   ]
+  },
+  {
+   "see": "Promissos",
+   "prov": "P. Frigia Sai.",
+   "pages": [
+    79
+   ]
+  },
+  {
+   "see": "Prosopi",
+   "prov": "P. Augustámnica",
+   "pages": [
+    93
+   ]
+  },
+  {
+   "see": "Prostama",
+   "prov": "P. Pisidia",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Prusa",
+   "prov": "P. Bitinia",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Prusia",
+   "prov": "P. Honoria",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Psinco",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Ptolemais",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Ptolemais",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Quersoneso",
+   "prov": "P. Creta",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Quersoneso",
+   "prov": "P. Europa",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Quersoneso",
+   "prov": "P. Zechia",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Quios",
+   "prov": "P. Islas",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Rafaneas",
+   "prov": "P. Siria II",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Rafia",
+   "prov": "P. Palestina I",
+   "pages": [
+    109,
+    334
+   ]
+  },
+  {
+   "see": "Ratiaria",
+   "prov": "P. Dacia Ripuaria",
+   "pages": [
+    117
+   ]
+  },
+  {
+   "see": "Remesiana",
+   "prov": "P. Dacia Mediterranea",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Resafa",
+   "prov": "P. Eufratesia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Resina",
+   "prov": "P. Osroena",
+   "pages": [
+    100
+   ]
+  },
+  {
+   "see": "Rhinocorura",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Rodas",
+   "prov": "P. Islas",
+   "pages": [
+    86,
+    329
+   ]
+  },
+  {
+   "see": "Rodope",
+   "prov": "D. Tracia",
+   "pages": [
+    62,
+    88,
+    139,
+    147,
+    223,
+    322
+   ]
+  },
+  {
+   "see": "Rosos",
+   "prov": "P. Cilicia II",
+   "pages": [
+    98,
+    261,
+    267,
+    282
+   ]
+  },
+  {
+   "see": "Rufiniana",
+   "prov": "P. Bitinia",
+   "pages": [
+    48,
+    49,
+    183,
+    237
+   ]
+  },
+  {
+   "see": "Sárdica",
+   "prov": "P. Dacia Mediterranea",
+   "pages": [
+    116
+   ]
+  },
+  {
+   "see": "Sagalassos",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Sais",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Sala",
+   "prov": "P. Lidia",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Samos",
+   "prov": "P. Islas",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Samosata",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Sanaos",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Sardes",
+   "prov": "P. Lidia",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Sasima",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Salala",
+   "prov": "P. Armenia I",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Salala",
+   "prov": "P. Lidia",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Sausadia",
+   "prov": "P. Europa",
+   "pages": [
+    65,
+    177
+   ]
+  },
+  {
+   "see": "Savatra",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Schedia",
+   "prov": "P. Egipto",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Sebaste",
+   "prov": "P. Cilicia I",
+   "pages": [
+    97,
+    264
+   ]
+  },
+  {
+   "see": "Sebaste",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Sebaste",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    334
+   ]
+  },
+  {
+   "see": "Sebastia",
+   "prov": "P. Armenia I",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Sebastópolis",
+   "prov": "P. Armenia I",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Sebenitos",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Sela",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Seleucia",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Seleucia",
+   "prov": "P. Pisidia",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Seleucia",
+   "prov": "P. Siria I",
+   "pages": [
+    96
+   ]
+  },
+  {
+   "see": "Seleucobelos",
+   "prov": "P. Siria II",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Selga",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Selinus",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Senea/Casai",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    85
+   ]
+  },
+  {
+   "see": "Septimiace",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Serrhai",
+   "prov": "P. Macedonia",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Setas",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Setroe",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Sexantaprista",
+   "prov": "P. Misia",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Siae",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Sibila",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Sibritos",
+   "prov": "P. Creta",
+   "pages": [
+    115
+   ]
+  },
+  {
+   "see": "Sicamazon",
+   "prov": "P. Palestina I",
+   "pages": [
+    108
+   ]
+  },
+  {
+   "see": "Side",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    62,
+    85
+   ]
+  },
+  {
+   "see": "Sidima",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Sidón",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Siene",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Silandos",
+   "prov": "P. Lidia",
+   "pages": [
+    74
+   ]
+  },
+  {
+   "see": "Silion",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Sinada",
+   "prov": "P. Frigia Sal.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Sinaos",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Singedunum",
+   "prov": "P. Dardania",
+   "pages": [
+    117
+   ]
+  },
+  {
+   "see": "Siniandos",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Sinope",
+   "prov": "P. Helenoponto",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Siria I",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    96,
+    147,
+    254,
+    323
+   ]
+  },
+  {
+   "see": "Siria II",
+   "prov": "Pt. Antioquía",
+   "pages": [
+    55,
+    101,
+    148,
+    273
+   ]
+  },
+  {
+   "see": "Sofene",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Solos",
+   "prov": "P. Chipre",
+   "pages": [
+    107
+   ]
+  },
+  {
+   "see": "Sora",
+   "prov": "P. Paflagonia",
+   "pages": [
+    68
+   ]
+  },
+  {
+   "see": "Sozópolis",
+   "prov": "P. Haemimontos",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Sozópolis",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Sozusa",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Sozusa",
+   "prov": "P. Palestina I",
+   "pages": [
+    108,
+    334
+   ]
+  },
+  {
+   "see": "Suedra",
+   "prov": "P. Pamfilia I",
+   "pages": [
+    86
+   ]
+  },
+  {
+   "see": "Sura",
+   "prov": "P. Eufratesia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Tabala",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Tabas",
+   "prov": "P. Caria",
+   "pages": [
+    75
+   ]
+  },
+  {
+   "see": "Tabla",
+   "prov": "P. Galacia",
+   "pages": [
+    66
+   ]
+  },
+  {
+   "see": "Tamassos",
+   "prov": "P. Chipre",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Tamiatis",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Tanagra",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Tanis",
+   "prov": "P. Augustámnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Tarsos",
+   "prov": "P. Cilicia I",
+   "pages": [
+    52,
+    97,
+    165,
+    179,
+    193,
+    262
+   ]
+  },
+  {
+   "see": "Tasos",
+   "prov": "P. Macedonia",
+   "pages": [
+    112
+   ]
+  },
+  {
+   "see": "Taua",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Tebas",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Tebas",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Tebas",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Tebas",
+   "prov": "Pt. Alejandría",
+   "pages": [
+    89,
+    93,
+    140,
+    249
+   ]
+  },
+  {
+   "see": "Tegea",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Telmessos",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Temenotiras",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Temisonion",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Temnos",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Ténedos",
+   "prov": "P. Islas",
+   "pages": [
+    87,
+    191,
+    194,
+    203,
+    206,
+    215,
+    221,
+    321
+   ]
+  },
+  {
+   "see": "Tenesos",
+   "prov": "P. Augustámnica",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Teños",
+   "prov": "P. Islas",
+   "pages": [
+    87
+   ]
+  },
+  {
+   "see": "Tentira",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Teo",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Teodosiana",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Teodosiópolis o Nova aula",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Teodosiópolis",
+   "prov": "P. Asia",
+   "pages": [
+    65
+   ]
+  },
+  {
+   "see": "Teodosiópolis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Teodosiópolis",
+   "prov": "P. Pisidia",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Terenutis",
+   "prov": "P. Egipto",
+   "pages": [
+    91
+   ]
+  },
+  {
+   "see": "Termesos",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Tesalia",
+   "prov": "Vic. Tesalónica",
+   "pages": [
+    111,
+    114,
+    142,
+    149,
+    322,
+    335,
+    342
+   ]
+  },
+  {
+   "see": "Tesalónica",
+   "prov": "P. Macedonia",
+   "pages": [
+    111
+   ]
+  },
+  {
+   "see": "Tesila",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Tespias",
+   "prov": "P. Acaya",
+   "pages": [
+    113
+   ]
+  },
+  {
+   "see": "Teuquira",
+   "prov": "P. Libia Pentápolis",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Thmuis",
+   "prov": "P. August-mnica",
+   "pages": [
+    92
+   ]
+  },
+  {
+   "see": "Tiana",
+   "prov": "P. Capadocia II",
+   "pages": [
+    70,
+    189
+   ]
+  },
+  {
+   "see": "Tiberias",
+   "prov": "P. Palestina II",
+   "pages": [
+    110
+   ]
+  },
+  {
+   "see": "Tiberiópolis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    77
+   ]
+  },
+  {
+   "see": "Timandos",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Tinis",
+   "prov": "P. Tebas",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "Tiriaion",
+   "prov": "P. Pisidia",
+   "pages": [
+    83
+   ]
+  },
+  {
+   "see": "Tiro",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Titiópolis",
+   "prov": "P. Isauria",
+   "pages": [
+    99
+   ]
+  },
+  {
+   "see": "Tíos",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Tomi",
+   "prov": "P. Escitia",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Topiros",
+   "prov": "P. Rodope",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Tracia",
+   "prov": "D. Tracia",
+   "pages": [
+    45,
+    62,
+    87,
+    147,
+    222,
+    322,
+    330
+   ]
+  },
+  {
+   "see": "Tracia",
+   "prov": "Pt. Constantinopla",
+   "pages": [
+    60,
+    62,
+    65,
+    87,
+    135,
+    139,
+    145,
+    146,
+    175,
+    222,
+    318,
+    322,
+    350
+   ]
+  },
+  {
+   "see": "Trajanópolis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    78
+   ]
+  },
+  {
+   "see": "Trajanópolis",
+   "prov": "P. Rodope",
+   "pages": [
+    88
+   ]
+  },
+  {
+   "see": "Tralles",
+   "prov": "P. Asia",
+   "pages": [
+    63
+   ]
+  },
+  {
+   "see": "Trapezópolis",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Trapezus",
+   "prov": "P. Ponto Polemoniaco",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Trebenna",
+   "prov": "P. Pamfilia II",
+   "pages": [
+    84
+   ]
+  },
+  {
+   "see": "Tremithus",
+   "prov": "P. Chipre",
+   "pages": [
+    107
+   ]
+  },
+  {
+   "see": "Tricca",
+   "prov": "P. Tesalia",
+   "pages": [
+    114
+   ]
+  },
+  {
+   "see": "Trípoli",
+   "prov": "P. Fenicia",
+   "pages": [
+    103
+   ]
+  },
+  {
+   "see": "Trípoli",
+   "prov": "P. Lidia",
+   "pages": [
+    73
+   ]
+  },
+  {
+   "see": "Troas",
+   "prov": "P. Helesponto",
+   "pages": [
+    72
+   ]
+  },
+  {
+   "see": "Trocnada",
+   "prov": "P. Galacia Sal.",
+   "pages": [
+    67
+   ]
+  },
+  {
+   "see": "Ulpiana",
+   "prov": "P. Dardania",
+   "pages": [
+    117
+   ]
+  },
+  {
+   "see": "Urima",
+   "prov": "P. Eufratesia",
+   "pages": [
+    102
+   ]
+  },
+  {
+   "see": "Valarsecópolis",
+   "prov": "P. Mesopotamia",
+   "pages": [
+    101
+   ]
+  },
+  {
+   "see": "Valencia",
+   "prov": "P. Frigia Pac.",
+   "pages": [
+    76
+   ]
+  },
+  {
+   "see": "Valentinianópolis",
+   "prov": "P. Asia",
+   "pages": [
+    64
+   ]
+  },
+  {
+   "see": "Valeriano",
+   "prov": "P. Misia",
+   "pages": [
+    56,
+    89,
+    227
+   ]
+  },
+  {
+   "see": "Vasada",
+   "prov": "P. Licaonia",
+   "pages": [
+    82
+   ]
+  },
+  {
+   "see": "Verissa",
+   "prov": "P. Armenia I",
+   "pages": [
+    70
+   ]
+  },
+  {
+   "see": "Vicariado Tesalónica",
+   "prov": "Pt. Roma",
+   "pages": [
+    297,
+    317,
+    318
+   ]
+  },
+  {
+   "see": "Xanzos",
+   "prov": "P. Licia",
+   "pages": [
+    80
+   ]
+  },
+  {
+   "see": "Xois",
+   "prov": "P. Egipto",
+   "pages": [
+    90
+   ]
+  },
+  {
+   "see": "Zabulón",
+   "prov": "P. Palestina I",
+   "pages": [
+    109
+   ]
+  },
+  {
+   "see": "Zagilis",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    95
+   ]
+  },
+  {
+   "see": "Zechia",
+   "prov": "Pt. Constantinopla",
+   "pages": [
+    89
+   ]
+  },
+  {
+   "see": "Zefirion",
+   "prov": "P. Cilicia I",
+   "pages": [
+    98
+   ]
+  },
+  {
+   "see": "Zela",
+   "prov": "P. Helenoponto",
+   "pages": [
+    69
+   ]
+  },
+  {
+   "see": "Zerabenna",
+   "prov": "P. Arabia",
+   "pages": [
+    106
+   ]
+  },
+  {
+   "see": "Zeugma",
+   "prov": "P. Eufratesia",
+   "pages": [
+    55,
+    102,
+    279,
+    282,
+    363
+   ]
+  },
+  {
+   "see": "Zigra",
+   "prov": "P. Libia Marmárica",
+   "pages": [
+    94
+   ]
+  },
+  {
+   "see": "HO Zorzela",
+   "prov": "P. Pisidia",
+   "pages": [
+    84
+   ]
+  }
+ ],
+ "other": [
+  "Abundancio (Dux militum) 230 ",
+  "Adelfio (Presbítero) 159 ",
+  "Agustín (Hipona) 39, 60, 154, 259, 291 ",
+  "Alejandro (Antioquía) 259 ",
+  "Anastasio (Presbítero) 3 1 , 158, 160, 198, 329, 348, ",
+  "Anisio (Notario) 164 ",
+  "Antonio (Fussala) 155 ",
+  "Antonio (Presbítero) 45 ",
+  "Arcadia (Princesa) 36, 233 ",
+  "Arcadie (Legado romano) 43, 44, 48, 5 1 , 6 1 , 134, 151, 152, 153, 157 ",
+  "Aristolao (Tribuno) 52, 53, 54, 55, 238, 256, 258, 260, 276, 278, 361, 362 ",
+  "Asterie (Monje) 259 ",
+  "Atanasio (Alejandría) 53, 54, 238, 257, 261, 262, 276, 278, 287, 361 ",
+  "Atanasio (Presbítero) 228, 229 ",
+  "Ático (Constantinopla) 62, 215, 230 ",
+  "Basilio (Monje) 350 ",
+  "Basilisco (Presbítero) 159 ",
+  "Bessula (Diácono) 4 1 , 6 1 , 134, 154, 322, 338 ",
+  "Bonifacio (Roma) 300, 337 ",
+  "Candidiano (Conde) 38, 40, 4 1 , 42, 4 3 , 46, 162, 167, 175, 199, 235, 236, 237, 256, 319, 324, 354, 355, 356 ",
+  "Carisio (Presbítero) 45, 198, 358 ",
+  "Casiano (Monje) 35, 156, 157, 160, 233, 348, 351 ",
+  "Cosmas (Diácono) 192 ",
+  "Charmosino (Presbítero) 55 ",
+  "Dalmacio (Arquimandrita) 32, 42, 45, 46, 49, 52, 158, 159, 188, 217, 235, 237, 241, 358 ",
+  "Dámaso (Roma) 275 ",
+  "Dióscoro (Alejandría) 172, 182, 187, 195, 201, 209, 217, 224, 228, 229, 241, 242, 249, 279, ",
+  "Domno (Antioquía) 239, 279, 282, 326 ",
+  "Elesponto (Presbitero) 177 ",
+  "Elpidio (Presbitero) 187 ",
+  "Epafrodito (Lector) 4 1 , 220 ",
+  "Epifanio (Arquidiácono) 52, 53, 233, 235, 238 ",
+  "Esteban (Diácono) 192 ",
+  "Eucario (Diácono) 187 ",
+  "Eudocia (Emperatriz) 36, 233 ",
+  "Eutimie (Monje) 191, 192, 290, 294 ",
+  "Eutiques (Monje) 159, 169, 171, 182, 194, 201, 217, 224, 292, 293 ",
+  "Eutiquio (Diácono) 152 ",
+  "Evandro (Presbítero) 159 ",
+  "Felipe (Legado romano) 43, 44, 5 1 , 6 1 , 134, 151, 153, 157 ",
+  "Felipe (Presbítero) 34, 35, 160 ",
+  "Piloteo (Presbítero) 159 ",
+  "Flaviano (Antioquia) 259 ",
+  "Flaviano (Constantinopla) 169, 171, 182, 194, 201, 224, 292, 293 ",
+  "Fotio (Presbitero) 198, 329 ",
+  "Gerara (P, Palestina I) 109 ",
+  "Germano (Auxerre) 155 ",
+  "Heladio (Diácono) 349 ",
+  "Heladio (Enviado imperial) 357 ",
+  "Hipatia (Filosofa) 230 ",
+  "Hipatio (Monje) 183 ",
+  "Hipatio (Presbítero) 186 ",
+  "Ireneo (Conde) 42, 46, 47, 324, 354, 358 ",
+  "Isidoro (Monje) 229, 230, 239, 244, 245, 249, 253 ",
+  "Jericó (Palestina I) 109, 334 ",
+  "Juan (Conde) 45, 47, 48, 49, 62 ",
+  "Juan Crisòstomo (Constantinopla) 33, 60, 198, 211, 229, 230, 232, 259 ",
+  "Juan (Conde) 120, 165, 167, 179, 181, 185, 186, 187, 188, 189, 193, 195, 201, 205, 209, 210, 211, 215, 217, 220, 225, 237, 256, 258, 261, 265, 268, 273, 274, 275, 280, 284, 285, 324 ",
+  "Juan (Jerusalén) 229 ",
+  "Juan (Presbitero) 159 ",
+  "León I (Emperador) 176, 195, 209, 217, 279, 331 ",
+  "León (Roma) 160, 182, 209, 239, 290, 291, 342 ",
+  "Leoncio (Diácono) 55 ",
+  "León I (Emperador) 61 ",
+  "León (Roma) 348 ",
+  "Longino (Conde) 189 ",
+  "Marina (Princesa) 36, 233 ",
+  "Mario Mercator (Monje) 33, 35, 37, 42, 159, 348, ",
+  "Maximiano (Constantinopla) 36, 49, 50, 5 1 , 52, 53, 54, 152, 153, 163, 164, 165, 177, 178, 181, 189, 191, 193, 194, 203, 206, 215, 221, 223, 225, 226, 233, 235, 237, 238, 248, 253, 256, 257, 261, 271, 278, 286, 291, 292, 321, 323, 360, 362, 363, 364 ",
+  "Maximiano (Presbítero) 159 ",
+  "Máximo (Antioquía) 217, 290, 292 ",
+  "Máximo (Monje) 239 ",
+  "Modestiano (Presbítero) 159 ",
+  "Nectario (Constantinopla) 119 ",
+  "Orestes (Prefecto) 230 ",
+  "Paladio (Enviado imperial) 43, 45, 46, 166, 175, 181, 185, 188, 211, 225, 226, 235, 237, 241, 256, 258, 261, 265, 324 ",
+  "Pedro (Presbítero) 192 ",
+  "Posidonio (Diácono) 34, 156, 160, 233, 336, 350 ",
+  "Prailio (Jerusalén) 290 ",
+  "Proclo (Constantinopla) 3 1 , 158, 165, 195, 226, 238, 339, 350, 364 ",
+  "Proyecto (Legado romano) 43, 44, 5 1 , 6 1 , 134, 151, 154, 157, 321 ",
+  "Pulquería (Emperatriz) 36, 233, 364 ",
+  "Sampsonio (Presbitero) 159 ",
+  "Santiago (Presbítero) 45, 198 ",
+  "Schenuthi (Monje) 230 ",
+  "Sinodio (Lector) 191, 192 ",
+  "Sisinio (Constantinopla) 155, 158, 215 ",
+  "Sixto III (Roma) 55, 152, 153, 244, 245, 262, 361, 363, 364 ",
+  "Teodosio (Monje) 261, 292 ",
+  "Teodoto (Antioquia) 215, 254 ",
+  "Teófilo (Alejandría) 228, 229, 230, 231, 232, 243, 249, 251, 254, 259 ",
+  "Teognosto (Presbítero) 55 ",
+  "Teopempto (Novaciano) 230 ",
+  "Teófilo (Alejandría) 33 ",
+  "Tigrio (Presbítero) 159 ",
+  "Timoteo Aeluros (Alejandría) 217 ",
+  "Timoteo (Arquidiácono) 230 ",
+  "TÍOS ( P . Honoria) 68 ",
+  "Tito (Conde) 56, 279, 283 ",
+  "Valentiniano II (Emperador) 161 ",
+  "Zósimo (Roma) 291 "
+ ]
+}

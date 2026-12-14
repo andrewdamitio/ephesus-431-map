@@ -1,0 +1,117 @@
+# Council of Ephesus (431): bishops, factions, sees
+
+Two tables built from M. G. Guillén Pérez de Ploch, *Hombres de fe, hombres políticos. El Concilio de Éfeso (431) y sus participantes*, Antigüedad y Cristianismo XVIII (Murcia, 2001), open access at revistas.um.es. The book's attendance tables (ch. IV, pp. 134–149) mark each bishop against every surviving list in Schwartz's *Acta Conciliorum Oecumenicorum* I. Coordinates come from the Pleiades gazetteer (isawnyu/pleiades.datasets, Dec 2026).
+
+## Files
+
+- **ephesus431_bishops.csv**: 286 bishops, one row each.
+- **ephesus431_sees.csv**: 804 sees. 281 had a bishop in the lists. 523 are sees the book records in its geography chapter (ch. III) that sent no one.
+
+## Faction (`faction`)
+
+`faction` comes from which of the book's two tables a bishop appears in:
+
+- **Cyrillian**: listed only in the Cyrillian table (194 bishops).
+- **Oriental**: listed only in John of Antioch's table (62, including Nestorius).
+- **switched**: listed in both tables (30). These are the book's "grupo indeciso": they signed the 21 June protest against opening the council early, and most of them later joined Cyril.
+
+## List columns
+
+Each list column is `yes`, `no`, `uncertain` (printed "+?"), or blank (the bishop is not in that table).
+
+| Column | List | ACO date |
+|---|---|---|
+| cyr_present_jun22 | Cyril's 1st session attendance (P1) | 22 Jun |
+| cyr_signed_deposition_jun22 | signatures to Nestorius' deposition (S1; this list was filled in later) | 22 Jun |
+| cyr_vote_cyril_letter_jun22 | votes for the orthodoxy of Cyril's 2nd letter (V1) | 22 Jun |
+| cyr_vote_vs_nestorius_jun22 | votes condemning Nestorius' reply (V2) | 22 Jun |
+| cyr_present_jul10 / jul16 / jul22 | later Cyrillian attendance lists (P2–P4) | |
+| cyr_signed_jul17 / jul22 | Cyrillian subscriptions (S3, S4) | |
+| ori_protest_to_cyril_jun21 | protest to Cyril against opening without John (Pr1) | 21 Jun |
+| ori_protest_to_emperor | protest to Theodosius II (Pr2) | 22–26 Jun |
+| ori_signed_deposition_of_cyril_jun26 | John's council deposing Cyril and Memnon (S1) | 26 Jun |
+| ori_listed_dissident_jul1 | Orientals named in the Cyrillian report (A1) | 1 Jul |
+| ori_excommunicated_jul17 | Orientals excommunicated by the Cyrillian assembly (A2) | 17 Jul |
+
+`codes_raw` holds every list code from both tables, including the deputation and post-council lists not broken out as columns.
+
+## End-of-July side (`side_end_of_july`, `backed_cyril_outside_ephesus`)
+
+The map's end-of-July colour, computed from the list columns (code in `pipeline/work/stages.py`):
+
+| Side | Rule | Bishops |
+|---|---|---|
+| with Cyril | signed Cyril's deposition of Nestorius or his July lists (S1, S3, S4, P4), without having protested in June; or one of the 14 described below | 191 |
+| protested, then joined Cyril | signed the June protest, then Cyril's lists, and not John's 26 June council | 29 |
+| with John | signed John's 26 June council, or was listed as a dissident (1 Jul) or excommunicated (17 Jul) by Cyril's side, or signed an Oriental letter of late July or early August (A3, A4) | 59 |
+| no final record | none of the above | 6 |
+| Nestorius | | 1 |
+
+`backed_cyril_outside_ephesus` = yes for 14 of the "with Cyril" bishops who are on none of the session lists. They appear, with no mark in the Oriental table, in Cyril's side's documents from outside the sessions:
+- the 13 August letter from bishops lobbying for Cyril in Constantinople, and the council's reply (A1, A2);
+- the case of the bishops of Europa (A3);
+- the deputation and post-council letters (D1–D10).
+
+The imperial sacra (C1) doesn't count, because it names bishops of both sides. These 14 are Celestine of Rome (through his legates), Maximian of Constantinople, Eleusius of Neocaesarea (who voted by proxy on 22 June), and eleven bishops known only from those letters.
+
+The 6 left as "no final record":
+- four bishops on the 22 June attendance or vote lists only: Eutychius of Erythrae, Protimius of Comana, Protimius of Conana, and Acacius of Arca, who may be a duplicate of Caesarius of Arca;
+- Cyriacus of Diocletianopolis, in a September Oriental list only;
+- Acacius of Beroea, named only as someone the Orientals wrote to.
+
+These columns were added on 13 Dec 2026. Earlier versions of the map left the 14 grey and Evagrius of Valencia grey, which gave Cyril 177, John 58 and 21 with no record.
+
+## Validation against the book's own totals
+
+| List | Book's text | This table |
+|---|---|---|
+| Cyrillian attendance, 22 Jun | 155 | 158 |
+| Cyrillian attendance, 22 Jul | 157 | 168 |
+| Votes for Cyril's letter | 125 | 127 |
+| Votes condemning Nestorius | 35 | 34 |
+| Oriental signatures, 26 Jun | 53 (from 59, less 5 named absentees) | 54 |
+| A2 exclusions named in the text (Tranquilino, Jacobo, Geroncio, Diógenes of Seleucobelos, Policronio of Epifania, Rabula, Julián of Larisa, Ciro of Tiro, Petronio, Teoctisto) | not on the list | all read as `no` |
+
+A spot check of 12 random rows against the page images found every cell correct. The 22 Jul attendance count (+11) is the one real gap. It probably comes from faint marks: the scan often loses the vertical stroke of a "+", and those cells are read as `yes`. Each bishop's `faint_marks_read_as_yes` column lists which of his cells were read this way, so you can audit them.
+
+## Names
+
+Names are in the book's Spanish forms. 248 of the 316 table lines were matched to the book's own index. 68 were read by hand from the page images (`name_source` = manual). A few OCR slips from the index remain in the names. For example, "lonópolis" is Ionópolis, "lasos" is Iasos, "Hier-polis" is Hierápolis and "Asterie" is Asterio. The coordinates for these sees are correct.
+
+## Corrections (13 Dec 2026)
+
+A parsing bug had merged some of the book's index entries, so a few bishops got the wrong province. Teodoro of Atalia moved to Pamfilia II, Triboniano of Aspendos and Matidiano of Coracesion to Pamfilia I, and Juan of Antioch to Siria I. Five sees had matched a namesake and are now pinned to the right place: Heraclea in Europa (Perinthus), Estratonicia in Lydia, Afroditópolis in Arcadia, Seleucia in Isauria (on the Calycadnus) and Tebas in Thessaly (Phthiotic Thebes). Faction and list data did not change.
+
+Map shading fix (13 Dec 2026, later): the traced atlas never closes off the Sahara, so the Thebais region ran west under Tripolitania to the edge of the map. It is now cut at 28°E, just west of the Dakhla oasis. That line is an editorial cut, not an ancient boundary. It changes no tallies, only the shaded shape.
+
+## Location certainty (`location_certainty`, `location_note`, `location_source`, `dare_check_km`)
+
+Every located see was cross-checked against a second gazetteer, the Digital Atlas of the Roman Empire (DARE, imperium.ahlfeldt.se). The two aren't fully independent, because both draw partly on the Barrington Atlas.
+
+| Rating | Meaning | Sees with a bishop |
+|---|---|---|
+| confirmed | Pleiades and DARE agree within 1 km, or the site is excavated | 203 |
+| located | They agree within 6 km, or only one gazetteer has the place | 42 |
+| approximate | Only a district, lagoon, island or rough position is known | 7 |
+| uncertain | The gazetteers disagree by more than 6 km, the literature says the site is unknown, or Pleiades marks the identification with "?" | 9 |
+| unlocated | No confident identification | 20 |
+
+Seven sees that weren't in Pleiades were placed by hand. Two are at excavated sites: Tripolis on the Maeander, from the Pamukkale University excavations recorded on vici.org, and Komana Pontike, from the METU excavations recorded in Wikidata and Pleiades. Five are approximate or uncertain: Kasion (at Mount Casius), Maiuma of Gaza and Taua (from DARE), Paralos (at its lagoon), and Arcadiopolis (at Tire, a disputed identification).
+
+The cross-check also caught four wrong points. Smyrna had been matched to Old Smyrna at Bayraklı instead of the Roman city. Paros, Rhodes and Tenedos had been placed at the centre of the island instead of the town.
+
+A second round of research moved two more sees onto excavated sites. Saittai moved to the ruins at Sidas Kale (vici.org). The Pleiades point had been about 9 km south of them. Parnassos moved to Değirmenyolu (Parlasan), where an episcopal palace and a church have been excavated. Hephaestus stays "uncertain": the literature says its site is unknown, and the two gazetteers' guesses are 32 km apart. The remaining "uncertain" sees are open questions in the scholarship itself (Lyrbe, Gaba, Keretapa, Kormasa/Palaiopolis, Seleukobelos, Sennea, Metelis, Arcadiopolis).
+
+For the sees that sent no one, island sees now sit at their town (Kos, Aegina, Skyros, Skopelos, Naxos, Samos, Thasos, Tenedos), not at the island's centre. Euboea and Lemnos stay at the island centre, marked approximate. Loose name matches are kept only where DARE confirms them within 6 km. That kept 43 and dropped 9.
+
+The 20 sees still unlocated mostly have no known site at all. Pleiades lists them as unlocated, or as a district only. One is Parembole, the see of the Saracen encampments, which was nomadic. The reason for each is in `location_note`.
+
+## Coordinates (`geo_status`)
+
+- **researched by hand**: 9 sees placed or moved using other sources (see above).
+- **checked by eye**: present sees whose match was fuzzy, had several candidates, or used a manual alias. All were reviewed, and the wrong ones were corrected, pinned, or dropped. Examples: Magnesia → Magnesia ad Maeandrum, Pafos → Nea Paphos, Apolonia (Bithynia) → Apollonia ad Rhyndacum.
+- **auto (exact name, unique in province)**: one Pleiades match by name inside the province's area. Reliable but not reviewed one by one.
+- **auto fuzzy, confirmed by DARE**: sees that sent no one, with a loose name match that DARE confirms within 6 km (43). Loose matches that DARE doesn't confirm have been dropped.
+- **unlocated**: 20 present sees and 125 absent sees. Pleiades has no confident match for these.
+
+The province boxes in `provinces.py` are rough assumptions. They are used only to separate places that share a name, such as Heraclea, Laodicea or Apamea.

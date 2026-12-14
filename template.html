@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ephesus 431: how the bishops split</title>
+<meta name="claude:search" content="Interactive map of the Council of Ephesus in 431, showing where each bishop's see lay and which side he took as the council split between Cyril of Alexandria and John of Antioch. A date slider steps through the protest, the deposition of Nestorius, the rival council and the final alignment. Provinces are shaded like an election results map, with hollow dots for sees that sent no one.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12100e);--ink:light-dark(#1b1714,#ece6dc);--mute:light-dark(#6b635a,#a89f93);--line:light-dark(#ddd5c8,#332d27);
+--cyr:#1f4e8c;--joh:#b8322a;--sw:#5fa3d9;--mid:#7a3e96;--wav:#c98a1b;--non:#9c958c;--sea:light-dark(#cfdce2,#1d2a31);--land:light-dark(#efe7d6,#2b2620)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.05;margin:0}
+button,input{font:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{padding:18px 20px 10px;max-width:1500px;margin:0 auto}
+.top h1{font-size:clamp(28px,4vw,44px)}
+.top p{margin:6px 0 0;color:var(--mute);max-width:70ch}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:0;max-width:1500px;margin:0 auto;border-top:1px solid var(--line)}
+#map{height:min(78vh,820px);min-height:460px;background:var(--sea)}
+.leaflet-container{background:var(--sea);font:inherit}
+aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-height:min(78vh,820px)}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}#map{height:62vh}aside{border-left:0;max-height:none}}
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:0 0 10px}
+.stages button{min-height:44px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;padding:4px 2px;cursor:pointer;line-height:1.1;font-size:14px}
+.stages button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stages button:focus-visible,input:focus-visible{outline:3px solid var(--wav);outline-offset:2px}
+#desc{font-size:15px;margin:0 0 12px}
+.bar{display:flex;height:26px;border-radius:4px;overflow:hidden;margin:4px 0 6px}
+.bar span{display:block;height:100%}
+.legend{list-style:none;padding:0;margin:0 0 12px;display:grid;gap:3px;font-size:14px}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend i{width:14px;height:14px;border-radius:50%;flex:none}
+.legend b{margin-left:auto;font-variant-numeric:tabular-nums}
+.ramp{height:12px;border-radius:3px;background:linear-gradient(90deg,var(--cyr),var(--mid),var(--joh));margin:4px 0 2px}
+.rl{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.tog{display:grid;gap:6px;margin:12px 0;font-size:15px}
+.tog label{display:flex;gap:8px;align-items:center;min-height:32px;cursor:pointer}
+.tog input{width:18px;height:18px}
+.note{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
+.note a{color:inherit}
+.leaflet-popup-content{font-size:14px;line-height:1.4;margin:10px 12px}
+.leaflet-popup-content h3{font:700 16px Alegreya,Georgia,serif;margin:0 0 2px}
+.pp{color:#6b635a;font-size:13px;margin-bottom:6px}
+.bp{margin:6px 0 0;padding-top:6px;border-top:1px solid #ddd5c8}
+.tag{display:inline-block;padding:1px 6px;border-radius:3px;color:#fff;font-size:12px;font-weight:600}
+.bp ul{margin:3px 0 0;padding-left:16px;font-size:13px}
+.leaflet-tooltip{font-size:13px}
+</style>
+<header class="top">
+<h1>Ephesus, 431: Syria went with John, almost everyone else with Cyril</h1>
+<p>Each dot is a bishop's see, coloured by the side he took on the chosen date: hover for the bishop, click for every list he signed. Provinces are shaded by the balance of their bishops, like an election results map. Hollow dots are sees that sent no one.</p>
+</header>
+<div class="wrap">
+<div id="map" role="img" aria-label="Map of the eastern Roman provinces with bishops' sees coloured by faction"></div>
+<aside>
+<div class="stages" role="group" aria-label="Date">
+<button data-s="jun21">21 Jun<br><small>protest</small></button>
+<button data-s="jun22">22 Jun<br><small>Nestorius deposed</small></button>
+<button data-s="jun26">26 Jun<br><small>John's council</small></button>
+<button data-s="final">End of July<br><small>final sides</small></button>
+</div>
+<p id="desc"></p>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<ul class="legend" id="legend"></ul>
+<div><strong style="font-size:14px">Province shading: share of bishops with Cyril</strong>
+<div class="ramp"></div><div class="rl"><span>all Cyril</span><span>even</span><span>all John</span></div>
+<div class="rl"><span>Unshaded: no bishop from the province took a side that day</span></div></div>
+<div class="tog">
+<fieldset style="border:0;padding:0;margin:0 0 4px"><legend style="font-weight:600;font-size:14px;padding:0">Province outlines</legend>
+<label><input type="radio" name="pset" value="atlas" checked> Traced from a c. 400 historical atlas map</label>
+<label><input type="radio" name="pset" value="sees"> Estimated from see locations</label></fieldset>
+<label><input type="checkbox" id="tAbs" checked> Sees that sent no one</label>
+<label><input type="checkbox" id="tProv" checked> Province shading</label>
+<label><input type="checkbox" id="tDio" checked> Diocese lines and frontier</label>
+</div>
+<div class="note" id="note"></div>
+</aside>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const D = __DATA__;
+const C = {cyril:'#1f4e8c', john:'#b8322a', switched:'#5fa3d9', waver:'#c98a1b', none:'#9c958c', nestorius:'#111111'};
+const STAGES = {
+ jun21:{desc:"Before John of Antioch and the Roman legates arrived, bishops signed a protest asking Cyril not to open the council yet. Red marks the protesters. Everyone else has no recorded stance yet.",
+        lab:{john:'Signed the protest',none:'No recorded stance',nestorius:'Nestorius'}},
+ jun22:{desc:"Cyril opened the council anyway, and his first session deposed Nestorius. Blue marks bishops present or voting that day. Red marks protesters who stayed away. Grey bishops arrived later or appear only in later lists.",
+        lab:{cyril:"At Cyril's session",john:'Protested, stayed away',none:'Not yet recorded',nestorius:'Nestorius (deposed)'}},
+ jun26:{desc:"John arrived and held his own council, which deposed Cyril and Memnon of Ephesus. Red marks its signatories. Ochre marks protesters who signed neither side, many of whom later came over to Cyril.",
+        lab:{cyril:"With Cyril (22 Jun)",john:"Signed John's council",waver:'Protested, signed neither',none:'Not yet recorded',nestorius:'Nestorius'}},
+ final:{desc:"By late July the lines were set. Blue bishops signed Cyril's acts; 14 of them appear only in Cyril's letters from outside the sessions, most from a group lobbying for him in Constantinople. Red bishops stayed with John and were excommunicated by Cyril's assembly on 17 July. Light-blue bishops had protested in June, then signed with Cyril.",
+        lab:{cyril:'With Cyril',switched:'Protested, then joined Cyril',john:'With John',none:'No final record',nestorius:'Nestorius'}}
+};
+const ORDER = ['cyril','switched','waver','none','john','nestorius'];
+const bLab = (b, lab) => { const st=b.st[stage]; return (lab[st]||st) + (stage==='final' && b.away ? ' (in letters, not at the sessions)' : ''); };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mix = (a,b,t) => { const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)); const A=p(a),B=p(b); return '#'+A.map((x,i)=>Math.round(x+(B[i]-x)*t).toString(16).padStart(2,'0')).join(''); };
+// blue (all Cyril) -> purple (even split) -> red (all John), like a US swing-state map
+const ramp = t => t<.5 ? mix('#1f4e8c','#7a3e96',t*2) : mix('#7a3e96','#b8322a',(t-.5)*2);
+
+const map = L.map('map',{zoomSnap:.25,preferCanvas:true,attributionControl:true}).fitBounds([[29,19],[44.5,42]]);
+window.ephMap = map;
+// one shared canvas: stacked canvases would let the top one swallow the pointer,
+// so provinces and dots share it and the dots are kept last in draw order (raiseDots)
+const R = L.canvas({tolerance:3});
+map.attributionControl.setPrefix(false).addAttribution('Bishops: Guillén Pérez de Ploch 2001 · Sees: Pleiades · Provinces, coast: after Cplakidas, Wikimedia Commons, CC BY-SA');
+const dark = matchMedia('(prefers-color-scheme: dark)').matches && document.documentElement.dataset.theme!=='light' || document.documentElement.dataset.theme==='dark';
+const landCol = dark ? '#2b2620' : '#efe7d6', lineCol = dark ? '#6b6157' : '#8c7f6c';
+
+const geo = (g) => ({type:'Feature',geometry:g,properties:{}});
+L.geoJSON(geo(D.land),{interactive:false,style:{color:lineCol,weight:.8,fillColor:landCol,fillOpacity:1}}).addTo(map);
+const LS = {diocese:{color:dark?'#b3a48f':'#5b4f42',weight:1.8,dashArray:'8 4 2 4'}, frontier:{color:dark?'#d9c9b0':'#3d342b',weight:2.4}, 'east-west':{color:'#b8322a',weight:1.6,dashArray:'6 5'}};
+const dioLines = L.layerGroup(D.lines.map(l => L.polyline(l.coords.map(c=>[c[1],c[0]]),Object.assign({interactive:false},LS[l.kind]||LS.diocese))));
+
+let stage = 'final', pset = 'atlas';
+const provL = L.layerGroup().addTo(map);
+function mk(list, title){ return list.map(p => {
+  const lyr = L.geoJSON(geo(p.geom),{renderer:R,style:{weight:.7,color:lineCol,fillOpacity:0}});
+  lyr.on('mouseover',e=>e.target.setStyle({weight:2.2})).on('mouseout',e=>e.target.setStyle({weight:.7}));
+  lyr.bindTooltip(()=>provTip(p, title(p)),{sticky:true});
+  return {p,lyr};
+});}
+const SETS = {
+  atlas: mk(D.atlas, p => p.name + (p.book.length ? ' (' + p.book.join(', ') + ')' : ' (no bishops in the lists)')),
+  sees: mk(D.provinces, p => p.name)
+};
+let provShapes = SETS.atlas;
+function useSet(k){ provL.clearLayers(); pset=k; provShapes=SETS[k]; provShapes.forEach(o=>provL.addLayer(o.lyr)); shade(); raiseDots(); }
+function raiseDots(){ if(map.hasLayer(absL)) absL.eachLayer(l=>l.bringToFront()); seeMarks.forEach(o=>o.m.bringToFront()); }
+function counts(p,s){ return (p.tally.st||{})[s]||{}; }
+function provTip(p, title){
+  const c = counts(p,stage), lab = STAGES[stage].lab;
+  const rows = ORDER.filter(k=>c[k]).map(k=>`<div><span style="color:${C[k]}">&#9679;</span> ${esc(lab[k]||k)}: ${c[k]}</div>`).join('');
+  return `<strong>${esc(title)}</strong><br><span style="color:#6b635a">${p.tally.n_bishops||0} bishops at Ephesus · ${p.tally.n_sees_known||0} sees known</span>${rows}`;
+}
+function shade(){
+  const on=document.getElementById('tProv').checked;
+  provShapes.forEach(({p,lyr})=>{
+    const c = counts(p,stage);
+    const cy = (c.cyril||0)+(c.switched||0), jo = (c.john||0)+(c.waver||0);
+    const tot = cy+jo;
+    lyr.setStyle(tot && on ? {fillColor:ramp(jo/tot),fillOpacity:.55} : {fillOpacity:0});
+  });
+}
+
+const absL = L.layerGroup(D.absent.map(a => L.circleMarker([a.lat,a.lon],{renderer:R,radius:2.6,weight:1,color:dark?'#a89f93':'#7d7368',fill:false,opacity:.8})
+  .bindTooltip(`${esc(a.see)} (${esc(a.province)}): no bishop at Ephesus`))).addTo(map);
+
+const seeL = L.layerGroup().addTo(map);
+const seeMarks = D.sees.map(s => {
+  const m = L.circleMarker([s.lat,s.lon],{renderer:R,radius:3.6+1.4*(s.bishops.length-1),weight:1.3,color:dark?'#f4efe6':'#1b1714',fillOpacity:1,
+           dashArray: (s.cert==='approximate'||s.cert==='uncertain')?'2.5 2':null});
+  m.bindPopup(()=>seePop(s),{maxWidth:300});
+  m.bindTooltip(()=>seeTip(s),{direction:'top',offset:[0,-6]});
+  m.on('popupopen',()=>m.closeTooltip());
+  seeL.addLayer(m); return {s,m};
+});
+function seeTip(s){
+  const lab = STAGES[stage].lab;
+  const loc = (s.cert==='approximate'||s.cert==='uncertain') ? `<div style="color:#8a5a00;font-size:12px">Location ${esc(s.cert)}: ${esc(s.lnote)}</div>` : '';
+  return `<strong>${esc(s.see)}</strong> <span style="color:#6b635a">${esc(s.province)}</span>` + loc + s.bishops.map(b=>{
+    const st=b.st[stage];
+    return `<div><span style="color:${C[st]}">&#9679;</span> ${esc(b.name)}${b.represented?' (repr.)':''}: ${esc(bLab(b,lab))}</div>`;}).join('')
+    + `<div style="color:#6b635a;font-size:12px">Click for every list signed</div>`;
+}
+function seePop(s){
+  const lab = STAGES[stage].lab;
+  return `<h3>${esc(s.see)}</h3><div class="pp">${esc(s.province)} · ${esc(s.diocese)}<br>Location: ${esc(s.cert||'')}${s.lnote?' – '+esc(s.lnote):''}</div>` + s.bishops.map(b=>{
+    const st=b.st[stage];
+    return `<div class="bp"><strong>${esc(b.name)}</strong>${b.represented?' <em>(represented)</em>':''} <span class="tag" style="background:${C[st]}">${esc(bLab(b,lab))}</span>
+    <ul>${b.lists.map(l=>`<li>${esc(l)}</li>`).join('')||'<li>No signature in these lists</li>'}</ul></div>`;}).join('');
+}
+function paint(){
+  seeMarks.forEach(({s,m})=>{
+    const sts = s.bishops.map(b=>b.st[stage]);
+    const top = ORDER.find(k=>sts.includes(k) && k!=='none') || 'none';
+    m.setStyle({fillColor:C[top]});
+  });
+}
+function panel(){
+  const t = D.totals[stage], lab = STAGES[stage].lab;
+  const keys = ORDER.filter(k=>t[k]);
+  const n = keys.reduce((a,k)=>a+t[k],0);
+  document.getElementById('desc').textContent = STAGES[stage].desc;
+  document.getElementById('bar').innerHTML = keys.map(k=>`<span style="width:${100*t[k]/n}%;background:${C[k]}" title="${esc(lab[k])}: ${t[k]}"></span>`).join('');
+  document.getElementById('legend').innerHTML = keys.map(k=>`<li><i style="background:${C[k]}"></i>${esc(lab[k])}<b>${t[k]}</b></li>`).join('')
+    + `<li><i style="border:1.5px solid #7d7368"></i>See that sent no one<b>${D.absent.length}</b></li>`
+    + `<li><i style="border:1.5px dashed #1b1714;background:transparent"></i>Location approximate or uncertain<b>${D.sees.filter(s=>s.cert==='approximate'||s.cert==='uncertain').length}</b></li>`;
+  document.querySelectorAll('.stages button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.s===stage));
+}
+function setStage(s){ stage=s; shade(); paint(); panel(); map.closePopup(); try{history.replaceState(null,'','#'+s)}catch(e){} }
+
+document.querySelectorAll('.stages button').forEach(b=>b.addEventListener('click',()=>setStage(b.dataset.s)));
+document.addEventListener('keydown',e=>{
+  if(!['ArrowLeft','ArrowRight'].includes(e.key) || e.target.closest('#map')) return;
+  const ks=Object.keys(STAGES), i=ks.indexOf(stage)+(e.key==='ArrowRight'?1:-1);
+  if(ks[i]) setStage(ks[i]);
+});
+const tog=(id,l)=>document.getElementById(id).addEventListener('change',e=>e.target.checked?l.addTo(map):map.removeLayer(l));
+document.getElementById('tAbs').addEventListener('change',e=>{e.target.checked?absL.addTo(map):map.removeLayer(absL); raiseDots();}); tog('tDio',dioLines);
+document.querySelectorAll('input[name=pset]').forEach(r=>r.addEventListener('change',e=>useSet(e.target.value)));
+useSet('atlas');
+document.getElementById('tProv').addEventListener('change',shade);
+dioLines.addTo(map);
+
+const nb = D.sees.reduce((a,s)=>a+s.bishops.length,0);
+document.getElementById('note').innerHTML =
+ `<p>Bishops and lists: M. G. Guillén Pérez de Ploch, <a href="https://revistas.um.es/ayc/issue/view/5011">Hombres de fe, hombres políticos. El Concilio de Éfeso (431) y sus participantes</a> (Antigüedad y Cristianismo XVIII, 2001), whose tables mark each bishop against the lists in Schwartz's <i>Acta Conciliorum Oecumenicorum</i>. Sees placed with the <a href="https://pleiades.stoa.org">Pleiades</a> gazetteer.</p>
+ <p>${nb} of 286 bishops are drawn; the rest sit at sees that could not be placed, but count in the totals. Province outlines, coastline, diocese lines and frontier are traced from <a href="https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg">The Roman Empire ca. 400 AD</a> by Cplakidas (Wikimedia Commons, CC BY-SA; so are these derived shapes), itself compiled from historical atlases, the Notitia Dignitatum and the Synecdemus. It was fitted to real coordinates through ${D.georef.n} of its city markers matched to Pleiades: a city's predicted position is typically ${D.georef.loo_median_km} km off (90% within ${D.georef.loo_p90_km} km). 89% of located sees fall inside the atlas province the book assigns them to; the misses sit near borders. The atlas shows one Pamphylia and two Macedonias where the book lists Pamphylia I–II and one Macedonia, so those share a shade. The other outline option gives each see the land nearest it, merged by the book's province. A dashed ring marks a see whose location is approximate or uncertain; hover it for the reason. Each location was cross-checked against a second gazetteer, the <a href="https://imperium.ahlfeldt.se">Digital Atlas of the Roman Empire</a>: ${D.sees.filter(s=>s.cert==='confirmed').length} of ${D.sees.length} drawn sees agree within 1 km (the two are not fully independent: both draw partly on the Barrington Atlas). Nine sees were placed or moved by hand from excavation reports and other gazetteers (vici.org, the DAI gazetteer, Wikidata), and island sees sit at their town rather than the island's centre. Signatures are not secret ballots: lists were copied, corrected and padded after the fact.</p>`;
+
+setStage((location.hash||'').slice(1) in STAGES ? location.hash.slice(1) : 'final');
+}
+</script>
+</body>
+</html>
