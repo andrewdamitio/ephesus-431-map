@@ -105,14 +105,11 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 <div class="ramp"></div><div class="rl"><span>all Cyril</span><span>even</span><span>all John</span></div>
 <div class="rl"><span>Unshaded: no bishop from the province took a side that day</span></div></div>
 <div class="tog">
-<fieldset style="border:0;padding:0;margin:0 0 4px"><legend style="font-weight:600;font-size:14px;padding:0">Province outlines</legend>
-<label><input type="radio" name="pset" value="atlas" checked> Traced from a c. 400 historical atlas map</label>
-<label><input type="radio" name="pset" value="sees"> Estimated from see locations</label></fieldset>
 <label><input type="checkbox" id="tAbs" checked> Sees that sent no one</label>
 <label><input type="checkbox" id="tProv" checked> Province shading</label>
 <label><input type="checkbox" id="tDio" checked> Dioceses (groups of provinces) and frontier</label>
 <ul class="lkey" id="lkey"></ul>
-<p class="lsrc">A diocese was a civil group of provinces, not a bishop's district. Source: the <a href="https://sourcebooks.web.fordham.edu/source/notitiadignitatum.asp">Notitia Dignitatum</a> (c. 400); lines traced from the atlas map.</p>
+<p class="lsrc">A diocese was a civil group of provinces, not a bishop's district. Source: the <a href="https://sourcebooks.web.fordham.edu/source/notitiadignitatum.asp">Notitia Dignitatum</a> (c. 400); lines drawn where provinces of different dioceses meet.</p>
 </div>
 <details class="note"><summary>Sources and method</summary>
 <h3>Primary sources</h3>
@@ -184,8 +181,7 @@ const LS = {diocese:{color:dark?'#b3a48f':'#5b4f42',weight:1.8,dashArray:'8 4 2 
 const dioLines = L.layerGroup(D.lines.map(l => L.polyline(l.coords.map(c=>[c[1],c[0]]),Object.assign({interactive:false},LS[l.kind]||LS.diocese))));
 // diocese names, in their own pane above the shading; the pane ignores the pointer so dots stay clickable
 map.createPane('dlab').style.cssText = 'z-index:450;pointer-events:none';
-[['Thracia',42.3,26.6],['Macedonia',40.6,20.9],['Dacia',43.4,22.1],['Asiana',38.9,31.4],['Pontica',40.3,35.6],['Oriens',34.4,38.3],['Aegyptus',28.9,27.6]]
-  .forEach(([n,lat,lon]) => dioLines.addLayer(L.marker([lat,lon],{pane:'dlab',interactive:false,keyboard:false,
+(D.dioLabels||[]).forEach(({name:n,lat,lon}) => dioLines.addLayer(L.marker([lat,lon],{pane:'dlab',interactive:false,keyboard:false,
     icon:L.divIcon({className:'dlab',html:`<span>${n}</span>`,iconSize:[0,0]})})));
 document.getElementById('lkey').innerHTML = [['diocese','Diocese boundary'],['frontier','Frontier of the empire'],['east-west','Border between the eastern and western empires']]
   .map(([k,t]) => `<li><svg width="34" height="10" aria-hidden="true"><line x1="1" y1="5" x2="33" y2="5" stroke="${LS[k].color}" stroke-width="${LS[k].weight}"${LS[k].dashArray?` stroke-dasharray="${LS[k].dashArray}"`:''}/></svg>${t}</li>`).join('');
@@ -199,8 +195,7 @@ function mk(list, title){ return list.map(p => {
   return {p,lyr};
 });}
 const SETS = {
-  atlas: mk(D.atlas, p => p.name + (p.book.length ? ' (' + p.book.join(', ') + ')' : ' (no bishops in the lists)')),
-  sees: mk(D.provinces, p => p.name)
+  atlas: mk(D.atlas, p => p.name + (p.book.length ? ' (' + p.book.join(', ') + ')' : ' (no bishops in the lists)'))
 };
 let provShapes = SETS.atlas;
 function useSet(k){ provL.clearLayers(); pset=k; provShapes=SETS[k]; provShapes.forEach(o=>provL.addLayer(o.lyr)); shade(); raiseDots(); }
@@ -291,7 +286,6 @@ document.addEventListener('keydown',e=>{
 });
 const tog=(id,l)=>document.getElementById(id).addEventListener('change',e=>e.target.checked?l.addTo(map):map.removeLayer(l));
 document.getElementById('tAbs').addEventListener('change',e=>{e.target.checked?absL.addTo(map):map.removeLayer(absL); raiseDots();}); tog('tDio',dioLines);
-document.querySelectorAll('input[name=pset]').forEach(r=>r.addEventListener('change',e=>useSet(e.target.value)));
 useSet('atlas');
 document.getElementById('tProv').addEventListener('change',shade);
 dioLines.addTo(map);
@@ -299,7 +293,7 @@ dioLines.addTo(map);
 const nb = D.sees.reduce((a,s)=>a+s.bishops.length,0);
 document.getElementById('note').innerHTML =
  `<p>Bishops and lists: M. G. Guillén Pérez de Ploch, <a href="https://revistas.um.es/ayc/issue/view/5011">Hombres de fe, hombres políticos. El Concilio de Éfeso (431) y sus participantes</a> (Antigüedad y Cristianismo XVIII, 2001), whose tables mark each bishop against the lists in Schwartz's <i>Acta Conciliorum Oecumenicorum</i>. Sees placed with the <a href="https://pleiades.stoa.org">Pleiades</a> gazetteer.</p>
- <p>${nb} of 286 bishops are drawn; the rest sit at sees that could not be placed; they are listed under the legend and count in the totals. Province outlines, coastline, diocese lines and frontier are traced from <a href="https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg">The Roman Empire ca. 400 AD</a> by Cplakidas (Wikimedia Commons, CC BY-SA; so are these derived shapes), itself compiled from historical atlases, the Notitia Dignitatum and the Synecdemus. It was fitted to real coordinates through ${D.georef.n} of its city markers matched to Pleiades: a city's predicted position is typically ${D.georef.loo_median_km} km off (90% within ${D.georef.loo_p90_km} km). 89% of located sees fall inside the atlas province the book assigns them to; the misses sit near borders. The atlas shows one Pamphylia and two Macedonias where the book lists Pamphylia I–II and one Macedonia, so those share a shade. The other outline option gives each see the land nearest it, merged by the book's province. A dashed ring marks a see whose location is approximate or uncertain; hover it for the reason. Each location was cross-checked against a second gazetteer, the <a href="https://imperium.ahlfeldt.se">Digital Atlas of the Roman Empire</a>: ${D.sees.filter(s=>s.cert==='confirmed').length} of ${D.sees.length} drawn sees agree within 1 km (the two are not fully independent: both draw partly on the Barrington Atlas). Sixteen sees were placed or moved by hand, from excavation reports, other gazetteers (vici.org, the DAI gazetteer, Wikidata) and the wider literature, and island sees sit at their town rather than the island's centre. Signatures are not secret ballots: lists were copied, corrected and padded after the fact.</p>`;
+ <p>${nb} of 286 bishops are drawn; the rest sit at sees that could not be placed; they are listed under the legend and count in the totals. Province outlines, coastline and frontier are traced from <a href="https://commons.wikimedia.org/wiki/File:The_Roman_Empire_ca._400_AD.svg">The Roman Empire ca. 400 AD</a> by Cplakidas (Wikimedia Commons, CC BY-SA; so are these derived shapes), itself compiled from historical atlases, the Notitia Dignitatum and the Synecdemus. Diocese lines are drawn wherever provinces of different dioceses meet, using the Notitia's list of provinces in each diocese; the crossings at sea follow the same atlas. It was fitted to real coordinates through ${D.georef.n} of its city markers matched to Pleiades: a city's predicted position is typically ${D.georef.loo_median_km} km off (90% within ${D.georef.loo_p90_km} km). 89% of located sees fall inside the atlas province the book assigns them to; the misses sit near borders. The atlas shows one Pamphylia and two Macedonias where the book lists Pamphylia I–II and one Macedonia, so those share a shade. A dashed ring marks a see whose location is approximate or uncertain; hover it for the reason. Each location was cross-checked against a second gazetteer, the <a href="https://imperium.ahlfeldt.se">Digital Atlas of the Roman Empire</a>: ${D.sees.filter(s=>s.cert==='confirmed').length} of ${D.sees.length} drawn sees agree within 1 km (the two are not fully independent: both draw partly on the Barrington Atlas). Sixteen sees were placed or moved by hand, from excavation reports, other gazetteers (vici.org, the DAI gazetteer, Wikidata) and the wider literature, and island sees sit at their town rather than the island's centre. Signatures are not secret ballots: lists were copied, corrected and padded after the fact.</p>`;
 
 setStage((location.hash||'').slice(1) in STAGES ? location.hash.slice(1) : 'final');
 }
