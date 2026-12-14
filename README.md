@@ -33,11 +33,11 @@ End of July, 286 bishops:
 | File | What it is |
 |---|---|
 | `data/ephesus431_bishops.csv` | 286 bishops. Faction, see, province, end-of-July side, and a yes/no column for every surviving attendance and signature list. |
-| `data/ephesus431_sees.csv` | 804 sees (281 that sent a bishop, 523 that didn't). Coordinates, certainty rating and gazetteer IDs. |
+| `data/ephesus431_sees.csv` | 802 sees (281 that sent a bishop, 521 that didn't). Coordinates, certainty rating and gazetteer IDs. |
 | `data/provinces_c400_atlas.geojson` | 87 province outlines traced from a c. 400 AD atlas map, with end-of-July tallies. |
 | `data/DATA.md` | Column definitions, validation against the source's own totals, corrections, location-certainty rules. |
 
-A note on the GeoJSON tallies: Rome's legates (4), the Constantinople bishops (2) and the bishop of Iberia (1) sit in no province shape. The book lists one Macedonia where the atlas has two. Each Macedonian bishop and see is counted in the shape it lies in, or the nearest one. The one Macedonian see without a location is counted in Macedonia I, so Macedonia I has 2 bishops and 11 sees, and Macedonia II Salutaris has none and 3.
+A note on the GeoJSON tallies: Rome's legates (4) and the Constantinople bishops (2) sit in no province shape. The book lists one Macedonia where the atlas has two. Each Macedonian bishop and see is counted in the shape it lies in, or the nearest one. The one Macedonian see without a location is counted in Macedonia I, so Macedonia I has 2 bishops and 11 sees, and Macedonia II Salutaris has none and 3.
 
 ## How it was built
 
@@ -46,11 +46,11 @@ A note on the GeoJSON tallies: Rome's legates (4), the Constantinople bishops (2
 
    | Rating | Present sees |
    |---|---|
-   | confirmed | 204 |
+   | confirmed | 206 |
    | located | 42 |
-   | approximate | 9 |
-   | uncertain | 13 |
-   | unlocated | 13 |
+   | approximate | 5 |
+   | uncertain | 12 |
+   | unlocated | 16 |
 3. **Province outlines.** These were traced from Cplakidas's *The Roman Empire ca. 400 AD* (Wikimedia Commons). The map was fitted to real coordinates through 370 of its city markers. A typical city lands about 6 km off, and 90% land within 14 km. 89% of located sees fall in the province the book assigns them.
 
 ## Caveats

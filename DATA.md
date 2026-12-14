@@ -5,7 +5,7 @@ Two tables built from M. G. Guillén Pérez de Ploch, *Hombres de fe, hombres po
 ## Files
 
 - **ephesus431_bishops.csv**: 286 bishops, one row each.
-- **ephesus431_sees.csv**: 804 sees. 281 had a bishop in the lists. 523 are sees the book records in its geography chapter (ch. III) that sent no one.
+- **ephesus431_sees.csv**: 802 sees. 281 had a bishop in the lists. 521 are sees the book records in its geography chapter (ch. III) that sent no one.
 
 ## Faction (`faction`)
 
@@ -100,13 +100,13 @@ Every located see was cross-checked against a second gazetteer, the Digital Atla
 
 | Rating | Meaning | Sees with a bishop |
 |---|---|---|
-| confirmed | Pleiades and DARE agree within 1 km, or the site is excavated | 204 |
+| confirmed | Pleiades and DARE agree within 1 km, or the site is excavated | 206 |
 | located | They agree within 6 km, or only one gazetteer has the place | 42 |
-| approximate | Only a district, lagoon, island or rough position is known | 9 |
-| uncertain | The gazetteers disagree by more than 6 km, the literature says the site is unknown, or Pleiades marks the identification with "?" | 13 |
-| unlocated | No confident identification | 13 |
+| approximate | Only a district, lagoon, island or rough position is known | 5 |
+| uncertain | The gazetteers disagree by more than 6 km, the literature says the site is unknown, or Pleiades marks the identification with "?" | 12 |
+| unlocated | No confident identification, or no site to place | 16 |
 
-Seven sees that weren't in Pleiades were placed by hand. Two are at excavated sites: Tripolis on the Maeander, from the Pamukkale University excavations recorded on vici.org, and Komana Pontike, from the METU excavations recorded in Wikidata and Pleiades. Five are approximate or uncertain: Kasion (at Mount Casius), Maiuma of Gaza and Taua (from DARE), Paralos (at its lagoon), and Arcadiopolis (at Tire, a disputed identification).
+Seven sees that weren't in Pleiades were placed by hand. Two are at excavated sites: Tripolis on the Maeander, from the Pamukkale University excavations recorded on vici.org, and Komana Pontike, from the METU excavations recorded in Wikidata and Pleiades. Four are approximate or uncertain: Kasion (at Mount Casius), Maiuma of Gaza and Taua (from DARE), and Arcadiopolis (at Tire, a disputed identification). A fifth, Paralos, was drawn at its lagoon until the review of 14 Dec 2026 (below).
 
 The cross-check also caught four wrong points. Smyrna had been matched to Old Smyrna at Bayraklı instead of the Roman city. Paros, Rhodes and Tenedos had been placed at the centre of the island instead of the town.
 
@@ -124,14 +124,27 @@ A third round of research (13 Dec 2026) placed seven of the 20 sees Pleiades cou
 - **Lykostomion** (uncertain): at the northern exit of the Tempe gorge, probably Pyrgetos.
 - **Gratianopolis** (uncertain): possibly the Byzantine ruins near Gratini.
 
-The 13 sees still unlocated have no known site, or only a region (Himeria near Europos, Valentinianopolis in the upper Cayster valley), or rival candidates (Onouphis). The reason for each is in `location_note`. The map lists their bishops beside the legend.
+The 16 sees still unlocated have no known site, or only a region (Himeria near Europos, Valentinianopolis in the upper Cayster valley), or rival candidates (Onouphis). The reason for each is in `location_note`. The map lists their bishops beside the legend.
+
+Review of 14 Dec 2026. A dot now needs at least a proposed site for the town. Three dots that only marked a region were removed, and their bishops moved to the list beside the legend. They still count in every total.
+
+- **Iberia** (Jeremías): Iberia is a country, the Caucasian kingdom in modern Georgia, not a city. The dot sat at the centre of the region. He appears only in the 13 August letter from Cyril's supporters in Constantinople and the council's reply (A1, A2).
+- **Hephaestus** (Juan): the literature says the site is unknown, and the gazetteers' guesses lie 32 km apart.
+- **Paralos** (Atanasio): the town site is unknown. The dot sat on the lagoon the town was named after.
+
+Rome and Constantinople were rated "approximate" by mistake; both are now "confirmed". The three papal legates are drawn at Rome because Rome sent them, and their note now says so: the Italian sees of Arcadius and Projectus are not recorded. Two rows of `ephesus431_sees.csv` were bishops' names read as sees, "Jeremías" (Iberia) and "Hermógenes" (Cilicia II). Hermogenes was bishop of Rhosus, which is already listed. Both rows were removed.
+
+Open questions, kept as the book has them:
+
+- **Possible duplicates.** Perrebius of Lykostomion (book p. 141, under Macedonia) and Perrebius of Pharsalus (p. 142, Thessaly) have identical marks on every list. They may be one man, listed under two sees. Protimius of Conana (Pisidia) and Protimius of Comana (Pontus Polemoniacus) both appear only on the 22 June attendance and vote lists, and the two names differ by one letter. Acacius of Arca appears only on the 22 June attendance list, beside Acacius of nearby Melitene.
+- **Not at the council.** Acacius of Beroea, the aged bishop of Aleppo, is named only as someone the Orientals wrote to. Maximian of Constantinople was still a priest in summer 431: he was made bishop on 25 October, and the book lists him only in the deputation and post-council letters (D4–D9). Celestine of Rome did not travel and is counted through his legates, who are also counted. Philip, one of those legates, was a priest, not a bishop.
 
 ## Coordinates (`geo_status`)
 
-- **researched by hand** and **manual (literature)**: 16 sees placed or moved using other sources (see above).
+- **researched by hand** and **manual (literature)**: 15 sees placed or moved using other sources (see above).
 - **checked by eye**: present sees whose match was fuzzy, had several candidates, or used a manual alias. All were reviewed, and the wrong ones were corrected, pinned, or dropped. Examples: Magnesia → Magnesia ad Maeandrum, Pafos → Nea Paphos, Apolonia (Bithynia) → Apollonia ad Rhyndacum.
 - **auto (exact name, unique in province)**: one Pleiades match by name inside the province's area. Reliable but not reviewed one by one.
 - **auto fuzzy, confirmed by DARE**: sees that sent no one, with a loose name match that DARE confirms within 6 km (43). Loose matches that DARE doesn't confirm have been dropped.
-- **unlocated**: 13 present sees and 125 absent sees. Pleiades has no confident match for these.
+- **unlocated**: 16 present sees and 123 absent sees. Pleiades has no confident match for these.
 
 The province boxes in `provinces.py` are rough assumptions. They are used only to separate places that share a name, such as Heraclea, Laodicea or Apamea.
