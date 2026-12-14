@@ -61,7 +61,7 @@ LIST_LABELS = [
  ('ori_protest_to_cyril_jun21', '21 Jun: protest to Cyril'),
  ('cyr_present_jun22', "22 Jun: present at Cyril's session"),
  ('cyr_vote_cyril_letter_jun22', "22 Jun: voted for Cyril's letter"),
- ('cyr_signed_deposition_jun22', 'Signed deposition of Nestorius'),
+ ('cyr_signed_deposition_jun22', '22 Jun: signed the deposition of Nestorius'),
  ('ori_signed_deposition_of_cyril_jun26', "26 Jun: signed John's deposition of Cyril"),
  ('ori_excommunicated_jul17', '17 Jul: excommunicated by Cyrillians'),
  ('cyr_signed_jul22', "22 Jul: signed Cyril's 6th session"),
