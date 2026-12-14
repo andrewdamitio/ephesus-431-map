@@ -38,7 +38,7 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 #story p{margin:0 0 8px}
 #story ul{margin:0 0 8px;padding-left:18px}
 #story li{margin:0 0 4px}
-#desc{font-size:14px;margin:0 0 12px;padding:8px 10px;border-left:3px solid var(--line);color:var(--mute)}
+#desc{font-size:13px;margin:0 0 14px;padding:8px 10px;border-left:3px solid var(--line);color:var(--mute)}
 #desc strong{color:var(--ink)}
 .unp{margin:0 0 12px;font-size:14px;border:1px solid var(--line);border-radius:6px;padding:6px 10px}
 .unp summary{cursor:pointer;font-weight:600;min-height:28px;display:list-item}
@@ -53,6 +53,13 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 .legend li{display:flex;align-items:center;gap:8px}
 .legend i{width:14px;height:14px;border-radius:50%;flex:none}
 .legend b{margin-left:auto;font-variant-numeric:tabular-nums}
+.shk{margin:0 0 14px}
+.shk strong{font-size:14px}
+.steps{list-style:none;padding:0;margin:5px 0 3px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;font-size:12px;line-height:1.2;color:var(--mute);text-align:center}
+.steps i{display:block;height:14px;border-radius:3px;background:var(--land);position:relative;margin-bottom:3px;overflow:hidden}
+.steps i b{position:absolute;inset:0;opacity:.55}
+.steps em{display:block;font-style:normal;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+#sth{margin-top:4px}
 .ramp{height:12px;border-radius:3px;background:linear-gradient(90deg,var(--cyr),var(--mid),var(--joh));margin:4px 0 2px}
 .rl{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
 .tog{display:grid;gap:6px;margin:12px 0;font-size:15px}
@@ -92,18 +99,18 @@ aside{padding:16px 18px;border-left:1px solid var(--line);overflow:auto;max-heig
 <button data-s="jun26">26 Jun<br><small>John's council</small></button>
 <button data-s="final">End of July<br><small>final sides</small></button>
 </div>
+<div class="bar" id="bar" aria-hidden="true"></div>
+<ul class="legend" id="legend"></ul>
+<p id="desc"></p>
+<div class="shk"><strong>Provinces, by their bishops' side</strong>
+<ul class="steps" id="steps"></ul>
+<div class="rl"><span>Unshaded: no bishop from the province took a side that day</span></div></div>
 <h2 id="sth"></h2>
 <div id="story"></div>
 <p class="src" id="src"></p>
-<p id="desc"></p>
-<div class="bar" id="bar" aria-hidden="true"></div>
-<ul class="legend" id="legend"></ul>
 <details class="unp" id="unp"><summary id="unpS"></summary>
-<p>Their sees can't be located, so they have no dot on the map, but they count in the totals above.</p>
+<p>Their sees can't be located, so they have no dot on the map, but they count in the totals.</p>
 <ul id="unpL"></ul></details>
-<div><strong style="font-size:14px">Province shading: share of bishops with Cyril</strong>
-<div class="ramp"></div><div class="rl"><span>all Cyril</span><span>even</span><span>all John</span></div>
-<div class="rl"><span>Unshaded: no bishop from the province took a side that day</span></div></div>
 <div class="tog">
 <label><input type="checkbox" id="tAbs" checked> Sees that sent no one</label>
 <label><input type="checkbox" id="tProv" checked> Province shading</label>
@@ -136,26 +143,26 @@ const STAGES = {
  jun21:{title:'21 June: “Wait for John”',
         story:[`Emperor Theodosius II had called the bishops to Ephesus for Pentecost, 7 June 431, to settle a bitter quarrel. Nestorius, bishop of Constantinople, objected to calling Mary <i>Theotokos</i>, “God-bearer”: to him it blurred the line between Christ's divine and human natures. Cyril of Alexandria accused him in turn of splitting Christ into two persons.`,
           `Cyril arrived with about fifty Egyptian bishops and found a strong ally in Memnon, bishop of Ephesus, who controlled the city's churches and brought in the bishops of Asia. But John of Antioch and the bishops of Syria, Nestorius's natural allies, were still on the road, and Pope Celestine's legates had not come either. After two weeks Cyril announced that the council would open on 22 June. On the 21st, bishops already in the city signed a letter begging him to wait a few more days for John. The emperor's commissioner, Count Candidian, took their side.`],
-        desc:"<strong>On the map:</strong> red marks the bishops who signed the protest. Not all were Nestorius's allies: half of them went on to sign John's council, but 29 of the rest later signed with Cyril. Grey bishops have no recorded stance yet.",
+        desc:"Not every protester was Nestorius's ally: half went on to sign John's council, but 29 later signed with Cyril.",
         src:`Sources: the protest and Candidian's objections, in the Acts of the council; ${SOC}.`,
         lab:{john:'Signed the protest',none:'No recorded stance',nestorius:'Nestorius'}},
  jun22:{title:'22 June: Nestorius deposed in a day',
         story:[`Cyril opened the council anyway, in the Church of Mary at Ephesus. Candidian came in person, read out the emperor's instructions and demanded a delay; the bishops sent him away. Nestorius was summoned three times and refused to come until all the bishops had arrived.`,
           `The assembly read the Nicene Creed, declared Cyril's second letter to Nestorius in agreement with it and rejected Nestorius's reply. It heard extracts from his sermons and, before the day was out, deposed him. Crowds escorted the bishops home with torches. Candidian had the posted sentence torn down and reported to the emperor that the meeting was illegal.`],
-        desc:"<strong>On the map:</strong> blue marks bishops present or voting at Cyril's session. Red marks protesters who stayed away. Grey bishops arrived later or appear only in later lists.",
+        desc:"Grey bishops arrived later or appear only in later lists.",
         src:`Sources: minutes of the first session, in the Acts; <a href="${CYR}">Cyril's letters to Nestorius</a>.`,
         lab:{cyril:"At Cyril's session",john:'Protested, stayed away',none:'Not yet recorded',nestorius:'Nestorius (deposed)'}},
  jun26:{title:'26 June: John holds a council of his own',
         story:[`John of Antioch reached Ephesus on 26 June to find Nestorius already deposed. Within hours, with Candidian present, he gathered the Syrian bishops and the protesters at his lodgings. Why not simply join the council already sitting? They had three objections:`,
           `<ul><li><b>It was illegal.</b> Cyril had opened it against the emperor's order and his commissioner's protest, without the Syrian bishops or Rome's legates, so in their eyes it had no authority.</li><li><b>Cyril's theology.</b> His Twelve Anathemas, sent to Nestorius the year before, read to the Syrians like the old heresy of Apollinaris, which swallowed Christ's humanity into his divinity.</li><li><b>Memnon.</b> The bishop of Ephesus had shut the city's churches to them, and they accused his supporters of violence.</li></ul>`,
           `John's council deposed Cyril and Memnon and excommunicated everyone who had sided with them until they rejected the Twelve Anathemas. Ephesus now had two councils, each claiming to be the real one.`],
-        desc:"<strong>On the map:</strong> red marks the signatories of John's council. Ochre marks protesters who signed neither side; most of them later came over to Cyril. Blue bishops had been with Cyril since 22 June.",
+        desc:"Most of the protesters who signed neither side later came over to Cyril.",
         src:`Sources: the acts of John's council, preserved in the Acts; <a href="${CYR}">Cyril's Twelve Anathemas</a>.`,
         lab:{cyril:"With Cyril (22 Jun)",john:"Signed John's council",waver:'Protested, signed neither',none:'Not yet recorded',nestorius:'Nestorius'}},
  final:{title:'July: Rome backs Cyril and the sides set',
         story:[`The pope's legates, the bishops Arcadius and Projectus and the priest Philip, arrived around 10 July and endorsed the deposition of Nestorius. With Rome behind it, Cyril's council summoned John three times to answer for deposing Cyril. He refused, and on 17 July it excommunicated him and the bishops with him. Both councils kept appealing to the emperor.`,
           `The quarrel was settled outside Ephesus. In August an imperial official arrested Cyril, Memnon and Nestorius. That autumn Theodosius accepted Nestorius's deposition and sent him back to his monastery near Antioch, let Cyril go home to Alexandria, and dissolved the council. In 433 Cyril and John made peace: John accepted that Nestorius was deposed, and Cyril accepted a statement of faith drafted by the Syrians without insisting on his Twelve Anathemas.`],
-        desc:"<strong>On the map:</strong> blue bishops signed Cyril's acts; 14 of them appear only in Cyril's letters from outside the sessions, most from a group lobbying for him in Constantinople. Light-blue bishops had protested in June, then signed with Cyril. Red bishops stayed with John and were excommunicated on 17 July.",
+        desc:"14 of the bishops with Cyril appear only in his letters from outside the sessions, most from a group lobbying for him in Constantinople. John's bishops were excommunicated on 17 July.",
         src:`Sources: the Acts of the later sessions; ${SOC}; <a href="https://tertullian.org/fathers/evagrius_1_book1.htm">Evagrius, <i>Church History</i> 1</a>.`,
         lab:{cyril:'With Cyril',switched:'Protested, then joined Cyril',john:'With John',none:'No final record',nestorius:'Nestorius'}}
 };
@@ -206,14 +213,19 @@ function provTip(p, title){
   const rows = ORDER.filter(k=>c[k]).map(k=>`<div><span style="color:${C[k]}">&#9679;</span> ${esc(lab[k]||k)}: ${c[k]}</div>`).join('');
   return `<strong>${esc(title)}</strong><br><span style="color:#6b635a">${p.tally.n_bishops||0} bishops at Ephesus · ${p.tally.n_sees_known||0} sees known</span>${rows}`;
 }
+// five steps rather than a smooth gradient: most provinces sent only a handful of bishops
+const STEPS = [['All Cyril',0],['Mostly Cyril',.25],['Split',.5],['Mostly John',.75],['All John',1]];
+const stepOf = t => t===0 ? 0 : t===1 ? 4 : t<0.4 ? 1 : t>0.6 ? 3 : 2;
 function shade(){
-  const on=document.getElementById('tProv').checked;
+  const on=document.getElementById('tProv').checked, n=[0,0,0,0,0];
   provShapes.forEach(({p,lyr})=>{
     const c = counts(p,stage);
     const cy = (c.cyril||0)+(c.switched||0), jo = (c.john||0)+(c.waver||0);
-    const tot = cy+jo;
-    lyr.setStyle(tot && on ? {fillColor:ramp(jo/tot),fillOpacity:.55} : {fillOpacity:0});
+    const tot = cy+jo, k = tot ? stepOf(jo/tot) : -1;
+    if(k>=0) n[k]++;
+    lyr.setStyle(tot && on ? {fillColor:ramp(STEPS[k][1]),fillOpacity:.55} : {fillOpacity:0});
   });
+  document.getElementById('steps').innerHTML = STEPS.map(([lab,t],k)=>`<li><i><b style="background:${ramp(t)}"></b></i>${lab}<em>${n[k]}</em></li>`).join('');
 }
 
 const absL = L.layerGroup(D.absent.map(a => L.circleMarker([a.lat,a.lon],{renderer:R,radius:2.6,weight:1,color:dark?'#a89f93':'#7d7368',fill:false,opacity:.8})
