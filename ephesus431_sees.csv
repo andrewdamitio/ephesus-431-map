@@ -23,7 +23,7 @@ Efeso,Asia,D. Asia,Constantinopla,yes,1,37.94016,27.3424,confirmed,Pleiades and 
 Elea,Asia,D. Asia,Constantinopla,yes,1,38.94164,27.05526,located,Pleiades and DARE agree within 1 km,Pleiades 550523,1.2,550523,Elaea,"auto (exact name, unique in province)",exact-key
 Eritrea,Asia,D. Asia,Constantinopla,yes,1,38.38278,26.48083,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550535,0.2,550535,Erythrai,checked by eye,fuzzy-0.91
 Esmirna,Asia,D. Asia,Constantinopla,yes,1,38.4172,27.14139,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550893,0.3,550893,Smyrna/Eurydikeia,checked by eye,pinned-after-crosscheck
-Evaza,Asia,D. Asia,Constantinopla,yes,1,,,unlocated,Euaza: Pleiades lists it but the site is unknown,,,,,unlocated,none
+Evaza,Asia,D. Asia,Constantinopla,yes,1,,,unlocated,Euaza: proposals range from the Cayster valley near Ephesus to near Colophon; site unknown,,,,,unlocated,none
 Focea,Asia,D. Asia,Constantinopla,yes,1,38.6703,26.75656,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550823,0.4,550823,Phocaea,"auto (exact name, unique in province)",exact-key
 Frigia,Asia,D. Asia,Constantinopla,no,0,38.68296,27.55615,located,Pleiades only (no DARE entry to compare),Pleiades 550827,,550827,Phrygios (river),"auto (exact name, several candidates)",exact-key
 Frigia Pacatiana,Asia,D. Asia,Constantinopla,no,0,37.5,27.5,approximate,Only a rough location is known,Pleiades 1001908,,1001908,Phrygia Pakatiane,"auto (exact name, unique in province)",exact-key
@@ -42,7 +42,7 @@ Metrópolis,Asia,D. Asia,Constantinopla,no,0,38.12483,27.32455,located,Pleiades 
 Mirina,Asia,D. Asia,Constantinopla,yes,1,38.84698,26.9802,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550756,0.9,550756,Myrina/Sebastopolis,checked by eye,exact-key
 Monaule,Asia,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Nisa,Asia,D. Asia,Constantinopla,yes,1,37.9034,28.145,confirmed,Pleiades and DARE agree within 1 km,Pleiades 599832,0.0,599832,Nysa/Athymbra,checked by eye,exact-key
-Palaiópolis,Asia,D. Asia,Constantinopla,yes,1,,,unlocated,no confident identification found,,,,,unlocated,rejected-on-review
+Palaiópolis,Asia,D. Asia,Constantinopla,yes,1,38.085,28.208,approximate,Palaeopolis in Asia: ruins placed near Beydağ (İzmir),"Wikipedia, Palaeopolis (Lydia)",,,,manual (literature),manual
 Pamfilia,Asia,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Pamfilia I,Asia,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Pamfilia fl,Asia,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
@@ -50,13 +50,13 @@ Pergamo,Asia,D. Asia,Constantinopla,yes,1,39.1325,27.18417,confirmed,Pleiades an
 Pisidia,Asia,D. Asia,Constantinopla,no,0,37.08085,30.1672,located,Pleiades and DARE agree within 2 km,Pleiades 638872,1.6,638872,Isinda (Pisidian),"auto fuzzy, confirmed by DARE",fuzzy-0.86
 Pitaña,Asia,D. Asia,Constantinopla,no,0,38.9283,26.93745,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550833,0.7,550833,Pitane,"auto (exact name, unique in province)",exact-key
 Priene,Asia,D. Asia,Constantinopla,yes,1,37.66078,27.29658,confirmed,Pleiades and DARE agree within 1 km,Pleiades 599905,0.2,599905,Priene/‘Lince’?,"auto (exact name, unique in province)",exact-key
-Siae,Asia,D. Asia,Constantinopla,yes,1,,,unlocated,Siai: site unknown (Pleiades unlocated),,,,,unlocated,rejected-on-review
+Siae,Asia,D. Asia,Constantinopla,yes,1,,,unlocated,"Siai (Sion), a suffragan of Ephesus: site unknown",,,,,unlocated,rejected-on-review
 Temnos,Asia,D. Asia,Constantinopla,no,0,38.67663,27.17263,located,Pleiades and DARE agree within 2 km,Pleiades 550908,2.2,550908,Temnos,"auto (exact name, several candidates)",exact-key
 Teo,Asia,D. Asia,Constantinopla,yes,1,38.17726,26.78501,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550913,0.0,550913,Teos,checked by eye,fuzzy-0.86
 Teodosiópolis,Asia,D. Asia,Constantinopla,yes,1,39.2405,26.96233,confirmed,Pleiades and DARE agree within 1 km,Pleiades 550814,0.0,550814,Perperene/Theodosiopolis,"auto (exact name, unique in province)",exact-key
 Teodosiópolis o Nova aula,Asia,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Tralles,Asia,D. Asia,Constantinopla,yes,1,37.85984,27.8346,confirmed,Pleiades and DARE agree within 1 km,Pleiades 599987,0.1,599987,Tralles/Dia/Seleuceia ad Maeandrum/Kaisareia,"auto (exact name, unique in province)",exact-key
-Valentinianópolis,Asia,D. Asia,Constantinopla,yes,1,,,unlocated,Auliou Kome/Valentinianopolis: site unknown,,,,,unlocated,none
+Valentinianópolis,Asia,D. Asia,Constantinopla,yes,1,,,unlocated,"Auliou Kome/Valentinianopolis: the Barrington Atlas puts it in the upper Cayster valley, but no site is known",,,,,unlocated,none
 Afrodisia,Caria,D. Asia,Constantinopla,yes,1,37.7085,28.72382,confirmed,Pleiades and DARE agree within 1 km,Pleiades 638753,0.1,638753,Aphrodisias,checked by eye,alias+exact-key
 Alabanda,Caria,D. Asia,Constantinopla,no,0,37.59699,27.98297,confirmed,Pleiades and DARE agree within 1 km,Pleiades 599479,0.5,599479,Alabanda/Antiocheia Chrysaoron,"auto (exact name, unique in province)",exact-key
 Alinda,Caria,D. Asia,Constantinopla,yes,1,37.55863,27.82643,confirmed,Pleiades and DARE agree within 1 km,Pleiades 599480,0.1,599480,Alinda/Alexandria ad Latmum,"auto (exact name, unique in province)",exact-key
@@ -114,7 +114,7 @@ Teodosiópolis,Frigia Pacatiana,D. Asia,Constantinopla,no,0,,,unlocated,no confi
 Tiberiópolis,Frigia Pacatiana,D. Asia,Constantinopla,no,0,37.90423,31.9234,confirmed,Pleiades and DARE agree within 1 km,Pleiades 639038,0.1,639038,Pappa/Tiberiopolis,"auto (exact name, unique in province)",exact-key
 Trajanópolis,Frigia Pacatiana,D. Asia,Constantinopla,no,0,38.68645,29.54695,confirmed,Pleiades and DARE agree within 1 km,Pleiades 609559,0.1,609559,Traianoupolis,"auto fuzzy, confirmed by DARE",fuzzy-0.90
 Trapezópolis,Frigia Pacatiana,D. Asia,Constantinopla,yes,1,37.85444,28.92912,confirmed,Pleiades and DARE agree within 1 km,Pleiades 639149,0.3,639149,Trapezopolis,"auto (exact name, unique in province)",exact-key
-Valencia,Frigia Pacatiana,D. Asia,Constantinopla,yes,1,,,unlocated,Oualentia: site unknown,,,,,unlocated,none
+Valencia,Frigia Pacatiana,D. Asia,Constantinopla,yes,1,37.5963,29.9341,uncertain,"Ramsay put Valentia at Yarışlı, ancient Takina, which Valens honoured with the name; not confirmed since","Ramsay, Cities and Bishoprics of Phrygia I (1895) 297; Pleiades 639126 (Takina)",,,,manual (literature),manual
 Amadassa,Frigia Salutaria,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Augustópolis,Frigia Salutaria,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Aurocra,Frigia Salutaria,D. Asia,Constantinopla,no,0,38.532,31.19882,confirmed,Pleiades and DARE agree within 1 km,Pleiades 609332,0.0,609332,Aurokra,"auto (exact name, unique in province)",exact-key
@@ -259,7 +259,7 @@ Isinda,Pamfilia II,D. Asia,Constantinopla,yes,1,37.08085,30.1672,located,Pleiade
 Lisinia,Pamfilia II,D. Asia,Constantinopla,no,0,37.71569,30.09079,confirmed,Pleiades and DARE agree within 1 km,Pleiades 638973,0.0,638973,Lysinoe,"auto (exact name, unique in province)",exact-key
 Magidos,Pamfilia II,D. Asia,Constantinopla,no,0,36.8488,30.79996,confirmed,Pleiades and DARE agree within 1 km,Pleiades 638980,0.7,638980,Magydos,"auto (exact name, unique in province)",exact-key
 Maximianópolis,Pamfilia II,D. Asia,Constantinopla,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
-Orimna,Pamfilia II,D. Asia,Constantinopla,yes,1,,,unlocated,no confident identification found,,,,,unlocated,none
+Orimna,Pamfilia II,D. Asia,Constantinopla,yes,1,37.105,31.555,confirmed,"Orymna/Erymna: the ruins at Ormana, identified by the surviving name and an inscription","Princeton Encyclopedia of Classical Sites, s.v. Erymna",,,,manual (literature),manual
 Palaiópolis,Pamfilia II,D. Asia,Constantinopla,yes,1,37.50534,30.1194,uncertain,Pleiades marks the identification (Kormasa?) as uncertain,Pleiades 638936,0.0,638936,Kormasa?,"auto (exact name, unique in province)",exact-key
 Panemoticos,Pamfilia II,D. Asia,Constantinopla,yes,1,37.26435,30.50071,confirmed,Pleiades and DARE agree within 1 km,Pleiades 639036,0.0,639036,Panemoteichos,"auto (exact name, unique in province)",exact-key
 Pednelissos,Pamfilia II,D. Asia,Constantinopla,no,0,37.21357,30.93508,confirmed,Pleiades and DARE agree within 1 km,Pleiades 639046,0.1,639046,Pednelissos,"auto (exact name, unique in province)",exact-key
@@ -401,7 +401,7 @@ Odessos,Misia,D. Tracia,Constantinopla,no,0,43.20616,27.91347,confirmed,Pleiades
 Sexantaprista,Misia,D. Tracia,Constantinopla,no,0,43.8465,25.94536,confirmed,Pleiades and DARE agree within 1 km,Pleiades 216982,0.0,216982,Sexaginta Prista,"auto fuzzy, confirmed by DARE",fuzzy-0.89
 Valeriano,Misia,D. Tracia,Constantinopla,no,0,43.66048,24.29641,located,Pleiades and DARE agree within 4 km,Pleiades 217038,3.9,217038,Valeriana,"auto (exact name, unique in province)",exact-key
 Ainos,Rodope,D. Tracia,Constantinopla,no,0,40.7249,26.08573,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501337,0.4,501337,Ainos,"auto (exact name, unique in province)",exact-key
-Gracianópolis,Rodope,D. Tracia,Constantinopla,yes,1,,,unlocated,no confident identification found,,,,,unlocated,none
+Gracianópolis,Rodope,D. Tracia,Constantinopla,yes,1,41.1477,25.5247,uncertain,"Gratianopolis: possibly the Byzantine ruins near Gratini, north of Komotini","Wikipedia, Gratini",,,,manual (literature),manual
 Maronea,Rodope,D. Tracia,Constantinopla,yes,1,40.87375,25.51143,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501507,0.0,501507,Maroneia,checked by eye,alias+exact-key
 Maximianópolis,Rodope,D. Tracia,Constantinopla,yes,1,41.12843,25.32542,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501574,0.0,501574,*Porsulae/Maximianopolis,"auto (exact name, unique in province)",exact-key
 Topiros,Rodope,D. Tracia,Constantinopla,yes,1,41.07956,24.77311,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501645,0.0,501645,Topeiros (Paradeisos),"auto (exact name, unique in province)",exact-key
@@ -426,7 +426,7 @@ Letópolis,Arcadia,D. Egipto,Alejandría,no,0,30.12235,31.13398,confirmed,Pleiad
 Memfis,Arcadia,D. Egipto,Alejandría,no,0,29.84949,31.25506,confirmed,Pleiades and DARE agree within 1 km,Pleiades 736963,0.1,736963,Memphis,"auto (exact name, unique in province)",exact-key
 Nilópolis,Arcadia,D. Egipto,Alejandría,yes,1,29.5291,30.8214,confirmed,Pleiades and DARE agree within 1 km,Pleiades 736973,0.7,736973,Neiloupolis,checked by eye,fuzzy-0.86
 Oxirinco,Arcadia,D. Egipto,Alejandría,yes,1,28.54257,30.65172,confirmed,Pleiades and DARE agree within 1 km,Pleiades 736983,0.0,736983,Oxyrhynchus/Pemje,checked by eye,alias+exact-key
-Afnaeon,Augustámnica,D. Egipto,Alejandría,yes,1,,,unlocated,Aphnaion: site unknown,,,,,unlocated,rejected-on-review
+Afnaeon,Augustámnica,D. Egipto,Alejandría,yes,1,30.865,32.17,uncertain,"Aphnaion: probably Daphnae, at Tell Defenneh; the Annuario Pontificio marks this with a query","Annuario Pontificio, titular see of Aphnaeum",,,,manual (literature),manual
 Aquea,Augustámnica,D. Egipto,Alejandría,yes,1,,,unlocated,no confident identification found,,,,,unlocated,none
 Arabia,Augustámnica,D. Egipto,Alejandría,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Atribis,Augustámnica,D. Egipto,Alejandría,yes,1,30.4707,31.18425,confirmed,Pleiades and DARE agree within 1 km,Pleiades 727078,0.4,727078,Athribis (Lower Egypt),"auto (exact name, unique in province)",exact-key
@@ -463,7 +463,7 @@ Butos,Egipto,D. Egipto,Alejandría,yes,1,31.19574,30.74315,confirmed,Pleiades an
 Cabasa,Egipto,D. Egipto,Alejandría,yes,1,31.09057,30.74459,located,Pleiades and DARE agree within 4 km,Pleiades 727133,3.7,727133,Kabasa,"auto (exact name, unique in province)",exact-key
 Cinópolis,Egipto,D. Egipto,Alejandría,no,0,30.89604,31.23445,located,Pleiades and DARE agree within 2 km,Pleiades 727144,1.7,727144,Kynopolis,"auto (exact name, unique in province)",exact-key
 Cleopatris,Egipto,D. Egipto,Alejandría,yes,1,,,unlocated,Kleopatris (Delta): site unknown,,,,,unlocated,alias+none
-Copritis,Egipto,D. Egipto,Alejandría,yes,1,,,unlocated,no confident identification found,,,,,unlocated,none
+Copritis,Egipto,D. Egipto,Alejandría,yes,1,,,unlocated,Coprithis: known only from church lists; site unknown,,,,,unlocated,none
 Fragonis,Egipto,D. Egipto,Alejandría,yes,1,31.24794,30.93452,confirmed,Pleiades and DARE agree within 1 km,Pleiades 727201,0.9,727201,Phragonis,"auto (exact name, unique in province)",exact-key
 Helearquia,Egipto,D. Egipto,Alejandría,yes,1,,,unlocated,Helearchia: site unknown,,,,,unlocated,none
 Hermópolis,Egipto,D. Egipto,Alejandría,no,0,31.0378,31.37941,uncertain,Pleiades and DARE place it 10 km apart,Pleiades 727122,9.9,727122,Hermopolis,"auto (exact name, unique in province)",alias+exact-key
@@ -472,7 +472,7 @@ Menelaites,Egipto,D. Egipto,Alejandría,no,0,31.13965,30.19203,uncertain,Pleiade
 Metelis,Egipto,D. Egipto,Alejandría,yes,1,31.12039,30.37541,uncertain,Pleiades and DARE place it 11 km apart,Pleiades 727163,11.3,727163,Metelis,"auto (exact name, unique in province)",exact-key
 Naucratis,Egipto,D. Egipto,Alejandría,no,0,30.90051,30.59193,confirmed,Pleiades and DARE agree within 1 km,Pleiades 727169,0.4,727169,Naucratis,"auto (exact name, unique in province)",exact-key
 Nicium,Egipto,D. Egipto,Alejandría,no,0,30.41153,30.85102,confirmed,Pleiades and DARE agree within 1 km,Pleiades 727174,0.1,727174,Nikiou,"auto fuzzy, confirmed by DARE",fuzzy-0.86
-Onufis,Egipto,D. Egipto,Alejandría,yes,1,,,unlocated,Onouphis: two candidate sites ~45 km apart,,,,,unlocated,alias+none
+Onufis,Egipto,D. Egipto,Alejandría,yes,1,,,unlocated,"Onouphis: two towns of the name, at Menouf and Mahallat Menouf (~45 km apart); unclear which",,,,,unlocated,alias+none
 Paralos,Egipto,D. Egipto,Alejandría,yes,1,31.47815,30.86148,approximate,Placed at the lagoon (Lake Burullus) the town took its name from; town site unknown,Pleiades 727187 (Paralios Limne),,,,researched by hand (see location_source),manual-research
 Phthhenotes,Egipto,D. Egipto,Alejandría,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Sais,Egipto,D. Egipto,Alejandría,yes,1,30.96715,30.77437,confirmed,Pleiades and DARE agree within 1 km,Pleiades 727217,0.5,727217,Sais,"auto (exact name, unique in province)",exact-key
@@ -493,7 +493,7 @@ Barca,Libia Pentápolis,D. Egipto,Alejandría,yes,1,32.49965,20.87174,located,Pl
 Berenice,Libia Pentápolis,D. Egipto,Alejandría,no,0,32.12452,20.06425,confirmed,Pleiades and DARE agree within 1 km,Pleiades 373757,0.0,373757,Berenice,"auto (exact name, unique in province)",exact-key
 Boreion,Libia Pentápolis,D. Egipto,Alejandría,no,0,31.95,19.95,located,Pleiades only (no DARE entry to compare),Pleiades 373760,,373760,Boreion (promontory),"auto (exact name, unique in province)",exact-key
 Cirene,Libia Pentápolis,D. Egipto,Alejandría,no,0,32.82003,21.85654,confirmed,Pleiades and DARE agree within 1 km,Pleiades 373778,0.1,373778,Cyrene,"auto (exact name, unique in province)",alias+exact-key
-Distis,Libia Pentápolis,D. Egipto,Alejandría,yes,1,,,unlocated,Disthis: site unknown,,,,,unlocated,none
+Distis,Libia Pentápolis,D. Egipto,Alejandría,yes,1,,,unlocated,Dystis: site unknown; even its region is disputed,,,,,unlocated,none
 Eritron,Libia Pentápolis,D. Egipto,Alejandría,no,0,32.87316,22.27761,confirmed,Pleiades and DARE agree within 1 km,Pleiades 373785,0.0,373785,Erythron,"auto (exact name, unique in province)",exact-key
 Limnias,Libia Pentápolis,D. Egipto,Alejandría,no,0,32.77983,22.15578,uncertain,Pleiades marks the identification (Limnias?) as uncertain,Pleiades 373844,0.9,373844,Limnias?,"auto (exact name, unique in province)",exact-key
 Olbia,Libia Pentápolis,D. Egipto,Alejandría,yes,1,32.62853,21.39505,confirmed,Pleiades and DARE agree within 1 km,Pleiades 373864,0.4,373864,Neapolis Theodorias,"auto (exact name, unique in province)",exact-key
@@ -646,7 +646,7 @@ Carras,Osroena,D. Oriente,Antioquía,no,0,36.86359,39.03075,confirmed,Pleiades a
 Circesion,Osroena,D. Oriente,Antioquía,no,0,35.15661,40.43004,confirmed,Pleiades and DARE agree within 1 km,Pleiades 893974,0.0,893974,Circesium/Qarquza/Habora/Phaliga?,"auto (exact name, unique in province)",exact-key
 Constan tina,Osroena,D. Oriente,Antioquía,no,0,37.2323,39.76238,confirmed,Pleiades and DARE agree within 1 km,Pleiades 874324,0.7,874324,Antiochia Arabis/Antoninopolis/Tella/Constantia/Maximianopolis,"auto fuzzy, confirmed by DARE",fuzzy-0.90
 Edesa,Osroena,D. Oriente,Antioquía,yes,1,37.14863,38.7867,confirmed,Pleiades and DARE agree within 1 km,Pleiades 658457,0.0,658457,Edessa/Antiochia ad Callirhoem,checked by eye,alias+exact-key
-Himeria,Osroena,D. Oriente,Antioquía,yes,1,,,unlocated,no confident identification found,,,,,unlocated,none
+Himeria,Osroena,D. Oriente,Antioquía,yes,1,,,unlocated,Himeria: never found; thought to lie near the Euphrates by Europos (Jerablus),,,,,unlocated,none
 Macedón,Osroena,D. Oriente,Antioquía,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Marcópolis,Osroena,D. Oriente,Antioquía,yes,1,36.97638,38.42437,confirmed,Pleiades and DARE agree within 1 km,Pleiades 658405,0.0,658405,Batnae/Markopolis,"auto (exact name, unique in province)",exact-key
 Nueva Valencia,Osroena,D. Oriente,Antioquía,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
@@ -687,7 +687,7 @@ Maiuma,Palestina I,Palestina,Jerusalén,yes,1,31.5232,34.43391,approximate,"Assu
 Menois,Palestina I,Palestina,Jerusalén,no,0,31.33452,34.39925,confirmed,Pleiades and DARE agree within 1 km,Pleiades 687964,0.0,687964,Maon/Menoeis/Castrum Moenoenum,"auto fuzzy, confirmed by DARE",fuzzy-0.86
 Neápolis,Palestina I,Palestina,Jerusalén,no,0,32.21868,35.26291,confirmed,Pleiades and DARE agree within 1 km,Pleiades 678301,0.2,678301,Neapolis,"auto (exact name, several candidates)",exact-key
 Nicópolis,Palestina I,Palestina,Jerusalén,no,0,31.8393,34.98941,confirmed,Pleiades and DARE agree within 1 km,Pleiades 687891,0.0,687891,Emmaus/Nicopolis,"auto (exact name, unique in province)",alias+exact-key
-Parembole,Palestina I,Palestina,Jerusalén,yes,1,,,unlocated,Bishop of the Saracen encampments: a nomadic see with no fixed site,,,,,unlocated,alias+none
+Parembole,Palestina I,Palestina,Jerusalén,yes,1,31.7922,35.3361,approximate,Nomadic see: the Saracen camps pitched around the Laura of Euthymius in the Judaean desert; drawn at the monastery,"Cyril of Scythopolis, Life of Euthymius",,,,manual (literature),manual
 Petra,Palestina I,Palestina,Jerusalén,no,0,30.34504,35.38268,uncertain,Pleiades and DARE place it 6 km apart,Pleiades 697725,6.4,697725,Petra,"auto (exact name, unique in province)",exact-key
 Rafia,Palestina I,Palestina,Jerusalén,yes,1,31.29069,34.2425,located,Pleiades and DARE agree within 2 km,Pleiades 688015,1.8,688015,Raphia,"auto (exact name, unique in province)",exact-key
 Sebaste,Palestina I,Palestina,Jerusalén,no,0,32.27645,35.19008,confirmed,Pleiades and DARE agree within 1 km,Pleiades 678370,0.1,678370,Samaria/Sebaste,"auto (exact name, unique in province)",exact-key
@@ -784,7 +784,7 @@ Estobi,Macedonia,Ilírico,Vicariato de Tesalónica,no,0,41.55233,21.9744,confirm
 Filipos,Macedonia,Ilírico,Vicariato de Tesalónica,yes,1,41.01265,24.28464,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501482,0.1,501482,Krenides/Philippi/Col. Augusta Iulia Philippensis,checked by eye,alias+exact-key
 Heraclea Lacou,Macedonia,Ilírico,Vicariato de Tesalónica,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Lemnos,Macedonia,Ilírico,Vicariato de Tesalónica,no,0,39.90502,25.22909,approximate,Placed at the centre of the island; the see-town is not pinned,Pleiades 550693,,550693,Lemnos (island),"auto (exact name, unique in province)",exact-key
-Licostomio,Macedonia,Ilírico,Vicariato de Tesalónica,yes,1,,,unlocated,"Lykostomion: in the Tempe gorge, exact site unknown",,,,,unlocated,alias+none
+Licostomio,Macedonia,Ilírico,Vicariato de Tesalónica,yes,1,39.918,22.596,uncertain,"Lykostomion: at the northern exit of the Tempe gorge, probably at Pyrgetos",Propylaeum (Heidelberg) study of Lykostomion,,,,manual (literature),manual
 Particópolis,Macedonia,Ilírico,Vicariato de Tesalónica,no,0,41.56112,23.27785,confirmed,Pleiades and DARE agree within 1 km,Pleiades 491683,0.5,491683,Paroikopolis/Parthikopolis,"auto (exact name, unique in province)",exact-key
 Serrhai,Macedonia,Ilírico,Vicariato de Tesalónica,no,0,41.08798,23.54245,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501616,0.7,501616,Sirra,"auto (exact name, unique in province)",exact-key
 Tasos,Macedonia,Ilírico,Vicariato de Tesalónica,no,0,40.78201,24.71754,confirmed,Pleiades and DARE agree within 1 km,Pleiades 501634,0.0,501634,Thasos (settlement),"auto (exact name, several candidates)",exact-key+island-town
@@ -792,7 +792,7 @@ Tesalónica,Macedonia,Ilírico,Vicariato de Tesalónica,no,0,40.62834,22.95289,c
 Escodra,Praevalis,Ilírico,Vicariato de Tesalónica,yes,1,42.06023,19.51288,located,Pleiades and DARE agree within 2 km,Pleiades 481986,2.2,481986,Scodra,checked by eye,alias+exact-key
 Lichnos Antiguo,Praevalis,Ilírico,Vicariato de Tesalónica,no,0,,,unlocated,no confident identification found,,,,,unlocated,none
 Lisos,Praevalis,Ilírico,Vicariato de Tesalónica,no,0,41.78294,19.64392,confirmed,Pleiades and DARE agree within 1 km,Pleiades 481896,0.6,481896,Lissus,"auto (exact name, unique in province)",exact-key
-Cesarea,Tesalia,Ilírico,Vicariato de Tesalónica,yes,1,,,unlocated,no confident identification found,,,,,unlocated,alias+none
+Cesarea,Tesalia,Ilírico,Vicariato de Tesalónica,yes,1,,,unlocated,Caesarea in Thessaly: the ancient town has not been identified,,,,,unlocated,alias+none
 Demetrias,Tesalia,Ilírico,Vicariato de Tesalónica,yes,1,39.34348,22.92403,located,Pleiades and DARE agree within 1 km,Pleiades 540730,1.2,540730,Demetrias (Magnesian),checked by eye,exact-key
 Equinos,Tesalia,Ilírico,Vicariato de Tesalónica,yes,1,38.89341,22.72392,confirmed,Pleiades and DARE agree within 1 km,Pleiades 540749,0.3,540749,Echinos,checked by eye,exact-key
 Escopelo,Tesalia,Ilírico,Vicariato de Tesalónica,no,0,39.119096,23.719616,confirmed,Pleiades and DARE agree within 1 km,DARE (Skopelos town),0.0,541024,Peparethus,"auto fuzzy, confirmed by DARE",fuzzy-0.92+island-town

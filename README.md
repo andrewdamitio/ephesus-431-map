@@ -46,18 +46,18 @@ A note on the GeoJSON tallies: Rome's legates (4), the Constantinople bishops (2
 
    | Rating | Present sees |
    |---|---|
-   | confirmed | 203 |
+   | confirmed | 204 |
    | located | 42 |
-   | approximate | 7 |
-   | uncertain | 9 |
-   | unlocated | 20 |
+   | approximate | 9 |
+   | uncertain | 13 |
+   | unlocated | 13 |
 3. **Province outlines.** These were traced from Cplakidas's *The Roman Empire ca. 400 AD* (Wikimedia Commons). The map was fitted to real coordinates through 370 of its city markers. A typical city lands about 6 km off, and 90% land within 14 km. 89% of located sees fall in the province the book assigns them.
 
 ## Caveats
 
 - **Not ballots.** Signature lists are not secret ballots. They were copied, corrected and padded after the fact.
 - **Editorial boundary.** One boundary is an editorial cut, not an ancient one: Thebais is cut at 28°E, because the atlas leaves the Sahara open.
-- **Unlocated sees.** 20 sees that sent a bishop couldn't be placed. Their bishops count in the totals but aren't drawn.
+- **Unlocated sees.** 13 sees that sent a bishop couldn't be placed. Their bishops count in the totals and are listed beside the map's legend, but aren't drawn.
 
 ## Credits and licences
 

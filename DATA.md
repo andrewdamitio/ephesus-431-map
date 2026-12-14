@@ -90,11 +90,11 @@ Every located see was cross-checked against a second gazetteer, the Digital Atla
 
 | Rating | Meaning | Sees with a bishop |
 |---|---|---|
-| confirmed | Pleiades and DARE agree within 1 km, or the site is excavated | 203 |
+| confirmed | Pleiades and DARE agree within 1 km, or the site is excavated | 204 |
 | located | They agree within 6 km, or only one gazetteer has the place | 42 |
-| approximate | Only a district, lagoon, island or rough position is known | 7 |
-| uncertain | The gazetteers disagree by more than 6 km, the literature says the site is unknown, or Pleiades marks the identification with "?" | 9 |
-| unlocated | No confident identification | 20 |
+| approximate | Only a district, lagoon, island or rough position is known | 9 |
+| uncertain | The gazetteers disagree by more than 6 km, the literature says the site is unknown, or Pleiades marks the identification with "?" | 13 |
+| unlocated | No confident identification | 13 |
 
 Seven sees that weren't in Pleiades were placed by hand. Two are at excavated sites: Tripolis on the Maeander, from the Pamukkale University excavations recorded on vici.org, and Komana Pontike, from the METU excavations recorded in Wikidata and Pleiades. Five are approximate or uncertain: Kasion (at Mount Casius), Maiuma of Gaza and Taua (from DARE), Paralos (at its lagoon), and Arcadiopolis (at Tire, a disputed identification).
 
@@ -104,14 +104,24 @@ A second round of research moved two more sees onto excavated sites. Saittai mov
 
 For the sees that sent no one, island sees now sit at their town (Kos, Aegina, Skyros, Skopelos, Naxos, Samos, Thasos, Tenedos), not at the island's centre. Euboea and Lemnos stay at the island centre, marked approximate. Loose name matches are kept only where DARE confirms them within 6 km. That kept 43 and dropped 9.
 
-The 20 sees still unlocated mostly have no known site at all. Pleiades lists them as unlocated, or as a district only. One is Parembole, the see of the Saracen encampments, which was nomadic. The reason for each is in `location_note`.
+A third round of research (13 Dec 2026) placed seven of the 20 sees Pleiades couldn't locate, using identifications from the wider literature. The source for each is in `location_source`.
+
+- **Orymna** (confirmed): the ruins at Ormana, identified by the surviving name and an inscription.
+- **Palaiopolis** in Asia (approximate): near Beydağ.
+- **Parembole** (approximate): the nomadic see of the Saracen encampments, drawn at the Laura of Euthymius, where the camps were pitched.
+- **Valentia** (uncertain): Ramsay's identification with Takina at Yarışlı.
+- **Aphnaion** (uncertain): probably Daphnae, at Tell Defenneh.
+- **Lykostomion** (uncertain): at the northern exit of the Tempe gorge, probably Pyrgetos.
+- **Gratianopolis** (uncertain): possibly the Byzantine ruins near Gratini.
+
+The 13 sees still unlocated have no known site, or only a region (Himeria near Europos, Valentinianopolis in the upper Cayster valley), or rival candidates (Onouphis). The reason for each is in `location_note`. The map lists their bishops beside the legend.
 
 ## Coordinates (`geo_status`)
 
-- **researched by hand**: 9 sees placed or moved using other sources (see above).
+- **researched by hand** and **manual (literature)**: 16 sees placed or moved using other sources (see above).
 - **checked by eye**: present sees whose match was fuzzy, had several candidates, or used a manual alias. All were reviewed, and the wrong ones were corrected, pinned, or dropped. Examples: Magnesia → Magnesia ad Maeandrum, Pafos → Nea Paphos, Apolonia (Bithynia) → Apollonia ad Rhyndacum.
 - **auto (exact name, unique in province)**: one Pleiades match by name inside the province's area. Reliable but not reviewed one by one.
 - **auto fuzzy, confirmed by DARE**: sees that sent no one, with a loose name match that DARE confirms within 6 km (43). Loose matches that DARE doesn't confirm have been dropped.
-- **unlocated**: 20 present sees and 125 absent sees. Pleiades has no confident match for these.
+- **unlocated**: 13 present sees and 125 absent sees. Pleiades has no confident match for these.
 
 The province boxes in `provinces.py` are rough assumptions. They are used only to separate places that share a name, such as Heraclea, Laodicea or Apamea.
